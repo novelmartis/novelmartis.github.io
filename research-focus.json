@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "summary": "Current work clusters around visual perception, neural networks, visual search, and visual cortex.",
   "source": "https://api.openalex.org/authors/A5034511642",
   "source_available": true,
@@ -14,8 +14,8 @@
       "provider": "openalex",
       "status": "selected",
       "detail": "Matched configured OpenAlex author id and ORCID.",
-      "usable_works_count": 23,
-      "reported_works_count": 31,
+      "usable_works_count": 26,
+      "reported_works_count": 35,
       "confidence_score": 0.99,
       "confidence_label": "high",
       "source": "https://api.openalex.org/authors/A5034511642"
@@ -25,8 +25,8 @@
     "id": "https://openalex.org/A5034511642",
     "display_name": "Sushrut Thorat",
     "orcid": "https://orcid.org/0000-0003-2276-5621",
-    "works_count": 31,
-    "usable_works_count": 23
+    "works_count": 35,
+    "usable_works_count": 26
   },
   "topics": [
     "Visual perception and processing mechanisms",
@@ -64,16 +64,16 @@
   "sample_titles": [
     "Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex",
     "Glimpse Prediction Networks \u2014 Data And Code",
+    "Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer",
     "Adopting a human developmental visual diet yields robust and shape-based AI vision",
+    "The illusory simplicity of the feedforward pass: evidence for the dynamical nature of stimulus encoding along the primate ventral stream",
     "Models of attractor dynamics in the brain",
+    "Path Integration and Object-Location Binding Emerge in an Action-Conditioned Predictive Sequence Network",
     "Disentangling perceptual from non-perceptual expectation biases in short-term memory",
     "Centaur: A model without a theory",
     "Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing",
     "Keep Moving: identifying task-relevant subspaces to maximise plasticity for newly learned tasks",
-    "Trainees\u2019 perspectives and recommendations for catalyzing the next generation of NeuroAI researchers",
-    "Predicting cued and oddball visual search performance from fMRI, MEG, and DNN neural representational similarity",
-    "Searching near and far: The attentional template incorporates viewing distance.",
-    "Characterising representation dynamics in recurrent neural networks for object recognition"
+    "Trainees\u2019 perspectives and recommendations for catalyzing the next generation of NeuroAI researchers"
   ],
   "pipeline": {
     "version": 2,
