@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Can a dictionary suggest a word when you remember only its meaning?">
+  <meta name="robots" content="index, follow">
+  <title>Implementing a Reverse Dictionary, based on word definitions, using a Node-Graph Architecture · Sushrut Thorat</title>
+  <link rel="canonical" href="https://www.sushrutthorat.com/research/reverse-dictionary/">
+  <link rel="icon" href="../../favicon.ico">
+  <link rel="stylesheet" href="../research.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/reverse-dictionary/", "name": "Implementing a Reverse Dictionary, based on word definitions, using a Node-Graph Architecture", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://aclanthology.org/C16-1263/", "url": "https://aclanthology.org/C16-1263/", "headline": "Implementing a Reverse Dictionary, based on word definitions, using a Node-Graph Architecture", "datePublished": "2016", "author": [{"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Varad Choudhari"}]}}</script>
+</head>
+<body>
+  <div class="page">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a href="../../">Sushrut Thorat</a>
+      <a href="../">Research</a>
+    </nav>
+    <main>
+      <article>
+        <header class="hero paper-hero">
+          <p class="eyebrow">Conference paper · COLING · 2016</p>
+          <h1>Implementing a Reverse Dictionary, based on word definitions, using a Node-Graph Architecture</h1>
+          <p class="byline">Sushrut Thorat, Varad Choudhari</p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://aclanthology.org/C16-1263/">Read paper</a></li><li><a href="https://arxiv.org/abs/1606.00025">Preprint</a></li><li><a href="https://github.com/novelmartis/RD16demo">Demo code</a></li></ul>
+        </header>
+        <nav class="jump" aria-labelledby="jump-title">
+          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
+          <ul><li><a href="#definition-graph">Can a dictionary suggest a word when you remember only its meaning?</a></li><li><a href="#evaluation">How well does a definition graph handle descriptions people write themselves?</a></li></ul>
+        </nav>
+        <section class="evidence" aria-labelledby="evidence-title">
+          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
+          <div>
+        <section class="question" id="definition-graph">
+          <h3>Can a dictionary suggest a word when you remember only its meaning?</h3>
+          <p class="scientific-answer">The system links words to the entries whose definitions contain them, then spreads activation from a query’s words and ranks the destinations. This lets cues such as “son” and “parents” converge on a candidate such as “brother”.</p>
+          <p class="locator"><a href="https://aclanthology.org/C16-1263.pdf#page=2">Figures 1–2 and the reverse map</a></p>
+        </section>
+        <section class="question" id="evaluation">
+          <h3>How well does a definition graph handle descriptions people write themselves?</h3>
+          <p class="scientific-answer">The evaluation separates dictionary-derived phrases from user-written descriptions and compares with OneLook and a Word2Vec baseline. Table 1 reports top-k retrieval and median rank on both sets, making the change in performance across query types visible.</p>
+          <p class="locator"><a href="https://aclanthology.org/C16-1263.pdf#page=6">Evaluation, Tables 1–2</a></p>
+        </section>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>Sushrut Thorat</p>
+      <a href="../papers.json">Publication records (JSON)</a>
+    </footer>
+  </div>
+</body>
+</html>

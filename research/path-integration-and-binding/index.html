@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Can a sequence model track where it is using only relative displacement?">
+  <meta name="robots" content="index, follow">
+  <title>Path Integration and Object-Location Binding Emerge in an Action-Conditioned Predictive Sequence Network · Sushrut Thorat</title>
+  <link rel="canonical" href="https://www.sushrutthorat.com/research/path-integration-and-binding/">
+  <link rel="icon" href="../../favicon.ico">
+  <link rel="stylesheet" href="../research.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/path-integration-and-binding/", "name": "Path Integration and Object-Location Binding Emerge in an Action-Conditioned Predictive Sequence Network", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://escholarship.org/uc/item/1mj18812", "url": "https://escholarship.org/uc/item/1mj18812", "headline": "Path Integration and Object-Location Binding Emerge in an Action-Conditioned Predictive Sequence Network", "datePublished": "2026", "author": [{"@type": "Person", "name": "Linda Ariel Ventura"}, {"@type": "Person", "name": "Victoria Bosch"}, {"@type": "Person", "name": "Tim C. Kietzmann"}, {"@type": "Person", "name": "Sushrut Thorat"}]}}</script>
+</head>
+<body>
+  <div class="page">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a href="../../">Sushrut Thorat</a>
+      <a href="../">Research</a>
+    </nav>
+    <main>
+      <article>
+        <header class="hero paper-hero">
+          <p class="eyebrow">Conference paper · Cognitive Science Society · 2026</p>
+          <h1>Path Integration and Object-Location Binding Emerge in an Action-Conditioned Predictive Sequence Network</h1>
+          <p class="byline">Linda Ariel Ventura, Victoria Bosch, Tim C. Kietzmann, Sushrut Thorat</p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://escholarship.org/uc/item/1mj18812">Read paper</a></li><li><a href="https://arxiv.org/abs/2602.03490">Preprint</a></li><li><a href="https://github.com/KietzmannLab/minimal_world_model_interp">Code and analyses</a></li></ul>
+        </header>
+        <nav class="jump" aria-labelledby="jump-title">
+          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
+          <ul><li><a href="#path-integration">Can a sequence model track where it is using only relative displacement?</a></li><li><a href="#overwriting">Is adding an object late in a sequence as easy as replacing an object at a known location?</a></li><li><a href="#unseen-binding">Can the model bind a token to a location where that token never appeared during training?</a></li></ul>
+        </nav>
+        <section class="evidence" aria-labelledby="evidence-title">
+          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
+          <div>
+        <section class="question" id="path-integration">
+          <h3>Can a sequence model track where it is using only relative displacement?</h3>
+          <p class="scientific-answer">The model was trained to predict the next token from the token it currently saw and a saccade-like displacement. On new scenes its coordinates were decodable even though it only received relative displacements. Decoding also detected associations between token identities and their positions.</p>
+          <p class="locator"><a href="https://escholarship.org/content/qt1mj18812/qt1mj18812.pdf#page=5">Results, Fig. 2</a></p>
+        </section>
+        <section class="question" id="overwriting">
+          <h3>Is adding an object late in a sequence as easy as replacing an object at a known location?</h3>
+          <p class="scientific-answer">The frozen model acquired new token–location pairs late in the sequence. When an existing token changed, predictions initially favored the old token and updated more slowly. This distinguishes flexible addition from instant overwrite in the tested model.</p>
+          <p class="locator"><a href="https://escholarship.org/content/qt1mj18812/qt1mj18812.pdf#page=6">Interventions, Fig. 3</a></p>
+        </section>
+        <section class="question" id="unseen-binding">
+          <h3>Can the model bind a token to a location where that token never appeared during training?</h3>
+          <p class="scientific-answer">A token confined to one position in training could still be predicted at new positions in test scenes. The result concerns recombination of known identities and positions in a minimal environment.</p>
+          <p class="locator"><a href="https://escholarship.org/content/qt1mj18812/qt1mj18812.pdf#page=7">Generalization analysis, Fig. 4</a></p>
+        </section>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>Sushrut Thorat</p>
+      <a href="../papers.json">Publication records (JSON)</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Why might a classifier retain information about an object’s location or pose?">
+  <meta name="robots" content="index, follow">
+  <title>Category-orthogonal object features guide information processing in recurrent neural networks trained for object categorization · Sushrut Thorat</title>
+  <link rel="canonical" href="https://www.sushrutthorat.com/research/category-orthogonal-features/">
+  <link rel="icon" href="../../favicon.ico">
+  <link rel="stylesheet" href="../research.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/category-orthogonal-features/", "name": "Category-orthogonal object features guide information processing in recurrent neural networks trained for object categorization", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2111.07898v2", "url": "https://arxiv.org/abs/2111.07898v2", "headline": "Category-orthogonal object features guide information processing in recurrent neural networks trained for object categorization", "datePublished": "2021", "author": [{"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Giacomo Aldegheri"}, {"@type": "Person", "name": "Tim C. Kietzmann"}]}}</script>
+</head>
+<body>
+  <div class="page">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a href="../../">Sushrut Thorat</a>
+      <a href="../">Research</a>
+    </nav>
+    <main>
+      <article>
+        <header class="hero paper-hero">
+          <p class="eyebrow">Workshop paper · SVRHM at NeurIPS · 2021</p>
+          <h1>Category-orthogonal object features guide information processing in recurrent neural networks trained for object categorization</h1>
+          <p class="byline">Sushrut Thorat, Giacomo Aldegheri, Tim C. Kietzmann</p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2111.07898v2">Read paper</a></li><li><a href="https://github.com/KietzmannLab/svrhm21_RNN_explain">Code and data</a></li></ul>
+        </header>
+        <nav class="jump" aria-labelledby="jump-title">
+          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
+          <ul><li><a href="#why-keep">Why might a classifier retain information about an object’s location or pose?</a></li><li><a href="#causal-test">How do you tell whether recurrent signals use a variable that a probe can decode?</a></li></ul>
+        </nav>
+        <section class="evidence" aria-labelledby="evidence-title">
+          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
+          <div>
+        <section class="question" id="why-keep">
+          <h3>Why might a classifier retain information about an object’s location or pose?</h3>
+          <p class="scientific-answer">A recurrent network trained to recognize objects in clutter retained decodable information about auxiliary variables such as location and pose. These variables can guide which image information to integrate even when they do not specify the category.</p>
+          <p class="locator"><a href="https://arxiv.org/pdf/2111.07898v2#page=4">§3, Fig. 3</a></p>
+        </section>
+        <section class="question" id="causal-test">
+          <h3>How do you tell whether recurrent signals use a variable that a probe can decode?</h3>
+          <p class="scientific-answer">The authors substituted recurrent signals generated from images with altered object features while keeping the original bottom-up input. The effect on classification depended on the feature and injection site. This tests the functional role of the signal in the model.</p>
+          <p class="locator"><a href="https://arxiv.org/pdf/2111.07898v2#page=5">§3, Fig. 4</a></p>
+        </section>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>Sushrut Thorat</p>
+      <a href="../papers.json">Publication records (JSON)</a>
+    </footer>
+  </div>
+</body>
+</html>

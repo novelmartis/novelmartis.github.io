@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Does writing a program that generates code help agents adapt to an unfamiliar language?">
+  <meta name="robots" content="index, follow">
+  <title>Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages · Sushrut Thorat</title>
+  <link rel="canonical" href="https://www.sushrutthorat.com/research/coding-agents-unfamiliar-languages/">
+  <link rel="icon" href="../../favicon.ico">
+  <link rel="stylesheet" href="../research.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/coding-agents-unfamiliar-languages/", "name": "Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2606.10933", "url": "https://arxiv.org/abs/2606.10933", "headline": "Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages", "datePublished": "2026", "author": [{"@type": "Person", "name": "Aman Sharma"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Paras Chopra"}]}}</script>
+</head>
+<body>
+  <div class="page">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a href="../../">Sushrut Thorat</a>
+      <a href="../">Research</a>
+    </nav>
+    <main>
+      <article>
+        <header class="hero paper-hero">
+          <p class="eyebrow">Preprint · arXiv · 2026</p>
+          <h1>Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages</h1>
+          <p class="byline">Aman Sharma, Sushrut Thorat, Paras Chopra</p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2606.10933">Read paper</a></li><li><a href="https://github.com/Lossfunk/esolang-metaprogramming">Evaluation code</a></li><li><a href="https://huggingface.co/datasets/Lossfunk/Esolang-Bench">EsoLang-Bench tasks</a></li></ul>
+        </header>
+        <nav class="jump" aria-labelledby="jump-title">
+          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
+          <ul><li><a href="#metaprogramming">Does writing a program that generates code help agents adapt to an unfamiliar language?</a></li><li><a href="#transfer">Can an agent inherit a successful strategy from another run?</a></li><li><a href="#feedback">Does allowing more interpreter calls improve every agent’s performance?</a></li></ul>
+        </nav>
+        <section class="evidence" aria-labelledby="evidence-title">
+          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
+          <div>
+        <section class="question" id="metaprogramming">
+          <h3>Does writing a program that generates code help agents adapt to an unfamiliar language?</h3>
+          <p class="scientific-answer">Strong agents built executable scaffolds to generate programs in unfamiliar languages. Requiring direct authoring reduced hidden-test solves for the tested agents on Brainfuck and Befunge-98. The study uses low-ecosystem languages, with the models’ prior training exposure unknown.</p>
+          <p class="locator"><a href="https://arxiv.org/html/2606.10933v1#S3.SS3">§3.3 and Fig. 3</a></p>
+        </section>
+        <section class="question" id="transfer">
+          <h3>Can an agent inherit a successful strategy from another run?</h3>
+          <p class="scientific-answer">Executable scaffolds improved transfer in the tested conditions. Distilled written instructions on their own gave little benefit. The paper evaluates both against agents using the same runtime and task set.</p>
+          <p class="locator"><a href="https://arxiv.org/html/2606.10933v1#S3.SS4">§3.4 and Table 3</a></p>
+        </section>
+        <section class="question" id="feedback">
+          <h3>Does allowing more interpreter calls improve every agent’s performance?</h3>
+          <p class="scientific-answer">Under the language-specific budget experiment, extra interpreter calls helped agents that could turn the feedback into useful revisions. The amount of benefit varied across models and tasks.</p>
+          <p class="locator"><a href="https://arxiv.org/html/2606.10933v1#S3.SS5">§3.5 and Fig. 4</a></p>
+        </section>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>Sushrut Thorat</p>
+      <a href="../papers.json">Publication records (JSON)</a>
+    </footer>
+  </div>
+</body>
+</html>

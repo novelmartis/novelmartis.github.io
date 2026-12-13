@@ -1,5 +1,6 @@
 import unittest
 from pathlib import Path
+from urllib.robotparser import RobotFileParser
 from xml.etree import ElementTree
 
 
@@ -36,10 +37,11 @@ class SiteStructureTests(unittest.TestCase):
         robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("Disallow: /portfolio/", robots)
 
-    def test_only_homepage_is_exposed_to_crawlers(self):
+    def test_public_pages_are_exposed_and_portfolio_is_hidden(self):
         homepage = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('<meta name="robots" content="index, follow">', homepage)
         self.assertNotIn('href="/portfolio', homepage)
+        self.assertIn('href="/research/"', homepage)
 
         robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("User-agent: *\nDisallow: /portfolio/", robots)
@@ -67,10 +69,26 @@ class SiteStructureTests(unittest.TestCase):
         locations = {
             element.text for element in sitemap.findall("sm:url/sm:loc", namespace)
         }
-        self.assertEqual(
-            locations,
-            {f"{SITE_ORIGIN}/"},
-        )
+        research_root = ROOT / "research"
+        research_pages = list(research_root.rglob("index.html"))
+        self.assertIn(research_root / "index.html", research_pages)
+        self.assertGreater(len(research_pages), 1)
+        crawler_rules = RobotFileParser()
+        crawler_rules.parse(robots.splitlines())
+        expected = {f"{SITE_ORIGIN}/"}
+        for page_path in research_pages:
+            route = page_path.parent.relative_to(ROOT).as_posix()
+            url = f"{SITE_ORIGIN}/{route}/"
+            expected.add(url)
+            with self.subTest(url=url):
+                page = page_path.read_text(encoding="utf-8")
+                self.assertIn(f'<link rel="canonical" href="{url}">', page)
+                self.assertIn('<meta name="robots" content="index, follow">', page)
+                for crawler in ("Googlebot", "OAI-SearchBot"):
+                    self.assertTrue(crawler_rules.can_fetch(crawler, url))
+                    self.assertFalse(crawler_rules.can_fetch(crawler, f"{SITE_ORIGIN}/portfolio/"))
+
+        self.assertEqual(locations, expected)
 
 
 if __name__ == "__main__":

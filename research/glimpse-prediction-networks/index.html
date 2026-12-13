@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Does fixation order matter when training a model to predict visual cortex representations?">
+  <meta name="robots" content="index, follow">
+  <title>Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex · Sushrut Thorat</title>
+  <link rel="canonical" href="https://www.sushrutthorat.com/research/glimpse-prediction-networks/">
+  <link rel="icon" href="../../favicon.ico">
+  <link rel="stylesheet" href="../research.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/glimpse-prediction-networks/", "name": "Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/", "headline": "Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex", "datePublished": "2026", "author": [{"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Adrien Doerig"}, {"@type": "Person", "name": "Alexander Kroner"}, {"@type": "Person", "name": "Carmen Amme"}, {"@type": "Person", "name": "Tim C. Kietzmann"}]}}</script>
+</head>
+<body>
+  <div class="page">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a href="../../">Sushrut Thorat</a>
+      <a href="../">Research</a>
+    </nav>
+    <main>
+      <article>
+        <header class="hero paper-hero">
+          <p class="eyebrow">Journal article · Science Advances · 2026</p>
+          <h1>Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex</h1>
+          <p class="byline">Sushrut Thorat, Adrien Doerig, Alexander Kroner, Carmen Amme, Tim C. Kietzmann</p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/">Read paper</a></li><li><a href="https://doi.org/10.1126/sciadv.aee1955">DOI</a></li><li><a href="https://github.com/KietzmannLab/GPN">Code</a></li><li><a href="https://doi.org/10.5281/zenodo.20667385">Data for reproducing the analyses</a></li><li><a href="https://arxiv.org/abs/2511.12715">Preprint</a></li></ul>
+        </header>
+        <nav class="jump" aria-labelledby="jump-title">
+          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
+          <ul><li><a href="#fixation-order">Does fixation order matter when training a model to predict visual cortex representations?</a></li><li><a href="#where-to-look">How much of the brain alignment can be explained by centre bias alone?</a></li><li><a href="#spatial-retrieval">Can a model retrieve what it saw at a previously visited location?</a></li><li><a href="#recurrence">Does a recurrent state help align the model with human scene representations?</a></li></ul>
+        </nav>
+        <section class="evidence" aria-labelledby="evidence-title">
+          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
+          <div>
+        <section class="question" id="fixation-order">
+          <h3>Does fixation order matter when training a model to predict visual cortex representations?</h3>
+          <p class="scientific-answer">For GPN-R with RN50-SimCLR features, preserving the order of simulated fixations improved ventral visual cortex alignment by 0.013 in mean R² over permuting the same locations within each scene. The first glimpse stayed fixed. This isolates order within the simulated training sequences.</p>
+          <p class="locator"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/">Supplementary Materials, Fig. S1 (linked from the article)</a></p>
+        </section>
+        <section class="question" id="where-to-look">
+          <h3>How much of the brain alignment can be explained by centre bias alone?</h3>
+          <p class="scientific-answer">Supplementary Figure S1 separates two sampling effects. A pooled centre-biased distribution improved mean R² by 0.031 over uniform sampling. Scene-specific sampling improved it by a further 0.043 over pooled locations. These adjacent contrasts use the same model variant and backbone.</p>
+          <p class="locator"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/">Supplementary Materials, Fig. S1 (linked from the article)</a></p>
+        </section>
+        <section class="question" id="spatial-retrieval">
+          <h3>Can a model retrieve what it saw at a previously visited location?</h3>
+          <p class="scientific-answer">GPNs supplied with saccade displacements predicted the content at a queried location. In controlled sequences GPN-RS could retrieve the previously encountered embedding even when embedding dimensions were shuffled. The test concerns retrieval in the trained model.</p>
+          <p class="locator"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F2">Results, Fig. 2 and supplementary spatial tests</a></p>
+        </section>
+        <section class="question" id="recurrence">
+          <h3>Does a recurrent state help align the model with human scene representations?</h3>
+          <p class="scientific-answer">The best ventral visual cortex alignment was observed for a recurrent variant without explicit saccades in the tested comparison. The layer analysis compared its state with both the input embeddings and a sequential averaging baseline.</p>
+          <p class="locator"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F4">Figs. 3–4</a></p>
+        </section>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>Sushrut Thorat</p>
+      <a href="../papers.json">Publication records (JSON)</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How can I tell whether a continually trained model lost the old features or its old classifier stopped reading them?">
+  <meta name="robots" content="index, follow">
+  <title>Diagnosing Catastrophe: Large Parts of Accuracy Loss in Continual Learning Can Be Accounted for by Readout Misalignment · Sushrut Thorat</title>
+  <link rel="canonical" href="https://www.sushrutthorat.com/research/diagnosing-catastrophe/">
+  <link rel="icon" href="../../favicon.ico">
+  <link rel="stylesheet" href="../research.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/diagnosing-catastrophe/", "name": "Diagnosing Catastrophe: Large Parts of Accuracy Loss in Continual Learning Can Be Accounted for by Readout Misalignment", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://2023.ccneuro.org/proceedings/0000748.pdf", "url": "https://2023.ccneuro.org/proceedings/0000748.pdf", "headline": "Diagnosing Catastrophe: Large Parts of Accuracy Loss in Continual Learning Can Be Accounted for by Readout Misalignment", "datePublished": "2023", "author": [{"@type": "Person", "name": "Daniel Anthes"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Peter König"}, {"@type": "Person", "name": "Tim C. Kietzmann"}]}}</script>
+</head>
+<body>
+  <div class="page">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a href="../../">Sushrut Thorat</a>
+      <a href="../">Research</a>
+    </nav>
+    <main>
+      <article>
+        <header class="hero paper-hero">
+          <p class="eyebrow">Conference paper · CCN · 2023</p>
+          <h1>Diagnosing Catastrophe: Large Parts of Accuracy Loss in Continual Learning Can Be Accounted for by Readout Misalignment</h1>
+          <p class="byline">Daniel Anthes, Sushrut Thorat, Peter König, Tim C. Kietzmann</p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://2023.ccneuro.org/proceedings/0000748.pdf">Read paper</a></li><li><a href="https://arxiv.org/abs/2310.05644">Preprint</a></li><li><a href="https://2023.ccneuro.org/view_paper0f17.html?PaperNum=1256">Conference record</a></li></ul>
+        </header>
+        <nav class="jump" aria-labelledby="jump-title">
+          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
+          <ul><li><a href="#new-readout">How can I tell whether a continually trained model lost the old features or its old classifier stopped reading them?</a></li><li><a href="#rotation">Does recovery with a new classifier mean the representations just rotated?</a></li></ul>
+        </nav>
+        <section class="evidence" aria-labelledby="evidence-title">
+          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
+          <div>
+        <section class="question" id="new-readout">
+          <h3>How can I tell whether a continually trained model lost the old features or its old classifier stopped reading them?</h3>
+          <p class="scientific-answer">In sequential CIFAR-100 tasks, a fresh linear readout preserved much more of the old-task performance than the original readout. Information could still be recovered from the hidden layer even as the original classifier’s accuracy fell.</p>
+          <p class="locator"><a href="https://2023.ccneuro.org/proceedings/0000748.pdf#page=3">Results and Fig. 1A</a></p>
+        </section>
+        <section class="question" id="rotation">
+          <h3>Does recovery with a new classifier mean the representations just rotated?</h3>
+          <p class="scientific-answer">A geometry-preserving Procrustes alignment recovered approximately half the gap between the original and diagnostic readouts. The recovered fraction refers to that gap. The remainder gives reason to consider changes in geometry as well as rigid misalignment.</p>
+          <p class="locator"><a href="https://2023.ccneuro.org/proceedings/0000748.pdf#page=3">Results and Fig. 1A</a></p>
+        </section>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>Sushrut Thorat</p>
+      <a href="../papers.json">Publication records (JSON)</a>
+    </footer>
+  </div>
+</body>
+</html>

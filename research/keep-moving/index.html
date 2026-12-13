@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Which activation changes can an old classifier tolerate?">
+  <meta name="robots" content="index, follow">
+  <title>Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks · Sushrut Thorat</title>
+  <link rel="canonical" href="https://www.sushrutthorat.com/research/keep-moving/">
+  <link rel="icon" href="../../favicon.ico">
+  <link rel="stylesheet" href="../research.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/keep-moving/", "name": "Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://proceedings.mlr.press/v274/anthes25a.html", "url": "https://proceedings.mlr.press/v274/anthes25a.html", "headline": "Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks", "datePublished": "2025", "author": [{"@type": "Person", "name": "Daniel Anthes"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Peter König"}, {"@type": "Person", "name": "Tim C. Kietzmann"}]}}</script>
+</head>
+<body>
+  <div class="page">
+    <nav class="site-nav" aria-label="Site navigation">
+      <a href="../../">Sushrut Thorat</a>
+      <a href="../">Research</a>
+    </nav>
+    <main>
+      <article>
+        <header class="hero paper-hero">
+          <p class="eyebrow">Conference paper · CoLLAs 2024 · PMLR 274 · 2025</p>
+          <h1>Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks</h1>
+          <p class="byline">Daniel Anthes, Sushrut Thorat, Peter König, Tim C. Kietzmann</p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://proceedings.mlr.press/v274/anthes25a.html">Read paper</a></li><li><a href="https://arxiv.org/abs/2310.04741">Preprint</a></li><li><a href="https://github.com/KietzmannLab/keep-moving">Replication code</a></li></ul>
+        </header>
+        <nav class="jump" aria-labelledby="jump-title">
+          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
+          <ul><li><a href="#nullspace">Which activation changes can an old classifier tolerate?</a></li><li><a href="#deep-network">Can protecting only the directions relevant to previous tasks improve the stability–plasticity trade-off?</a></li></ul>
+        </nav>
+        <section class="evidence" aria-labelledby="evidence-title">
+          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
+          <div>
+        <section class="question" id="nullspace">
+          <h3>Which activation changes can an old classifier tolerate?</h3>
+          <p class="scientific-answer">For a fixed linear readout, changes in its null space leave its outputs unchanged. The analysis decomposes updates into components visible and invisible to old tasks, then finds that common continual-learning methods also suppress some of the invisible changes.</p>
+          <p class="locator"><a href="https://proceedings.mlr.press/v274/anthes25a.html">§§2–3, Figs. 1–2</a></p>
+        </section>
+        <section class="question" id="deep-network">
+          <h3>Can protecting only the directions relevant to previous tasks improve the stability–plasticity trade-off?</h3>
+          <p class="scientific-answer">The linear network gives a case where restricting change to the null space preserves old outputs. For nonlinear networks the authors estimate sensitive directions using gradients and show a better trade-off than the tested EWC baseline on split CIFAR-10.</p>
+          <p class="locator"><a href="https://proceedings.mlr.press/v274/anthes25a.html">§§4–5, Figs. 3–4</a></p>
+        </section>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <p>Sushrut Thorat</p>
+      <a href="../papers.json">Publication records (JSON)</a>
+    </footer>
+  </div>
+</body>
+</html>
