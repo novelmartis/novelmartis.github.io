@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Does writing a program that generates code help agents adapt to an unfamiliar language?">
+  <meta name="description" content="The strongest tested agents often wrote Python generators for Brainfuck and Befunge-98. Forbidding generators lowered performance, and executable examples transferred more effectively to some smaller agents than written strategy guidance.">
   <meta name="robots" content="index, follow">
   <title>Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/coding-agents-unfamiliar-languages/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/coding-agents-unfamiliar-languages/", "name": "Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2606.10933", "url": "https://arxiv.org/abs/2606.10933", "headline": "Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages", "datePublished": "2026", "author": [{"@type": "Person", "name": "Aman Sharma"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Paras Chopra"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/coding-agents-unfamiliar-languages/", "name": "Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2606.10933", "url": "https://arxiv.org/abs/2606.10933", "headline": "Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages", "description": "The strongest tested agents often wrote Python generators for Brainfuck and Befunge-98. Forbidding generators lowered performance, and executable examples transferred more effectively to some smaller agents than written strategy guidance.", "datePublished": "2026", "author": [{"@type": "Person", "name": "Aman Sharma"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Paras Chopra"}], "abstract": "LLM-based coding agents are usually evaluated in familiar software settings: mainstream languages, common libraries, and public repositories. These benchmarks remain important, but they can hide how agents behave when the language itself is unfamiliar. We evaluate six contemporary coding agents on four esoteric programming languages using a sequential setup with file editing, local execution, and hidden-test grading. Our protocol exposes capability differences between these agents that mainstream coding and agentic benchmarks such as SWE-Bench Verified and Terminal-Bench 2.0 compress into much narrower bands. We observe that the strongest agents, Claude Opus 4.6 and GPT-5.4 xhigh, often avoid writing the target language directly. On Brainfuck and Befunge-98, they write Python programs that generate target-language code and debug those generators locally. Forbidding this metaprogramming strategy causes large performance drops. Text guidance distilled from this strategy does not materially improve weaker agents. In contrast, Opus-derived Python reference code for building generators, including task-specific examples, sharply improves Sonnet 4.6 and GPT-5.4 mini on the same problems, while Haiku 4.5 remains low. More interpreter calls improve stronger agents but leave weaker agents near their original performance; observed token-use efficiency also differs, suggesting that resources amplify useful strategies rather than create them. Together, these results show that strong coding agents adapt to unfamiliar languages by using tools, feedback, and workspace state to build a working model of the target language. Metaprogramming is the clearest case, but the broader gap is constructing and debugging a strategy that works under the target language’s rules.", "identifier": "arXiv:2606.10933"}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -23,31 +24,56 @@
           <p class="eyebrow">Preprint · arXiv · 2026</p>
           <h1>Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages</h1>
           <p class="byline">Aman Sharma, Sushrut Thorat, Paras Chopra</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2606.10933">Read paper</a></li><li><a href="https://github.com/Lossfunk/esolang-metaprogramming">Evaluation code</a></li><li><a href="https://huggingface.co/datasets/Lossfunk/Esolang-Bench">EsoLang-Bench tasks</a></li></ul>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2606.10933">Read paper</a></li><li><a href="https://github.com/Lossfunk/esolang-metaprogramming">Evaluation code</a></li><li><a href="https://huggingface.co/datasets/Lossfunk/Esolang-Bench">EsoLang-Bench tasks</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#metaprogramming">Does writing a program that generates code help agents adapt to an unfamiliar language?</a></li><li><a href="#transfer">Can an agent inherit a successful strategy from another run?</a></li><li><a href="#feedback">Does allowing more interpreter calls improve every agent’s performance?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="metaprogramming">
-          <h3>Does writing a program that generates code help agents adapt to an unfamiliar language?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">How do coding agents adapt to a language with a sparse software ecosystem?</h3><p class="finding">The strongest tested agents often wrote Python generators for Brainfuck and Befunge-98. Forbidding generators lowered performance, and executable examples transferred more effectively to some smaller agents than written strategy guidance.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">LLM-based coding agents are usually evaluated in familiar software settings: mainstream languages, common libraries, and public repositories. These benchmarks remain important, but they can hide how agents behave when the language itself is unfamiliar. We evaluate six contemporary coding agents on four esoteric programming languages using a sequential setup with file editing, local execution, and hidden-test grading. Our protocol exposes capability differences between these agents that mainstream coding and agentic benchmarks such as SWE-Bench Verified and Terminal-Bench 2.0 compress into much narrower bands. We observe that the strongest agents, Claude Opus 4.6 and GPT-5.4 xhigh, often avoid writing the target language directly. On Brainfuck and Befunge-98, they write Python programs that generate target-language code and debug those generators locally. Forbidding this metaprogramming strategy causes large performance drops. Text guidance distilled from this strategy does not materially improve weaker agents. In contrast, Opus-derived Python reference code for building generators, including task-specific examples, sharply improves Sonnet 4.6 and GPT-5.4 mini on the same problems, while Haiku 4.5 remains low. More interpreter calls improve stronger agents but leave weaker agents near their original performance; observed token-use efficiency also differs, suggesting that resources amplify useful strategies rather than create them. Together, these results show that strong coding agents adapt to unfamiliar languages by using tools, feedback, and workspace state to build a working model of the target language. Metaprogramming is the clearest case, but the broader gap is constructing and debugging a strategy that works under the target language’s rules.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="metaprogramming">
+          <h3><a href="#metaprogramming">Does writing a program that generates code help agents adapt to an unfamiliar language?</a></h3>
           <p class="scientific-answer">Strong agents built executable scaffolds to generate programs in unfamiliar languages. Requiring direct authoring reduced hidden-test solves for the tested agents on Brainfuck and Befunge-98. The study uses low-ecosystem languages, with the models’ prior training exposure unknown.</p>
-          <p class="locator"><a href="https://arxiv.org/html/2606.10933v1#S3.SS3">§3.3 and Fig. 3</a></p>
+          <div class="references"><a href="https://arxiv.org/html/2606.10933v1#S3.SS3">§3.3 and Fig. 3</a></div>
         </section>
         <section class="question" id="transfer">
-          <h3>Can an agent inherit a successful strategy from another run?</h3>
+          <h3><a href="#transfer">Can an agent inherit a successful strategy from another run?</a></h3>
           <p class="scientific-answer">Executable scaffolds improved transfer in the tested conditions. Distilled written instructions on their own gave little benefit. The paper evaluates both against agents using the same runtime and task set.</p>
-          <p class="locator"><a href="https://arxiv.org/html/2606.10933v1#S3.SS4">§3.4 and Table 3</a></p>
+          <div class="references"><a href="https://arxiv.org/html/2606.10933v1#S3.SS4">§3.4 and Table 3</a></div>
         </section>
         <section class="question" id="feedback">
-          <h3>Does allowing more interpreter calls improve every agent’s performance?</h3>
+          <h3><a href="#feedback">Does allowing more interpreter calls improve every agent’s performance?</a></h3>
           <p class="scientific-answer">Under the language-specific budget experiment, extra interpreter calls helped agents that could turn the feedback into useful revisions. The amount of benefit varied across models and tasks.</p>
-          <p class="locator"><a href="https://arxiv.org/html/2606.10933v1#S3.SS5">§3.5 and Fig. 4</a></p>
+          <div class="references"><a href="https://arxiv.org/html/2606.10933v1#S3.SS5">§3.5 and Fig. 4</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The results concern six agents tested in four esoteric languages. Prior exposure to those languages was unknown.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Aman Sharma, Sushrut Thorat, Paras Chopra (2026). Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages. arXiv. <a href="https://arxiv.org/abs/2606.10933">arXiv:2606.10933</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="coding-agents-unfamiliar-languages.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@misc{Sharma2026-coding-agents-unfamiliar-languages,
+  author = {Aman Sharma and Sushrut Thorat and Paras Chopra},
+  title = {{Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages}},
+  year = {2026},
+  url = {https://arxiv.org/abs/2606.10933},
+  howpublished = {Preprint, arXiv},
+  eprint = {2606.10933},
+  archivePrefix = {arXiv}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

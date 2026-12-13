@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Can a research agent credit an author or funder when the corresponding link is missing from its scholarly record?">
+  <meta name="description" content="The experiments held the work and question fixed while hiding or restoring specific OpenAlex links. Restoring the relevant connection made attribution possible in the tested tasks. Restoring a different connection failed to fill the gap.">
   <meta name="robots" content="index, follow">
   <title>Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/nexus-score/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/nexus-score/", "name": "Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2607.22684v1", "url": "https://arxiv.org/abs/2607.22684v1", "headline": "Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution", "datePublished": "2026", "author": [{"@type": "Person", "name": "Aadi Narayana Varma Dantuluri"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Paras Chopra"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/nexus-score/", "name": "Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2607.22684v1", "url": "https://arxiv.org/abs/2607.22684v1", "headline": "Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution", "description": "The experiments held the work and question fixed while hiding or restoring specific OpenAlex links. Restoring the relevant connection made attribution possible in the tested tasks. Restoring a different connection failed to fill the gap.", "datePublished": "2026", "author": [{"@type": "Person", "name": "Aadi Narayana Varma Dantuluri"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Paras Chopra"}], "abstract": "Artificial intelligence systems increasingly mediate how science is found and credited. We asked whether missing metadata prevents AI systems from crediting work. As a boundary test, an AI system citing without access to task-relevant paper lists often produced out-of-list identifiers, some fabricated. We then tested the mechanism in real scholarly infrastructure by using OpenAlex records to hide or restore author, institution, funder, reference, and text-access links while holding works and tasks fixed. Restoring the relevant link made the corresponding attribution possible; restoring the wrong kind did not, with 0 correct answers across 469 completed mismatched tests. Thus, in these tasks, one metadata facet did not substitute for another. Missing links led to invented answers, refusals, or tool-budget exhaustion, and web search did not recover hidden author links. In sum, AI systems credited work only when record connections were visible or recoverable. This motivates Nexus-Score, a record-level check for metadata gaps, to guide repair and help prepare the scholarly record for AI-mediated use.", "identifier": "arXiv:2607.22684v1"}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -23,26 +24,51 @@
           <p class="eyebrow">Preprint · arXiv · 2026</p>
           <h1>Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution</h1>
           <p class="byline">Aadi Narayana Varma Dantuluri, Sushrut Thorat, Paras Chopra</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2607.22684v1">Read paper</a></li><li><a href="https://github.com/aadivar/nexus-score-arxiv-preprint-code">Replication code</a></li><li><a href="https://doi.org/10.5281/zenodo.21289889">Archived replication package</a></li></ul>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2607.22684v1">Read paper</a></li><li><a href="https://github.com/aadivar/nexus-score-arxiv-preprint-code">Replication code</a></li><li><a href="https://doi.org/10.5281/zenodo.21289889">Archived replication package</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#attribution">Can a research agent credit an author or funder when the corresponding link is missing from its scholarly record?</a></li><li><a href="#web-rescue">Can the tested web searches recover the author link when structured metadata is missing?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="attribution">
-          <h3>Can a research agent credit an author or funder when the corresponding link is missing from its scholarly record?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">Which gaps in a scholarly record stop AI from giving credit?</h3><p class="finding">The experiments held the work and question fixed while hiding or restoring specific OpenAlex links. Restoring the relevant connection made attribution possible in the tested tasks. Restoring a different connection failed to fill the gap.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">Artificial intelligence systems increasingly mediate how science is found and credited. We asked whether missing metadata prevents AI systems from crediting work. As a boundary test, an AI system citing without access to task-relevant paper lists often produced out-of-list identifiers, some fabricated. We then tested the mechanism in real scholarly infrastructure by using OpenAlex records to hide or restore author, institution, funder, reference, and text-access links while holding works and tasks fixed. Restoring the relevant link made the corresponding attribution possible; restoring the wrong kind did not, with 0 correct answers across 469 completed mismatched tests. Thus, in these tasks, one metadata facet did not substitute for another. Missing links led to invented answers, refusals, or tool-budget exhaustion, and web search did not recover hidden author links. In sum, AI systems credited work only when record connections were visible or recoverable. This motivates Nexus-Score, a record-level check for metadata gaps, to guide repair and help prepare the scholarly record for AI-mediated use.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="attribution">
+          <h3><a href="#attribution">Can a research agent credit an author or funder when the corresponding link is missing from its scholarly record?</a></h3>
           <p class="scientific-answer">The study masks and restores individual metadata facets. Restoring a facet preferentially recovers the attribution task tied to that facet. This is a controlled attribution result on the studied retrieval and evaluation setup.</p>
-          <p class="locator"><a href="https://arxiv.org/pdf/2607.22684v1#page=4">Fig. 1</a></p>
+          <div class="references"><a href="https://arxiv.org/pdf/2607.22684v1#page=4">Fig. 1</a></div>
         </section>
         <section class="question" id="web-rescue">
-          <h3>Can the tested web searches recover the author link when structured metadata is missing?</h3>
+          <h3><a href="#web-rescue">Can the tested web searches recover the author link when structured metadata is missing?</a></h3>
           <p class="scientific-answer">For the studied masked-author questions, the rescue arms did not recover the hidden author links. The paper separates that controlled comparison from its probes of naturally sparse records.</p>
-          <p class="locator"><a href="https://arxiv.org/pdf/2607.22684v1#page=8">Fig. 3 and Table 1</a></p>
+          <div class="references"><a href="https://arxiv.org/pdf/2607.22684v1#page=8">Fig. 3 and Table 1</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The masking experiments isolate the role of record links in a particular tool and task setup. They leave open how often systems can recover those links elsewhere in practice.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Aadi Narayana Varma Dantuluri, Sushrut Thorat, Paras Chopra (2026). Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution. arXiv, version 1. <a href="https://arxiv.org/abs/2607.22684v1">arXiv:2607.22684v1</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="nexus-score.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@misc{Dantuluri2026-nexus-score,
+  author = {Aadi Narayana Varma Dantuluri and Sushrut Thorat and Paras Chopra},
+  title = {{Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution}},
+  year = {2026},
+  url = {https://arxiv.org/abs/2607.22684v1},
+  howpublished = {Preprint, arXiv},
+  eprint = {2607.22684v1},
+  archivePrefix = {arXiv}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

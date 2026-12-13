@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="How can a classical flight controller be translated into a modular spiking network?">
+  <meta name="description" content="The thesis translates a flight controller into a modular spiking network. It evaluates the controller in simulated hovering, waypoint navigation and recovery from disturbances.">
   <meta name="robots" content="index, follow">
   <title>Quadcopter Flight Control using Modular Spiking Neural Networks · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/quadcopter-spiking-control/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/quadcopter-spiking-control/", "name": "Quadcopter Flight Control using Modular Spiking Neural Networks", "mainEntity": {"@type": "Thesis", "@id": "https://doi.org/10.31237/osf.io/pzwx2_v1", "url": "https://doi.org/10.31237/osf.io/pzwx2_v1", "headline": "Quadcopter Flight Control using Modular Spiking Neural Networks", "datePublished": "2015", "author": [{"@type": "Person", "name": "Sushrut R. Thorat"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/quadcopter-spiking-control/", "name": "Quadcopter Flight Control using Modular Spiking Neural Networks", "mainEntity": {"@type": "Thesis", "@id": "https://doi.org/10.31237/osf.io/pzwx2_v1", "url": "https://doi.org/10.31237/osf.io/pzwx2_v1", "headline": "Quadcopter Flight Control using Modular Spiking Neural Networks", "description": "The thesis translates a flight controller into a modular spiking network. It evaluates the controller in simulated hovering, waypoint navigation and recovery from disturbances.", "datePublished": "2015", "author": [{"@type": "Person", "name": "Sushrut R. Thorat"}], "identifier": "10.31237/osf.io/pzwx2_v1"}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -23,26 +24,50 @@
           <p class="eyebrow">BTech thesis · IIT Bombay · 2015</p>
           <h1>Quadcopter Flight Control using Modular Spiking Neural Networks</h1>
           <p class="byline">Sushrut R. Thorat</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://doi.org/10.31237/osf.io/pzwx2_v1">Read thesis</a></li></ul>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://doi.org/10.31237/osf.io/pzwx2_v1">Read thesis</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#modular-control">How can a classical flight controller be translated into a modular spiking network?</a></li><li><a href="#noise">What environmental and sensing effects were included in the comparison?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="modular-control">
-          <h3>How can a classical flight controller be translated into a modular spiking network?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">What the thesis covers</h2></div>
+          <div class="copy"><h3 class="lead-question">Can a simulated quadcopter be controlled by modules that communicate in spikes?</h3><p class="finding">The thesis translates a flight controller into a modular spiking network. It evaluates the controller in simulated hovering, waypoint navigation and recovery from disturbances.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Overview</h2></div>
+          <div class="copy"><p class="abstract">The dissertation develops a flight controller for the unstable dynamics of a quadcopter, then implements its mathematical operations using rate-coded spiking modules. It compares control strategies under simulated disturbances and describes the neural circuits used to implement them.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Overview</a></div>
+          <div class="copy">        <section class="question" id="modular-control">
+          <h3><a href="#modular-control">How can a classical flight controller be translated into a modular spiking network?</a></h3>
           <p class="scientific-answer">The thesis decomposes a controller into operations that can be implemented by rate-coded modules and evaluates it on simulated hovering, waypoint navigation and recovery from disturbances. Its comparison is with a conventional controller in simulation.</p>
-          <p class="locator"><a href="https://doi.org/10.31237/osf.io/pzwx2_v1">Controller design and §§3–5</a></p>
+          <div class="references"><a href="https://doi.org/10.31237/osf.io/pzwx2_v1">Controller design and §§3–5</a></div>
         </section>
         <section class="question" id="noise">
-          <h3>What environmental and sensing effects were included in the comparison?</h3>
+          <h3><a href="#noise">What environmental and sensing effects were included in the comparison?</a></h3>
           <p class="scientific-answer">The simulations included noisy wind, sensor noise and delayed signals. The simulation conditions describe the noise assumptions and the control update rate used for interpreting the comparisons.</p>
-          <p class="locator"><a href="https://doi.org/10.31237/osf.io/pzwx2_v1">§3.3</a></p>
+          <div class="references"><a href="https://doi.org/10.31237/osf.io/pzwx2_v1">§3.3</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The evaluation uses a simulated quadcopter, with assumptions about wind, sensor noise and delays.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Sushrut R. Thorat (2015). Quadcopter Flight Control using Modular Spiking Neural Networks. IIT Bombay. <a href="https://doi.org/10.31237/osf.io/pzwx2_v1">doi.org/10.31237/osf.io/pzwx2_v1</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="quadcopter-spiking-control.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@misc{Thorat2015-quadcopter-spiking-control,
+  author = {Sushrut R. Thorat},
+  title = {{Quadcopter Flight Control using Modular Spiking Neural Networks}},
+  year = {2015},
+  url = {https://doi.org/10.31237/osf.io/pzwx2_v1},
+  doi = {10.31237/osf.io/pzwx2_v1},
+  howpublished = {BTech thesis, IIT Bombay}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Can an agent learn to track where it is attending without being given a copy of its attentional state?">
+  <meta name="description" content="A ball-catching agent learned to use a movable marker to track its limited attention window. Disrupting the marker mattered most when the visual input was an unreliable guide to the window’s location.">
   <meta name="robots" content="index, follow">
   <title>Computational characterization of the role of an attention schema in controlling visuospatial attention · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/attention-schema/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/attention-schema/", "name": "Computational characterization of the role of an attention schema in controlling visuospatial attention", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://escholarship.org/uc/item/1516x0js", "url": "https://escholarship.org/uc/item/1516x0js", "headline": "Computational characterization of the role of an attention schema in controlling visuospatial attention", "datePublished": "2024", "author": [{"@type": "Person", "name": "Lotta Piefke"}, {"@type": "Person", "name": "Adrien Doerig"}, {"@type": "Person", "name": "Tim C. Kietzmann"}, {"@type": "Person", "name": "Sushrut Thorat"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/attention-schema/", "name": "Computational characterization of the role of an attention schema in controlling visuospatial attention", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://escholarship.org/uc/item/1516x0js", "url": "https://escholarship.org/uc/item/1516x0js", "headline": "Computational characterization of the role of an attention schema in controlling visuospatial attention", "description": "A ball-catching agent learned to use a movable marker to track its limited attention window. Disrupting the marker mattered most when the visual input was an unreliable guide to the window’s location.", "datePublished": "2024", "author": [{"@type": "Person", "name": "Lotta Piefke"}, {"@type": "Person", "name": "Adrien Doerig"}, {"@type": "Person", "name": "Tim C. Kietzmann"}, {"@type": "Person", "name": "Sushrut Thorat"}], "abstract": "How does the brain control attention? The Attention Schema Theory suggests that the brain explicitly models its state of attention, termed an attention schema, for its control. However, it remains unclear under which circumstances an attention schema is computationally useful, and whether it can emerge in a learning system without hard-wiring. To address these questions, we trained a reinforcement learning agent with attention to track and catch a ball in a noisy environment. Crucially, the agent had additional resources that it could freely use. We asked under which conditions these additional resources develop an attention schema to track attention. We found that the more uncertain the agent was about the location of its attentional window, the more it benefited from these additional resources, which developed an attention schema. Together, these results indicate that an attention schema emerges in simple learning systems where attention is important and difficult to track."}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -23,26 +24,50 @@
           <p class="eyebrow">Conference paper · Cognitive Science Society · 2024</p>
           <h1>Computational characterization of the role of an attention schema in controlling visuospatial attention</h1>
           <p class="byline">Lotta Piefke, Adrien Doerig, Tim C. Kietzmann, Sushrut Thorat</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://escholarship.org/uc/item/1516x0js">Read paper</a></li><li><a href="https://github.com/KietzmannLab/Attention-Schema-Analysis">Code</a></li></ul>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://escholarship.org/uc/item/1516x0js">Read paper</a></li><li><a href="https://github.com/KietzmannLab/Attention-Schema-Analysis">Code</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#emergence">Can an agent learn to track where it is attending without being given a copy of its attentional state?</a></li><li><a href="#when-useful">When is an attention schema most useful?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="emergence">
-          <h3>Can an agent learn to track where it is attending without being given a copy of its attentional state?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">When is it useful for an agent to keep track of its own attention?</h3><p class="finding">A ball-catching agent learned to use a movable marker to track its limited attention window. Disrupting the marker mattered most when the visual input was an unreliable guide to the window’s location.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">How does the brain control attention? The Attention Schema Theory suggests that the brain explicitly models its state of attention, termed an attention schema, for its control. However, it remains unclear under which circumstances an attention schema is computationally useful, and whether it can emerge in a learning system without hard-wiring. To address these questions, we trained a reinforcement learning agent with attention to track and catch a ball in a noisy environment. Crucially, the agent had additional resources that it could freely use. We asked under which conditions these additional resources develop an attention schema to track attention. We found that the more uncertain the agent was about the location of its attentional window, the more it benefited from these additional resources, which developed an attention schema. Together, these results indicate that an attention schema emerges in simple learning systems where attention is important and difficult to track.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="emergence">
+          <h3><a href="#emergence">Can an agent learn to track where it is attending without being given a copy of its attentional state?</a></h3>
           <p class="scientific-answer">An RL agent tracked and caught a ball in noisy images. It learned to use a separate movable marker whose position carried partial information about its attention window. The experiment supplied the marker and its action space.</p>
-          <p class="locator"><a href="https://escholarship.org/uc/item/1516x0js">Results, Figs. 1–2</a></p>
+          <div class="references"><a href="https://escholarship.org/uc/item/1516x0js">Results, Figs. 1–2</a></div>
         </section>
         <section class="question" id="when-useful">
-          <h3>When is an attention schema most useful?</h3>
+          <h3><a href="#when-useful">When is an attention schema most useful?</a></h3>
           <p class="scientific-answer">Randomizing the marker most impaired behavior at intermediate noise levels in this task. At those levels the stimulus alone offered an unreliable cue to the window’s location. The effect of disrupting the marker and the information decodable from it were measured separately.</p>
-          <p class="locator"><a href="https://escholarship.org/uc/item/1516x0js">Results, Fig. 3</a></p>
+          <div class="references"><a href="https://escholarship.org/uc/item/1516x0js">Results, Fig. 3</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The marker and its controls were built into the task. The result shows how an agent can learn to use the resource to track attention.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Lotta Piefke, Adrien Doerig, Tim C. Kietzmann, Sushrut Thorat (2024). Computational characterization of the role of an attention schema in controlling visuospatial attention. Cognitive Science Society, 46. <a href="https://escholarship.org/uc/item/1516x0js">Publication record</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="attention-schema.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@inproceedings{Piefke2024-attention-schema,
+  author = {Lotta Piefke and Adrien Doerig and Tim C. Kietzmann and Sushrut Thorat},
+  title = {{Computational characterization of the role of an attention schema in controlling visuospatial attention}},
+  year = {2024},
+  url = {https://escholarship.org/uc/item/1516x0js},
+  booktitle = {Proceedings of the Annual Meeting of the Cognitive Science Society},
+  volume = {46}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

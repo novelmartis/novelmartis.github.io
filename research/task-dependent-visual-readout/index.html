@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Is a readout at the last stage enough when a task depends on a low-level visual feature?">
+  <meta name="description" content="Models that could use early visual features did better at colour categorisation than a model that read out only the last layer. The model that changed early processing with the task best tracked human reaction times.">
   <meta name="robots" content="index, follow">
   <title>Contrasting computational models of task-dependent readout from the ventral visual stream · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/task-dependent-visual-readout/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/task-dependent-visual-readout/", "name": "Contrasting computational models of task-dependent readout from the ventral visual stream", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf", "url": "https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf", "headline": "Contrasting computational models of task-dependent readout from the ventral visual stream", "datePublished": "2024", "author": [{"@type": "Person", "name": "Johannes J. D. Singer"}, {"@type": "Person", "name": "Radoslaw M. Cichy"}, {"@type": "Person", "name": "Tim C. Kietzmann"}, {"@type": "Person", "name": "Sushrut Thorat"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/task-dependent-visual-readout/", "name": "Contrasting computational models of task-dependent readout from the ventral visual stream", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf", "url": "https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf", "headline": "Contrasting computational models of task-dependent readout from the ventral visual stream", "description": "Models that could use early visual features did better at colour categorisation than a model that read out only the last layer. The model that changed early processing with the task best tracked human reaction times.", "datePublished": "2024", "author": [{"@type": "Person", "name": "Johannes J. D. Singer"}, {"@type": "Person", "name": "Radoslaw M. Cichy"}, {"@type": "Person", "name": "Tim C. Kietzmann"}, {"@type": "Person", "name": "Sushrut Thorat"}], "abstract": "Humans categorize visual information based on features of different complexity. While some tasks require high-level information, others rely on low-level cues. This raises the question of how these features, originating from different parts of the visual system, are integrated for perceptual decisions. Here, we test three potential mechanisms: single readout, direct access, and attentional routing. The mechanisms were implemented and contrasted based on ANN models, equipped with different readout strategies. These networks were trained to perform two tasks that require access to low or high-level visual features, respectively, and subsequently evaluated in terms of performance and their ability to predict human reaction times of participants performing the same tasks. We found that the direct access and attentional routing models performed as well as humans in both tasks, while the single readout model did not perform well. Importantly, the attentional routing model best predicted human reaction times overall. These results indicate that neither a readout only from high-level visual cortex nor direct access to upstream regions might be sufficient to explain human categorization behavior across tasks, and suggest attentional modulations along the ventral visual stream as a critical mechanism that enables flexible readout through high-level visual cortex."}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -23,26 +24,49 @@
           <p class="eyebrow">Conference paper · CCN · 2024</p>
           <h1>Contrasting computational models of task-dependent readout from the ventral visual stream</h1>
           <p class="byline">Johannes J. D. Singer, Radoslaw M. Cichy, Tim C. Kietzmann, Sushrut Thorat</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf">Read paper</a></li><li><a href="https://2024.ccneuro.org/poster/?id=43">Poster record</a></li></ul>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf">Read paper</a></li><li><a href="https://2024.ccneuro.org/poster/?id=43">Poster record</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#low-level-task">Is a readout at the last stage enough when a task depends on a low-level visual feature?</a></li><li><a href="#reaction-time">Can human reaction times help distinguish direct access from attentional routing?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="low-level-task">
-          <h3>Is a readout at the last stage enough when a task depends on a low-level visual feature?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">How can the same visual system judge colour on one trial and scene content on another?</h3><p class="finding">Models that could use early visual features did better at colour categorisation than a model that read out only the last layer. The model that changed early processing with the task best tracked human reaction times.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">Humans categorize visual information based on features of different complexity. While some tasks require high-level information, others rely on low-level cues. This raises the question of how these features, originating from different parts of the visual system, are integrated for perceptual decisions. Here, we test three potential mechanisms: single readout, direct access, and attentional routing. The mechanisms were implemented and contrasted based on ANN models, equipped with different readout strategies. These networks were trained to perform two tasks that require access to low or high-level visual features, respectively, and subsequently evaluated in terms of performance and their ability to predict human reaction times of participants performing the same tasks. We found that the direct access and attentional routing models performed as well as humans in both tasks, while the single readout model did not perform well. Importantly, the attentional routing model best predicted human reaction times overall. These results indicate that neither a readout only from high-level visual cortex nor direct access to upstream regions might be sufficient to explain human categorization behavior across tasks, and suggest attentional modulations along the ventral visual stream as a critical mechanism that enables flexible readout through high-level visual cortex.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="low-level-task">
+          <h3><a href="#low-level-task">Is a readout at the last stage enough when a task depends on a low-level visual feature?</a></h3>
           <p class="scientific-answer">A late-only readout lagged behind human accuracy on color categorization. Models with direct access to early features or task-dependent routing did better on that task. All three handled the high-level content task well.</p>
-          <p class="locator"><a href="https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf#page=3">Results, Fig. 2</a></p>
+          <div class="references"><a href="https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf#page=3">Results, Fig. 2</a></div>
         </section>
         <section class="question" id="reaction-time">
-          <h3>Can human reaction times help distinguish direct access from attentional routing?</h3>
+          <h3><a href="#reaction-time">Can human reaction times help distinguish direct access from attentional routing?</a></h3>
           <p class="scientific-answer">Image-wise classifier scores from the attentional routing model tracked reaction times more closely than scores from the direct-access model. This comparison is evidence about the tested architectures and tasks.</p>
-          <p class="locator"><a href="https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf#page=3">Results, Fig. 2</a></p>
+          <div class="references"><a href="https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf#page=3">Results, Fig. 2</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The comparison spans three model designs and two tasks. More tasks and neural measurements could help distinguish routing from other accounts.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Johannes J. D. Singer, Radoslaw M. Cichy, Tim C. Kietzmann, Sushrut Thorat (2024). Contrasting computational models of task-dependent readout from the ventral visual stream. CCN. <a href="https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf">Publication record</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="task-dependent-visual-readout.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@inproceedings{Singer2024-task-dependent-visual-readout,
+  author = {Johannes J. D. Singer and Radoslaw M. Cichy and Tim C. Kietzmann and Sushrut Thorat},
+  title = {{Contrasting computational models of task-dependent readout from the ventral visual stream}},
+  year = {2024},
+  url = {https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf},
+  booktitle = {CCN}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

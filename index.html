@@ -7,14 +7,13 @@
   <title>Sushrut Thorat</title>
   <style>
     :root{
+      --serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+      --sans:"Gill Sans","Gill Sans MT","Avenir Next","Segoe UI",system-ui,sans-serif;
       --paper:#f7f0e7;
       --ink:#181412;
       --muted:#60564f;
-      --soft:#8e7f73;
       --accent:#0f6760;
-      --accent-2:#b4523d;
       --hair:rgba(24,20,18,.16);
-      --wash:rgba(255,255,255,.38);
     }
 
     *{box-sizing:border-box}
@@ -23,24 +22,11 @@
       margin:0;
       min-height:100vh;
       color:var(--ink);
-      font:16px/1.55 "Avenir Next","Segoe UI",system-ui,sans-serif;
+      font:16px/1.55 var(--sans);
       background:
-        radial-gradient(circle at 12% 14%, rgba(15,103,96,.14), transparent 26%),
-        radial-gradient(circle at 84% 22%, rgba(180,82,61,.12), transparent 22%),
-        radial-gradient(circle at 72% 78%, rgba(15,103,96,.08), transparent 20%),
-        linear-gradient(180deg, #fcf8f3 0%, var(--paper) 52%, #f3ebdf 100%);
-    }
-
-    body::before{
-      content:"";
-      position:fixed;
-      inset:0;
-      pointer-events:none;
-      background:
-        linear-gradient(90deg, transparent 0, transparent calc(100% - 1px), rgba(24,20,18,.03) calc(100% - 1px)),
-        linear-gradient(180deg, transparent 0, transparent calc(100% - 1px), rgba(24,20,18,.03) calc(100% - 1px));
-      background-size:32px 32px;
-      mask-image:linear-gradient(180deg, rgba(0,0,0,.32), transparent 75%);
+        radial-gradient(circle at 12% 14%, rgba(15,103,96,.11), transparent 26%),
+        radial-gradient(circle at 84% 16%, rgba(180,82,61,.14), transparent 23%),
+        linear-gradient(180deg, #fcf8f3, var(--paper) 55%);
     }
 
     a{color:inherit}
@@ -54,7 +40,7 @@
 
     .frame{
       position:relative;
-      padding:clamp(32px, 6vw, 72px) 0;
+      padding:clamp(32px, 4vw, 56px) 0;
     }
 
     .frame::before,
@@ -70,37 +56,23 @@
     .frame::before{top:0}
     .frame::after{bottom:0}
 
-    .hero{
-      display:grid;
-      grid-template-columns:minmax(0, 1.25fr) minmax(220px, .75fr);
-      gap:48px;
-      align-items:start;
-    }
-
-    .hero-copy{
-      max-width:780px;
-      position:relative;
+    .masthead{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
     }
 
     h1{
       margin:0;
-      font:clamp(64px, 13vw, 148px)/.88 "Iowan Old Style","Palatino Linotype",Georgia,serif;
+      font:clamp(76px, 13vw, 148px)/.88 var(--serif);
       letter-spacing:0;
       max-width:8ch;
     }
 
-    .hero-mark{
-      display:grid;
-      justify-items:end;
-      gap:28px;
-      padding-top:10px;
-    }
-
     .glyph{
-      width:min(24vw, 250px);
+      flex:0 0 min(24vw, 226px);
       aspect-ratio:1 / 1.15;
       position:relative;
-      opacity:.92;
     }
 
     .glyph::before,
@@ -109,21 +81,17 @@
       content:"";
       position:absolute;
       border-radius:999px;
-      mix-blend-mode:multiply;
     }
 
     .glyph::before{
       inset:6% 28% 34% 8%;
       border:1.5px solid rgba(15,103,96,.36);
-      background:rgba(255,255,255,.24);
       transform:rotate(-19deg);
-      backdrop-filter:blur(4px);
     }
 
     .glyph::after{
       inset:34% 8% 6% 28%;
       border:1.5px solid rgba(180,82,61,.34);
-      background:rgba(255,255,255,.16);
       transform:rotate(14deg);
     }
 
@@ -131,15 +99,16 @@
       inset:24% 18%;
       border:1px solid rgba(24,20,18,.18);
       transform:rotate(45deg);
-      background:linear-gradient(180deg, rgba(255,255,255,.28), rgba(255,255,255,.04));
     }
 
-    .meta{
-      max-width:230px;
-      font-size:13px;
-      line-height:1.5;
-      color:var(--muted);
-      text-align:right;
+    .glyph img{
+      position:absolute;
+      z-index:1;
+      width:82%;
+      height:auto;
+      left:9%;
+      top:50%;
+      transform:translateY(-50%);
     }
 
     .flow{
@@ -151,10 +120,12 @@
     }
 
     .section-label{
-      font-size:12px;
+      margin:0;
+      font-weight:400;
+      font-size:13px;
       letter-spacing:.18em;
       text-transform:uppercase;
-      color:var(--soft);
+      color:var(--muted);
       padding-top:4px;
     }
 
@@ -170,7 +141,7 @@
       list-style:none;
       font-size:clamp(21px, 2vw, 28px);
       line-height:1.35;
-      font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+      font-family:var(--serif);
     }
 
     .education-list li{
@@ -184,53 +155,42 @@
 
     .school{
       display:block;
-      font-size:.66em;
+      font-size:.71em;
       line-height:1.35;
       color:var(--muted);
-      font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;
+      font-family:var(--sans);
       margin-top:3px;
     }
 
-    .focus-wrap{
-      position:relative;
-      padding-left:clamp(16px, 3vw, 36px);
-    }
-
-    .focus-wrap::before{
-      content:"";
-      position:absolute;
-      left:0;
-      top:8px;
-      bottom:8px;
-      width:1px;
-      background:linear-gradient(180deg, transparent, var(--hair) 12%, var(--hair) 88%, transparent);
-    }
-
-    .focus-summary{
+    .focus-question{
       margin:0;
-      max-width:20ch;
-      font:clamp(28px, 4.2vw, 56px)/1.06 "Iowan Old Style","Palatino Linotype",Georgia,serif;
+      max-width:30ch;
+      font:clamp(30px, 3.65vw, 46px)/1.09 var(--serif);
       text-wrap:balance;
     }
 
-    .focus-meta{
+    .keep-together{white-space:nowrap}
+
+    .focus-copy{
+      margin:20px 0 0;
+      max-width:60ch;
+      font-size:clamp(18px, 1.6vw, 21px);
+      line-height:1.4;
+      text-wrap:balance;
+    }
+
+    .focus-research{
       margin:16px 0 0;
-      font-size:13px;
-      color:var(--muted);
+      font-size:1.0625rem;
     }
 
-    .focus-research {
-      margin: 16px 0 0;
-      font-size: .92rem;
+    .focus-research a{
+      color:var(--accent);
+      text-underline-offset:.22em;
     }
 
-    .focus-research a {
-      color: var(--accent);
-      text-underline-offset: .22em;
-    }
-
-    .focus-research span {
-      margin-left: .2em;
+    .focus-research span{
+      margin-left:.2em;
     }
 
     .contact-grid{
@@ -256,10 +216,10 @@
       display:grid;
       gap:8px;
       min-width:0;
-      font-size:12px;
+      font-size:13px;
       letter-spacing:.12em;
       text-transform:uppercase;
-      color:var(--soft);
+      color:var(--muted);
     }
 
     .wide{grid-column:1 / -1}
@@ -271,6 +231,7 @@
 
     input, textarea{
       width:100%;
+      font-size:1rem;
       border:0;
       border-bottom:1px solid rgba(24,20,18,.24);
       border-radius:0;
@@ -294,10 +255,10 @@
       display:flex;
       gap:12px;
       align-items:center;
-      font-size:12px;
+      font-size:13px;
       letter-spacing:.12em;
       text-transform:uppercase;
-      color:var(--soft);
+      color:var(--muted);
       padding-top:6px;
     }
 
@@ -339,58 +300,58 @@
       min-height:1.2em;
     }
 
-    @media (max-width: 920px){
-      .hero{grid-template-columns:1fr}
-
-      .hero-mark{
-        justify-items:start;
-      }
-
-      .meta{
-        text-align:left;
-      }
-    }
-
     @media (max-width: 760px){
       .page{
-        width:min(100vw - 24px, 1160px);
+        padding:20px 0 28px;
+      }
+
+      h1{
+        font-size:min(16.5vw, 100px);
+      }
+
+      .glyph{
+        flex-basis:26vw;
+      }
+
+      .glyph img{
+        width:94%;
+        left:3%;
       }
 
       .flow{
         grid-template-columns:1fr;
-        gap:10px;
-      }
-
-      .focus-wrap{
-        padding-left:0;
-      }
-
-      .focus-wrap::before{
-        display:none;
+        gap:12px;
+        margin-top:40px;
       }
 
       form{
         grid-template-columns:1fr;
       }
-
     }
   </style>
 </head>
 <body>
   <main class="page" aria-label="Sushrut Thorat">
     <div class="frame">
-      <section class="hero" aria-labelledby="site-title">
-        <div class="hero-copy">
-          <h1 id="site-title">Sushrut Thorat</h1>
+      <header class="masthead">
+        <h1 id="site-title">Sushrut Thorat</h1>
+        <div class="glyph" aria-hidden="true">
+          <span></span>
+          <img src="assets/goku-nimbus.png" alt="" width="510" height="510">
         </div>
+      </header>
 
-        <div class="hero-mark" aria-hidden="true">
-          <div class="glyph"><span></span></div>
+      <section class="flow" aria-labelledby="focus-title">
+        <h2 class="section-label" id="focus-title">Areas of Focus</h2>
+        <div class="section-body">
+          <p class="focus-question">What does the brain learn <span class="keep-together">by looking,</span> and how does it use what it learns to guide action?</p>
+          <p class="focus-copy">I build models of vision and test them against human behaviour and brain activity. I also study what being aware of something changes about how we can use that information.</p>
+          <p class="focus-research"><a href="/research/">Research and publications <span aria-hidden="true">→</span></a></p>
         </div>
       </section>
 
       <section class="flow" aria-labelledby="education-title">
-        <div class="section-label" id="education-title">Education</div>
+        <h2 class="section-label" id="education-title">Education</h2>
         <div class="section-body">
           <ul class="education-list">
             <li>
@@ -409,17 +370,8 @@
         </div>
       </section>
 
-      <section class="flow" aria-labelledby="focus-title">
-        <div class="section-label" id="focus-title">Areas of Focus</div>
-        <div class="section-body focus-wrap">
-          <p class="focus-summary" id="research-focus-summary">Active vision, brain-aligned predictive agents, developmental visual curricula, continual learning, visual search, and the structure of human object and scene representations.</p>
-          <p class="focus-meta" id="research-focus-meta">Updated from publication titles when available.</p>
-          <p class="focus-research"><a href="/research/">Research and publications <span aria-hidden="true">→</span></a></p>
-        </div>
-      </section>
-
       <section class="flow" aria-labelledby="contact-title">
-        <div class="section-label" id="contact-title">Contact</div>
+        <h2 class="section-label" id="contact-title">Contact</h2>
         <div class="section-body contact-grid">
           <p class="contact-copy">For consultation, collaboration, questions, or CV requests.</p>
           <form id="contact-form" action="https://formspree.io/f/xbdvlbbb" method="POST">
@@ -449,20 +401,6 @@
   </main>
 
   <script>
-    (async () => {
-      const summary = document.getElementById("research-focus-summary");
-      const meta = document.getElementById("research-focus-meta");
-      try {
-        const response = await fetch("/research-focus.json", { cache: "no-store" });
-        if (!response.ok) return;
-        const data = await response.json();
-        if (data.summary) summary.textContent = data.summary;
-        if (data.updated_at) meta.textContent = `Updated ${data.updated_at} from publication titles.`;
-      } catch (_) {
-        meta.textContent = "Updated from publication titles when available.";
-      }
-    })();
-
     document.getElementById("contact-form").addEventListener("submit", (event) => {
       event.preventDefault();
       const form = event.currentTarget;

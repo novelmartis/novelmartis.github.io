@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Do decodable intermediate quantities establish that a transformer uses them to compute an answer?">
+  <meta name="description" content="Probes recovered intermediate arithmetic results. A causal test found that the connection to the output carried the requested digit position, with no detectable transfer of those results.">
   <meta name="robots" content="index, follow">
   <title>Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/represented-is-not-computed/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/represented-is-not-computed/", "name": "Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2605.22488v2", "url": "https://arxiv.org/abs/2605.22488v2", "headline": "Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer", "datePublished": "2026", "author": [{"@type": "Person", "name": "Ishita Darade"}, {"@type": "Person", "name": "Sushrut Thorat"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/represented-is-not-computed/", "name": "Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2605.22488v2", "url": "https://arxiv.org/abs/2605.22488v2", "headline": "Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer", "description": "Probes recovered intermediate arithmetic results. A causal test found that the connection to the output carried the requested digit position, with no detectable transfer of those results.", "datePublished": "2026", "author": [{"@type": "Person", "name": "Ishita Darade"}, {"@type": "Person", "name": "Sushrut Thorat"}], "abstract": "Structured prompts require integrating components according to task-relevant relations. How a network implements this integration is often hard to judge in language or vision, where those relations are rarely specified precisely enough to define a candidate internal algorithm. Arithmetic offers a cleaner setting. We study a Transformer trained on base-digit extraction: given N, B, and D, it must report the coefficient of Bᴰ in the base-B expansion of N. The closed-form solution, ⌊N/Bᴰ⌋ mod B, provides explicit candidate algorithmic intermediates. Across three seeds, the model reaches 99.83% exact-answer accuracy on held-out number–base intersections, establishing reliable task competence. Linear probes decode the intermediates, making staged arithmetic computation plausible. Causal tests then separate representation from use: within the localized route from the stream with D as input to the output positions, behavior depends on early D-selective communication, independent of N and B. Relatedly, a sparse circuit search finds mostly separate N, B, and D routes that combine late rather than the staged route suggested by the probes. Thus, the model represents the intermediates that make the closed-form solution plausible, but the identified localized causal route does not transmit them to the output stream. This case shows that probe-based conclusions can diverge sharply from causal observations, even when explicit algorithmic hypotheses are available.", "identifier": "arXiv:2605.22488v2"}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -20,29 +21,63 @@
     <main>
       <article>
         <header class="hero paper-hero">
-          <p class="eyebrow">Preprint · arXiv · 2026</p>
+          <p class="eyebrow">Preprint · arXiv v2 · 2026</p>
           <h1>Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer</h1>
-          <p class="byline">Ishita Darade, Sushrut Thorat</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2605.22488v2">Read paper</a></li><li><a href="https://github.com/ishita-darade10/represented-is-not-computed">Training and analysis code</a></li><li><a href="https://osf.io/vzj72/">Model checkpoints</a></li></ul>
+          <p class="byline">Ishita Darade, Sushrut Thorat<span class="equal">Ishita Darade and Sushrut Thorat contributed equally.</span></p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2605.22488v2">Read paper</a></li><li><a href="https://github.com/ishita-darade10/represented-is-not-computed">Training and analysis code</a></li><li><a href="https://osf.io/vzj72/">Model checkpoints</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#probes-versus-use">Do decodable intermediate quantities establish that a transformer uses them to compute an answer?</a></li><li><a href="#late-combination">Where do information about the number, base and digit position come together?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="probes-versus-use">
-          <h3>Do decodable intermediate quantities establish that a transformer uses them to compute an answer?</h3>
-          <p class="scientific-answer">A transformer trained on base-digit extraction reached 99.83% exact accuracy across three seeds on held-out number–base combinations. Its hidden states encoded quantities from the closed-form solution. On the localized causal route from D to the output, patching instead implicated early D-selective communication.</p>
-          <p class="locator"><a href="https://arxiv.org/pdf/2605.22488v2#page=5">§§2.1–2.5, Figs. 1–3</a></p>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">If a probe can read out a calculation, did the transformer use it?</h3><p class="finding">To find the tens digit of 347, you could count 34 whole tens and take the 4. We could read intermediate quantities like 34 from the transformer. The connection we tested told the output which digit to report, with no evidence that it passed along the intermediate result.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">Structured prompts require integrating components according to task-relevant relations. How a network implements this integration is often hard to judge in language or vision, where those relations are rarely specified precisely enough to define a candidate internal algorithm. Arithmetic offers a cleaner setting. We study a Transformer trained on base-digit extraction: given N, B, and D, it must report the coefficient of B<sup>D</sup> in the base-B expansion of N. The closed-form solution, ⌊N/B<sup>D</sup>⌋ mod B, provides explicit candidate algorithmic intermediates. Across three seeds, the model reaches 99.83% exact-answer accuracy on held-out number–base intersections, establishing reliable task competence. Linear probes decode the intermediates, making staged arithmetic computation plausible. Causal tests then separate representation from use: within the localized route from the stream with D as input to the output positions, behavior depends on early D-selective communication, independent of N and B. Relatedly, a sparse circuit search finds mostly separate N, B, and D routes that combine late rather than the staged route suggested by the probes. Thus, the model represents the intermediates that make the closed-form solution plausible, but the identified localized causal route does not transmit them to the output stream. This case shows that probe-based conclusions can diverge sharply from causal observations, even when explicit algorithmic hypotheses are available.</p></div>
+        </section>
+        <section class="row" id="figure" aria-labelledby="figure-title">
+          <div class="margin"><h2 class="eyebrow" id="figure-title">Figure 3</h2></div>
+          <div class="copy"><p>In panel B, the researchers replaced the information sent to the output with information from another problem. The answer followed the donor almost every time when the digit position (D) changed. It stayed with the original problem when only the number (N) or base (B) changed.</p><div class="references"><a href="https://arxiv.org/pdf/2605.22488v2#page=7">View in the paper</a></div></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="probes-versus-use">
+          <h3><a href="#probes-versus-use">Do decodable intermediate quantities establish that a transformer uses them to compute an answer?</a></h3>
+          <p class="scientific-answer">No. The models averaged 99.83% exact-answer accuracy on held-out number–base combinations. Linear probes recovered the quotient and its integer part from the digit-position token with a mean R² of 0.96. To see which information reached the output through that connection, the researchers changed what the output could read from it.</p>
+          <div class="references"><a href="https://arxiv.org/pdf/2605.22488v2#page=4">§§2.1–2.2 and Fig. 2</a><a href="https://github.com/ishita-darade10/represented-is-not-computed/blob/a3fa43e7f2cfa2f9ca47d3b315cd3b6a4d632d2e/analysis/paper_pipeline/analyses/02_linear_probing_closed_form.py">Linear probes</a></div>
+        </section>
+        <section class="question" id="donor-patching">
+          <h3><a href="#donor-patching">What evidence distinguishes a digit-position signal from an intermediate calculation?</a></h3>
+          <p class="scientific-answer">The researchers patched the keys and values sent from the digit-position token to the output at every layer. When the donor differed only in the requested position, 99.84% of answers matched the donor. Changing only the number or only the base left the original answer intact in every tested case.</p>
+          <div class="references"><a href="https://arxiv.org/pdf/2605.22488v2#page=7">Fig. 3B and §2.5</a><a href="https://github.com/ishita-darade10/represented-is-not-computed/blob/a3fa43e7f2cfa2f9ca47d3b315cd3b6a4d632d2e/analysis/paper_pipeline/analyses/05_dones_information_content_patching.py">Patching analysis</a></div>
         </section>
         <section class="question" id="late-combination">
-          <h3>Where do information about the number, base and digit position come together?</h3>
-          <p class="scientific-answer">The sparse circuit search found mostly separate routes for the three inputs that converged late. This describes a sufficient circuit found by the search and constrains the particular staged-route hypothesis.</p>
-          <p class="locator"><a href="https://arxiv.org/pdf/2605.22488v2#page=9">§2.6, Fig. 4</a></p>
+          <h3><a href="#late-combination">Where does information about the number, base and digit position come together?</a></h3>
+          <p class="scientific-answer">A search for a small circuit sufficient for the task found largely separate paths that converged at the output. Keeping only the selected circuits preserved 93.40% exact-answer accuracy on average. Other circuits could also support the computation.</p>
+          <div class="references"><a href="https://arxiv.org/pdf/2605.22488v2#page=9">§2.6 and Fig. 4</a><a href="https://github.com/ishita-darade10/represented-is-not-computed/blob/a3fa43e7f2cfa2f9ca47d3b315cd3b6a4d632d2e/analysis/paper_pipeline/analyses/06_sparse_circuit_discovery.py">Circuit search</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The intervention tests a specific route from the digit-position token to the output. The model could still combine the inputs and perform the familiar arithmetic elsewhere, including within the output positions themselves.</p><div class="references"><a href="https://arxiv.org/pdf/2605.22488v2#page=10">Discussion, pp. 10–11</a></div></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Ishita Darade, Sushrut Thorat (2026). Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer. arXiv, version 2. <a href="https://arxiv.org/abs/2605.22488v2">arXiv:2605.22488v2</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="represented-is-not-computed.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@misc{Darade2026-represented-is-not-computed,
+  author = {Ishita Darade and Sushrut Thorat},
+  title = {{Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer}},
+  year = {2026},
+  url = {https://arxiv.org/abs/2605.22488v2},
+  howpublished = {Preprint, arXiv},
+  eprint = {2605.22488v2},
+  archivePrefix = {arXiv}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

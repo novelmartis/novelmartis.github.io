@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Do recurrent visual representations stop changing once the classifier gets the answer right?">
+  <meta name="description" content="Representations kept changing after the model reached the correct answer. Incorrectly classified examples tended to sit nearer a decision boundary, so a comparable change could move them into the correct class.">
   <meta name="robots" content="index, follow">
   <title>Characterising representation dynamics in recurrent neural networks for object recognition · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/recurrent-representation-dynamics/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/recurrent-representation-dynamics/", "name": "Characterising representation dynamics in recurrent neural networks for object recognition", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2308.12435v2", "url": "https://arxiv.org/abs/2308.12435v2", "headline": "Characterising representation dynamics in recurrent neural networks for object recognition", "datePublished": "2023", "author": [{"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Adrien Doerig"}, {"@type": "Person", "name": "Tim C. Kietzmann"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/recurrent-representation-dynamics/", "name": "Characterising representation dynamics in recurrent neural networks for object recognition", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2308.12435v2", "url": "https://arxiv.org/abs/2308.12435v2", "headline": "Characterising representation dynamics in recurrent neural networks for object recognition", "description": "Representations kept changing after the model reached the correct answer. Incorrectly classified examples tended to sit nearer a decision boundary, so a comparable change could move them into the correct class.", "datePublished": "2023", "author": [{"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Adrien Doerig"}, {"@type": "Person", "name": "Tim C. Kietzmann"}], "abstract": "Recurrent neural networks (RNNs) have yielded promising results for both recognizing objects in challenging conditions and modeling aspects of primate vision. However, the representational dynamics of recurrent computations remain poorly understood, especially in large-scale visual models. Here, we studied such dynamics in RNNs trained for object classification on MiniEcoset, a novel subset of ecoset. We report two main insights. First, upon inference, representations continued to evolve after correct classification, suggesting a lack of the notion of being “done with classification”. Second, focusing on “readout zones” as a way to characterize the activation trajectories, we observe that misclassified representations exhibit activation patterns with lower L2 norm, and are positioned more peripherally in the readout zones. Such arrangements help the misclassified representations move into the correct zones as time progresses. Our findings generalize to networks with lateral and top-down connections, and include both additive and multiplicative interactions with the bottom-up sweep. The results therefore contribute to a general understanding of RNN dynamics in naturalistic tasks. We hope that the analysis framework will aid future investigations of other types of RNNs, including understanding of representational dynamics in primate vision.", "identifier": "arXiv:2308.12435v2"}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -23,26 +24,51 @@
           <p class="eyebrow">Preprint · arXiv · CCN presentation · 2023</p>
           <h1>Characterising representation dynamics in recurrent neural networks for object recognition</h1>
           <p class="byline">Sushrut Thorat, Adrien Doerig, Tim C. Kietzmann</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2308.12435v2">Read paper</a></li><li><a href="https://github.com/KietzmannLab/BLT-pytorch-CCN23">Training and evaluation code</a></li><li><a href="https://osf.io/msna2/">MiniEcoset dataset</a></li></ul>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2308.12435v2">Read paper</a></li><li><a href="https://github.com/KietzmannLab/BLT-pytorch-CCN23">Training and evaluation code</a></li><li><a href="https://osf.io/msna2/">MiniEcoset dataset</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#done">Do recurrent visual representations stop changing once the classifier gets the answer right?</a></li><li><a href="#boundaries">How can similar amounts of movement correct some classifications and leave others intact?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="done">
-          <h3>Do recurrent visual representations stop changing once the classifier gets the answer right?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">What happens inside a recurrent vision model after it recognises an object?</h3><p class="finding">Representations kept changing after the model reached the correct answer. Incorrectly classified examples tended to sit nearer a decision boundary, so a comparable change could move them into the correct class.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">Recurrent neural networks (RNNs) have yielded promising results for both recognizing objects in challenging conditions and modeling aspects of primate vision. However, the representational dynamics of recurrent computations remain poorly understood, especially in large-scale visual models. Here, we studied such dynamics in RNNs trained for object classification on MiniEcoset, a novel subset of ecoset. We report two main insights. First, upon inference, representations continued to evolve after correct classification, suggesting a lack of the notion of being “done with classification”. Second, focusing on “readout zones” as a way to characterize the activation trajectories, we observe that misclassified representations exhibit activation patterns with lower L2 norm, and are positioned more peripherally in the readout zones. Such arrangements help the misclassified representations move into the correct zones as time progresses. Our findings generalize to networks with lateral and top-down connections, and include both additive and multiplicative interactions with the bottom-up sweep. The results therefore contribute to a general understanding of RNN dynamics in naturalistic tasks. We hope that the analysis framework will aid future investigations of other types of RNNs, including understanding of representational dynamics in primate vision.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="done">
+          <h3><a href="#done">Do recurrent visual representations stop changing once the classifier gets the answer right?</a></h3>
           <p class="scientific-answer">Representations continued to move after correct classification. The magnitude of each step declined over time but was similar for correctly and incorrectly classified images. This pattern also appeared in untrained networks of the kinds tested.</p>
-          <p class="locator"><a href="https://arxiv.org/pdf/2308.12435v2#page=3">§3, Fig. 2A</a></p>
+          <div class="references"><a href="https://arxiv.org/pdf/2308.12435v2#page=3">§3, Fig. 2A</a></div>
         </section>
         <section class="question" id="boundaries">
-          <h3>How can similar amounts of movement correct some classifications and leave others intact?</h3>
+          <h3><a href="#boundaries">How can similar amounts of movement correct some classifications and leave others intact?</a></h3>
           <p class="scientific-answer">Misclassified examples tended to have smaller activation norms and to sit nearer the edge of their current readout zones. An equally large change can therefore cross a boundary more easily for one image than another.</p>
-          <p class="locator"><a href="https://arxiv.org/pdf/2308.12435v2#page=5">§3, Figs. 2B and 3B</a></p>
+          <div class="references"><a href="https://arxiv.org/pdf/2308.12435v2#page=5">§3, Figs. 2B and 3B</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The analysis describes trajectories relative to the trained readout. It does not by itself establish a mechanism for primate recognition.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Sushrut Thorat, Adrien Doerig, Tim C. Kietzmann (2023). Characterising representation dynamics in recurrent neural networks for object recognition. arXiv · CCN presentation, version 2. <a href="https://arxiv.org/abs/2308.12435v2">arXiv:2308.12435v2</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="recurrent-representation-dynamics.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@misc{Thorat2023-recurrent-representation-dynamics,
+  author = {Sushrut Thorat and Adrien Doerig and Tim C. Kietzmann},
+  title = {{Characterising representation dynamics in recurrent neural networks for object recognition}},
+  year = {2023},
+  url = {https://arxiv.org/abs/2308.12435v2},
+  howpublished = {Preprint, arXiv · CCN presentation},
+  eprint = {2308.12435v2},
+  archivePrefix = {arXiv}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

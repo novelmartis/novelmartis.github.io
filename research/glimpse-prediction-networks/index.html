@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Does fixation order matter when training a model to predict visual cortex representations?">
+  <meta name="description" content="Predicting the next glimpse produced scene representations closer to those in human ventral visual cortex than predicting object labels or captions did.">
   <meta name="robots" content="index, follow">
   <title>Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/glimpse-prediction-networks/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/glimpse-prediction-networks/", "name": "Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/", "headline": "Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex", "datePublished": "2026", "author": [{"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Adrien Doerig"}, {"@type": "Person", "name": "Alexander Kroner"}, {"@type": "Person", "name": "Carmen Amme"}, {"@type": "Person", "name": "Tim C. Kietzmann"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/glimpse-prediction-networks/", "name": "Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/", "headline": "Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex", "description": "Predicting the next glimpse produced scene representations closer to those in human ventral visual cortex than predicting object labels or captions did.", "datePublished": "2026", "author": [{"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Adrien Doerig"}, {"@type": "Person", "name": "Alexander Kroner"}, {"@type": "Person", "name": "Carmen Amme"}, {"@type": "Person", "name": "Tim C. Kietzmann"}], "abstract": "Natural scenes are complex arrangements of objects, surfaces, and backgrounds. For the brain’s visual system to effectively operate, it needs to extract not only what objects are present but also their spatial and semantic relations. We hypothesize that such structures may be learned, in a self-supervised fashion, by exploiting temporal regularities of natural active vision: Each fixation reveals a glimpse that is related to the previous one via co-occurrence and saccade-conditioned spatial regularities. We instantiate this idea with glimpse prediction networks (GPNs), recurrent models trained to predict the embedding of the next glimpse along human-like scanpaths. GPNs are shown to successfully extract complex scene information, including object co-occurrences and spatial object arrangements, and integrate information across glimpses. GPN representations align strongly with human fMRI responses in mid- and higher-level visual cortex and match, often outperform, alternative state-of-the-art ANN models, establishing next-glimpse-prediction as a biologically plausible route toward brain-aligned scene representations.", "identifier": "10.1126/sciadv.aee1955"}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -23,36 +24,80 @@
           <p class="eyebrow">Journal article · Science Advances · 2026</p>
           <h1>Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex</h1>
           <p class="byline">Sushrut Thorat, Adrien Doerig, Alexander Kroner, Carmen Amme, Tim C. Kietzmann</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/">Read paper</a></li><li><a href="https://doi.org/10.1126/sciadv.aee1955">DOI</a></li><li><a href="https://github.com/KietzmannLab/GPN">Code</a></li><li><a href="https://doi.org/10.5281/zenodo.20667385">Data for reproducing the analyses</a></li><li><a href="https://arxiv.org/abs/2511.12715">Preprint</a></li></ul>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/">Read paper</a></li><li><a href="https://doi.org/10.1126/sciadv.aee1955">DOI</a></li><li><a href="https://github.com/KietzmannLab/GPN">Code</a></li><li><a href="https://doi.org/10.5281/zenodo.20667385">Data for reproducing the analyses</a></li><li><a href="https://arxiv.org/abs/2511.12715">Preprint</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#fixation-order">Does fixation order matter when training a model to predict visual cortex representations?</a></li><li><a href="#where-to-look">How much of the brain alignment can be explained by centre bias alone?</a></li><li><a href="#spatial-retrieval">Can a model retrieve what it saw at a previously visited location?</a></li><li><a href="#recurrence">Does a recurrent state help align the model with human scene representations?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="fixation-order">
-          <h3>Does fixation order matter when training a model to predict visual cortex representations?</h3>
-          <p class="scientific-answer">For GPN-R with RN50-SimCLR features, preserving the order of simulated fixations improved ventral visual cortex alignment by 0.013 in mean R² over permuting the same locations within each scene. The first glimpse stayed fixed. This isolates order within the simulated training sequences.</p>
-          <p class="locator"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/">Supplementary Materials, Fig. S1 (linked from the article)</a></p>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">How do the glimpses we get with each eye movement add up to a scene?</h3><p class="finding">Networks trained to predict the next glimpse learned which objects go together. Eye movement signals helped them predict where to expect each object. Even without those signals, a recurrent network matched activity in human ventral visual cortex more closely than comparable networks trained on labels or captions.</p></div>
         </section>
-        <section class="question" id="where-to-look">
-          <h3>How much of the brain alignment can be explained by centre bias alone?</h3>
-          <p class="scientific-answer">Supplementary Figure S1 separates two sampling effects. A pooled centre-biased distribution improved mean R² by 0.031 over uniform sampling. Scene-specific sampling improved it by a further 0.043 over pooled locations. These adjacent contrasts use the same model variant and backbone.</p>
-          <p class="locator"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/">Supplementary Materials, Fig. S1 (linked from the article)</a></p>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">Natural scenes are complex arrangements of objects, surfaces, and backgrounds. For the brain’s visual system to effectively operate, it needs to extract not only what objects are present but also their spatial and semantic relations. We hypothesize that such structures may be learned, in a self-supervised fashion, by exploiting temporal regularities of natural active vision: Each fixation reveals a glimpse that is related to the previous one via co-occurrence and saccade-conditioned spatial regularities. We instantiate this idea with glimpse prediction networks (GPNs), recurrent models trained to predict the embedding of the next glimpse along human-like scanpaths. GPNs are shown to successfully extract complex scene information, including object co-occurrences and spatial object arrangements, and integrate information across glimpses. GPN representations align strongly with human fMRI responses in mid- and higher-level visual cortex and match, often outperform, alternative state-of-the-art ANN models, establishing next-glimpse-prediction as a biologically plausible route toward brain-aligned scene representations.</p></div>
         </section>
-        <section class="question" id="spatial-retrieval">
-          <h3>Can a model retrieve what it saw at a previously visited location?</h3>
-          <p class="scientific-answer">GPNs supplied with saccade displacements predicted the content at a queried location. In controlled sequences GPN-RS could retrieve the previously encountered embedding even when embedding dimensions were shuffled. The test concerns retrieval in the trained model.</p>
-          <p class="locator"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F2">Results, Fig. 2 and supplementary spatial tests</a></p>
+        <section class="row" id="figure" aria-labelledby="figure-title">
+          <div class="margin"><h2 class="eyebrow" id="figure-title">Figure 1</h2><a class="enlarge" href="gpn.png">Enlarge ↗</a></div>
+          <div class="copy"><figure>
+      <a class="figure-link" href="gpn.png" aria-label="Enlarge Figure 1">
+        <img src="gpn.png" width="2064" height="868" loading="lazy" alt="A simulated scanpath across a photograph provides successive image patches. A frozen visual network encodes each patch. The model predicts the features of the next patch, with optional memory and eye displacement inputs.">
+      </a>
+      <figcaption>
+        <p>Follow the red path across the phones in panel B. At each stop, the network receives the visual features of a small patch. Its task is to predict the features it will encounter at the next stop. The four versions differ in whether they can remember past glimpses and whether they know how far and in which direction the eyes move.</p>
+        <p class="credit"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F1">Figure 1</a> · Thorat et al. (2026), CC BY 4.0. Photograph by Alan Levine, “4 Students 4 Phones” (CC0).</p>
+      </figcaption>
+    </figure></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="training-objective">
+          <h3><a href="#training-objective">Does the training objective matter when the architecture and training images are matched?</a></h3>
+          <p class="scientific-answer">Yes. Across 515 held-out scenes, the recurrent glimpse prediction network better matched the pattern of fMRI dissimilarities in human ventral visual cortex than either control. One control learned to classify the objects in each scene. The other learned to predict an embedding of the scene caption.</p>
+          <div class="references"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F3">Fig. 3B</a><a href="https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/paper_plots.ipynb">Analysis notebook</a><a href="https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/PAPER_AUDIT.md#differences-and-qualifications">Reproduction notes</a></div>
         </section>
         <section class="question" id="recurrence">
-          <h3>Does a recurrent state help align the model with human scene representations?</h3>
-          <p class="scientific-answer">The best ventral visual cortex alignment was observed for a recurrent variant without explicit saccades in the tested comparison. The layer analysis compared its state with both the input embeddings and a sequential averaging baseline.</p>
-          <p class="locator"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F4">Figs. 3–4</a></p>
+          <h3><a href="#recurrence">Does a recurrent state help align the model with human scene representations?</a></h3>
+          <p class="scientific-answer">Yes. Memory improved next-glimpse predictions as the sequence unfolded. In the best-aligned model, the recurrent state also matched ventral visual cortex more closely as the model saw more of the scene. Simply averaging the features of successive glimpses produced a smaller gain.</p>
+          <div class="references"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F2">Prediction, Fig. 2</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F4">Brain alignment, Fig. 4</a><a href="https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/paper_plots.ipynb">Analysis notebook</a></div>
         </section>
-          </div>
+        <section class="question" id="spatial-retrieval">
+          <h3><a href="#spatial-retrieval">Can a model retrieve what it saw at a previously visited location?</a></h3>
+          <p class="scientific-answer">Yes. Given the direction and distance of each eye movement, the recurrent model retrieved the features it had seen at a location, even when the glimpses came from unrelated scenes. In a further control, the released code draws individual values with replacement from a shared pool. The paper describes this step as shuffling values within each glimpse.</p>
+          <div class="references"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=content-location%20memory">Results and Supplementary Fig. S4B</a><a href="https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/gpn_analysis.ipynb">Model notebook</a><a href="https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/PAPER_AUDIT.md#differences-and-qualifications">Reproduction notes</a></div>
+        </section>
+        <section class="question" id="fixation-order">
+          <h3><a href="#fixation-order">Does fixation order matter when training a model to predict visual cortex representations?</a></h3>
+          <p class="scientific-answer">For GPN-R with a ResNet-50 SimCLR backbone, the original order of simulated fixations improved mean alignment with ventral visual cortex by 0.013 in R². The comparison kept the first glimpse fixed and permuted the remaining locations within each scene.</p>
+          <div class="references"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=Supplementary%20Materials">Supplementary Fig. S1</a><a href="https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/paper_plots.ipynb">Analysis notebook</a></div>
+        </section>
+        <section class="question" id="where-to-look">
+          <h3><a href="#where-to-look">How much of the brain alignment can be explained by centre bias alone?</a></h3>
+          <p class="scientific-answer">Sampling from the pooled, centre-biased distribution of fixations improved mean R² by 0.031 over uniform sampling. Using the locations selected for each particular scene, with their order scrambled, added 0.043. These are successive comparisons for the same model and visual backbone.</p>
+          <div class="references"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=Supplementary%20Materials">Supplementary Fig. S1</a><a href="https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/paper_plots.ipynb">Analysis notebook</a></div>
+        </section></div>
+        </section>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The networks learned from simulated scanpaths and features supplied by pretrained visual models. The fMRI comparison shows that next-glimpse prediction can give rise to scene representations like those measured in people. It leaves open whether people learn them through the same objective.</p><div class="references"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=Discussion">Methods and discussion</a></div></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Sushrut Thorat, Adrien Doerig, Alexander Kroner, Carmen Amme, Tim C. Kietzmann (2026). Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex. Science Advances, 12(43), eaee1955. <a href="https://doi.org/10.1126/sciadv.aee1955">doi.org/10.1126/sciadv.aee1955</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="glimpse-prediction-networks.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@article{Thorat2026-glimpse-prediction-networks,
+  author = {Sushrut Thorat and Adrien Doerig and Alexander Kroner and Carmen Amme and Tim C. Kietzmann},
+  title = {{Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex}},
+  year = {2026},
+  url = {https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/},
+  doi = {10.1126/sciadv.aee1955},
+  journal = {Science Advances},
+  volume = {12},
+  number = {43},
+  pages = {eaee1955}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

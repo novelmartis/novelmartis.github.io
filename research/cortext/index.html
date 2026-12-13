@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Can you ask different questions about the same brain response?">
+  <meta name="description" content="CorText feeds a language model with fMRI activity recorded while people viewed natural scenes. The same decoder can produce captions and answer questions about the viewed image.">
   <meta name="robots" content="index, follow">
   <title>Brain-language fusion enables interactive neural readout and in-silico experimentation · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/cortext/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/cortext/", "name": "Brain-language fusion enables interactive neural readout and in-silico experimentation", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2509.23941", "url": "https://arxiv.org/abs/2509.23941", "headline": "Brain-language fusion enables interactive neural readout and in-silico experimentation", "datePublished": "2025", "author": [{"@type": "Person", "name": "Victoria Bosch"}, {"@type": "Person", "name": "Daniel Anthes"}, {"@type": "Person", "name": "Adrien Doerig"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Peter König"}, {"@type": "Person", "name": "Tim C. Kietzmann"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/cortext/", "name": "Brain-language fusion enables interactive neural readout and in-silico experimentation", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2509.23941", "url": "https://arxiv.org/abs/2509.23941", "headline": "Brain-language fusion enables interactive neural readout and in-silico experimentation", "description": "CorText feeds a language model with fMRI activity recorded while people viewed natural scenes. The same decoder can produce captions and answer questions about the viewed image.", "datePublished": "2025", "author": [{"@type": "Person", "name": "Victoria Bosch"}, {"@type": "Person", "name": "Daniel Anthes"}, {"@type": "Person", "name": "Adrien Doerig"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Peter König"}, {"@type": "Person", "name": "Tim C. Kietzmann"}], "abstract": "Large language models (LLMs) have revolutionized human-machine interaction, and have been extended by embedding diverse modalities such as images into a shared language space. Yet, neural decoding has remained constrained by static, non-interactive methods. We introduce CorText, a framework that integrates neural activity directly into the latent space of an LLM, enabling open-ended, natural language interaction with brain data. Trained on fMRi data recorded during viewing of natural scenes, CorText generates accurate image captions and can answer more detailed questions better than controls, while having access to neural data only. We showcase that CorText achieves zero-shot generalization beyond semantic categories seen during training. Furthermore, we present a counterfactual analysis that emulates in-silico cortical microstimulation. These advances mark a shift from passive decoding toward generative, flexible interfaces between brain activity and language.", "identifier": "arXiv:2509.23941"}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -23,31 +24,56 @@
           <p class="eyebrow">Preprint · arXiv · 2025</p>
           <h1>Brain-language fusion enables interactive neural readout and in-silico experimentation</h1>
           <p class="byline">Victoria Bosch, Daniel Anthes, Adrien Doerig, Sushrut Thorat, Peter König, Tim C. Kietzmann</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2509.23941">Read paper</a></li><li><a href="https://init-self.com/projects/cortext/">Project and demos</a></li><li><a href="https://naturalscenesdataset.org/">Natural Scenes Dataset</a></li></ul>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2509.23941">Read paper</a></li><li><a href="https://init-self.com/projects/cortext/">Project and demos</a></li><li><a href="https://naturalscenesdataset.org/">Natural Scenes Dataset</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#ask-twice">Can you ask different questions about the same brain response?</a></li><li><a href="#heldout">Can it describe objects from a category excluded during training?</a></li><li><a href="#virtual-stimulation">What happens if you increase or reduce a region’s input to the decoder?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="ask-twice">
-          <h3>Can you ask different questions about the same brain response?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">Can you ask several different questions of the same brain recording?</h3><p class="finding">CorText feeds a language model with fMRI activity recorded while people viewed natural scenes. The same decoder can produce captions and answer questions about the viewed image.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">Large language models (LLMs) have revolutionized human-machine interaction, and have been extended by embedding diverse modalities such as images into a shared language space. Yet, neural decoding has remained constrained by static, non-interactive methods. We introduce CorText, a framework that integrates neural activity directly into the latent space of an LLM, enabling open-ended, natural language interaction with brain data. Trained on fMRi data recorded during viewing of natural scenes, CorText generates accurate image captions and can answer more detailed questions better than controls, while having access to neural data only. We showcase that CorText achieves zero-shot generalization beyond semantic categories seen during training. Furthermore, we present a counterfactual analysis that emulates in-silico cortical microstimulation. These advances mark a shift from passive decoding toward generative, flexible interfaces between brain activity and language.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="ask-twice">
+          <h3><a href="#ask-twice">Can you ask different questions about the same brain response?</a></h3>
           <p class="scientific-answer">CorText maps visually evoked fMRI activity into a language model’s input space. It can generate captions and answer questions about the same recorded scene. The results concern stimulus-evoked activity from the Natural Scenes Dataset and its evaluation tasks.</p>
-          <p class="locator"><a href="https://arxiv.org/abs/2509.23941">Fig. 1 and Supplementary Tables S2–S9</a></p>
+          <div class="references"><a href="https://arxiv.org/abs/2509.23941">Fig. 1 and Supplementary Tables S2–S9</a></div>
         </section>
         <section class="question" id="heldout">
-          <h3>Can it describe objects from a category excluded during training?</h3>
+          <h3><a href="#heldout">Can it describe objects from a category excluded during training?</a></h3>
           <p class="scientific-answer">The authors held out semantic clusters containing zebras, surf-related images or aircraft and evaluated description and choice on the withheld data. This tests cluster-level generalization within the dataset.</p>
-          <p class="locator"><a href="https://arxiv.org/abs/2509.23941">Fig. 2 and Supplementary Tables S10–S15</a></p>
+          <div class="references"><a href="https://arxiv.org/abs/2509.23941">Fig. 2 and Supplementary Tables S10–S15</a></div>
         </section>
         <section class="question" id="virtual-stimulation">
-          <h3>What happens if you increase or reduce a region’s input to the decoder?</h3>
+          <h3><a href="#virtual-stimulation">What happens if you increase or reduce a region’s input to the decoder?</a></h3>
           <p class="scientific-answer">In-silico changes to signals from face-selective cortical vertices shifted people-related predictions. The intervention is on the decoder input and tests its dependence on the signal.</p>
-          <p class="locator"><a href="https://arxiv.org/abs/2509.23941">Fig. 3 and Supplementary Tables S17–S18</a></p>
+          <div class="references"><a href="https://arxiv.org/abs/2509.23941">Fig. 3 and Supplementary Tables S17–S18</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The demonstrations concern stimulus-evoked fMRI within a particular dataset. The simulated intervention changes decoder inputs and tests the decoder’s dependence on them.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Victoria Bosch, Daniel Anthes, Adrien Doerig, Sushrut Thorat, Peter König, Tim C. Kietzmann (2025). Brain-language fusion enables interactive neural readout and in-silico experimentation. arXiv. <a href="https://arxiv.org/abs/2509.23941">arXiv:2509.23941</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="cortext.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@misc{Bosch2025-cortext,
+  author = {Victoria Bosch and Daniel Anthes and Adrien Doerig and Sushrut Thorat and Peter König and Tim C. Kietzmann},
+  title = {{Brain-language fusion enables interactive neural readout and in-silico experimentation}},
+  year = {2025},
+  url = {https://arxiv.org/abs/2509.23941},
+  howpublished = {Preprint, arXiv},
+  eprint = {2509.23941},
+  archivePrefix = {arXiv}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

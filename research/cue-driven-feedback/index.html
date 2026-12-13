@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="When does a cue about what to look for improve object recognition?">
+  <meta name="description" content="A cue helps when the model’s shared representation would otherwise lose features needed to identify the object. What the model had been trained to represent mattered more than the number of hidden units.">
   <meta name="robots" content="index, follow">
   <title>The functional role of cue-driven feature-based feedback in object recognition · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/cue-driven-feedback/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/cue-driven-feedback/", "name": "The functional role of cue-driven feature-based feedback in object recognition", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://2018.ccneuro.org/proceedings/1044.pdf", "url": "https://2018.ccneuro.org/proceedings/1044.pdf", "headline": "The functional role of cue-driven feature-based feedback in object recognition", "datePublished": "2018", "author": [{"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Marcel van Gerven"}, {"@type": "Person", "name": "Marius Peelen"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/cue-driven-feedback/", "name": "The functional role of cue-driven feature-based feedback in object recognition", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://2018.ccneuro.org/proceedings/1044.pdf", "url": "https://2018.ccneuro.org/proceedings/1044.pdf", "headline": "The functional role of cue-driven feature-based feedback in object recognition", "description": "A cue helps when the model’s shared representation would otherwise lose features needed to identify the object. What the model had been trained to represent mattered more than the number of hidden units.", "datePublished": "2018", "author": [{"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Marcel van Gerven"}, {"@type": "Person", "name": "Marius Peelen"}], "abstract": "Visual object recognition is not a trivial task, especially when the objects are degraded or surrounded by clutter or presented briefly. External cues (such as verbal cues or visual context) can boost recognition performance in such conditions. In this work, we build an artificial neural network to model the interaction between the object processing stream (OPS) and the cue. We study the effects of varying neural and representational capacities of the OPS on the performance boost provided by cue-driven feature-based feedback in the OPS. We observe that the feedback provides performance boosts only if the category-specific features about the objects cannot be fully represented in the OPS. This representational limit is more dependent on task demands than neural capacity. We also observe that the feedback scheme trained to maximise recognition performance boost is not the same as tuning-based feedback, and actually performs better than tuning-based feedback."}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -23,26 +24,49 @@
           <p class="eyebrow">Conference paper · CCN · 2018</p>
           <h1>The functional role of cue-driven feature-based feedback in object recognition</h1>
           <p class="byline">Sushrut Thorat, Marcel van Gerven, Marius Peelen</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://2018.ccneuro.org/proceedings/1044.pdf">Read paper</a></li><li><a href="https://arxiv.org/abs/1903.10446">Preprint</a></li></ul>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://2018.ccneuro.org/proceedings/1044.pdf">Read paper</a></li><li><a href="https://arxiv.org/abs/1903.10446">Preprint</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#capacity">When does a cue about what to look for improve object recognition?</a></li><li><a href="#geometry">What did the cue change in the network’s representations?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="capacity">
-          <h3>When does a cue about what to look for improve object recognition?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">When does a cue help a visual model recognise an object in clutter?</h3><p class="finding">A cue helps when the model’s shared representation would otherwise lose features needed to identify the object. What the model had been trained to represent mattered more than the number of hidden units.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">Visual object recognition is not a trivial task, especially when the objects are degraded or surrounded by clutter or presented briefly. External cues (such as verbal cues or visual context) can boost recognition performance in such conditions. In this work, we build an artificial neural network to model the interaction between the object processing stream (OPS) and the cue. We study the effects of varying neural and representational capacities of the OPS on the performance boost provided by cue-driven feature-based feedback in the OPS. We observe that the feedback provides performance boosts only if the category-specific features about the objects cannot be fully represented in the OPS. This representational limit is more dependent on task demands than neural capacity. We also observe that the feedback scheme trained to maximise recognition performance boost is not the same as tuning-based feedback, and actually performs better than tuning-based feedback.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="capacity">
+          <h3><a href="#capacity">When does a cue about what to look for improve object recognition?</a></h3>
           <p class="scientific-answer">The cue gave a larger boost when the model had been trained to represent single objects and was tested on cluttered or blurred objects. The experiments varied representational capacity and hidden-layer width separately. This is a result about the tested network and training regime.</p>
-          <p class="locator"><a href="https://2018.ccneuro.org/proceedings/1044.pdf#page=3">Results and Discussion, Fig. 3</a></p>
+          <div class="references"><a href="https://2018.ccneuro.org/proceedings/1044.pdf#page=3">Results and Discussion, Fig. 3</a></div>
         </section>
         <section class="question" id="geometry">
-          <h3>What did the cue change in the network’s representations?</h3>
+          <h3><a href="#geometry">What did the cue change in the network’s representations?</a></h3>
           <p class="scientific-answer">In the example with blur and limited representational capacity, an informative cue made the cued object’s hidden-layer representation more distinctive in the category-level similarity analysis.</p>
-          <p class="locator"><a href="https://2018.ccneuro.org/proceedings/1044.pdf#page=3">Fig. 4</a></p>
+          <div class="references"><a href="https://2018.ccneuro.org/proceedings/1044.pdf#page=3">Fig. 4</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The study manipulates training and width in a model. The result motivates a role for cue-driven feedback in vision that would need to be tested in people.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Sushrut Thorat, Marcel van Gerven, Marius Peelen (2018). The functional role of cue-driven feature-based feedback in object recognition. CCN. <a href="https://2018.ccneuro.org/proceedings/1044.pdf">Publication record</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="cue-driven-feedback.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@inproceedings{Thorat2018-cue-driven-feedback,
+  author = {Sushrut Thorat and Marcel van Gerven and Marius Peelen},
+  title = {{The functional role of cue-driven feature-based feedback in object recognition}},
+  year = {2018},
+  url = {https://2018.ccneuro.org/proceedings/1044.pdf},
+  booktitle = {CCN}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

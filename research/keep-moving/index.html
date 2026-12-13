@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Which activation changes can an old classifier tolerate?">
+  <meta name="description" content="For a fixed linear readout, representations can change along directions that leave the old outputs untouched. The paper shows how to identify those directions and tests how much useful learning some stability methods suppress.">
   <meta name="robots" content="index, follow">
   <title>Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/keep-moving/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/keep-moving/", "name": "Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://proceedings.mlr.press/v274/anthes25a.html", "url": "https://proceedings.mlr.press/v274/anthes25a.html", "headline": "Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks", "datePublished": "2025", "author": [{"@type": "Person", "name": "Daniel Anthes"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Peter König"}, {"@type": "Person", "name": "Tim C. Kietzmann"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/keep-moving/", "name": "Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://proceedings.mlr.press/v274/anthes25a.html", "url": "https://proceedings.mlr.press/v274/anthes25a.html", "headline": "Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks", "description": "For a fixed linear readout, representations can change along directions that leave the old outputs untouched. The paper shows how to identify those directions and tests how much useful learning some stability methods suppress.", "datePublished": "2025", "author": [{"@type": "Person", "name": "Daniel Anthes"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Peter König"}, {"@type": "Person", "name": "Tim C. Kietzmann"}], "abstract": "Continual learning algorithms strive to acquire new knowledge while preserving prior information. Often, these algorithms emphasise stability and restrict network updates upon learning new tasks. In many cases, such restrictions come at a cost to the model’s plasticity, i.e. the model’s ability to adapt to the requirements of a new task. But is all change detrimental? Here, we approach this question by proposing that activation spaces in neural networks can be decomposed into two subspaces: a readout range in which change affects prior tasks and a null space in which change does not alter prior performance. Based on experiments with this novel technique, we show that, indeed, not all activation change is associated with forgetting. Instead, only change in the subspace visible to the readout of a task can lead to decreased stability, while restricting change outside of this subspace is associated only with a loss of plasticity. Analysing various commonly used algorithms, we show that regularisation-based techniques do not fully disentangle the two spaces and, as a result, restrict plasticity more than need be. We expand our results by investigating a linear model in which we can manipulate learning in the two subspaces directly and thus causally link activation changes to stability and plasticity. For hierarchical, nonlinear cases, we present an approximation that enables us to estimate functionally relevant subspaces at every layer of a deep nonlinear network, corroborating our previous insights. Together, this work provides novel means to derive insights into the mechanisms behind stability and plasticity in continual learning and may serve as a diagnostic tool to guide developments of future continual learning algorithms that stabilise inference while allowing maximal space for learning."}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -22,27 +23,52 @@
         <header class="hero paper-hero">
           <p class="eyebrow">Conference paper · CoLLAs 2024 · PMLR 274 · 2025</p>
           <h1>Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks</h1>
-          <p class="byline">Daniel Anthes, Sushrut Thorat, Peter König, Tim C. Kietzmann</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://proceedings.mlr.press/v274/anthes25a.html">Read paper</a></li><li><a href="https://arxiv.org/abs/2310.04741">Preprint</a></li><li><a href="https://github.com/KietzmannLab/keep-moving">Replication code</a></li></ul>
+          <p class="byline">Daniel Anthes, Sushrut Thorat, Peter König, Tim C. Kietzmann<span class="equal">Daniel Anthes and Sushrut Thorat contributed equally.</span></p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://proceedings.mlr.press/v274/anthes25a.html">Read paper</a></li><li><a href="https://arxiv.org/abs/2310.04741">Preprint</a></li><li><a href="https://github.com/KietzmannLab/keep-moving">Replication code</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#nullspace">Which activation changes can an old classifier tolerate?</a></li><li><a href="#deep-network">Can protecting only the directions relevant to previous tasks improve the stability–plasticity trade-off?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="nullspace">
-          <h3>Which activation changes can an old classifier tolerate?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">Which changes can a network make while leaving an old task intact?</h3><p class="finding">For a fixed linear readout, representations can change along directions that leave the old outputs untouched. The paper shows how to identify those directions and tests how much useful learning some stability methods suppress.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">Continual learning algorithms strive to acquire new knowledge while preserving prior information. Often, these algorithms emphasise stability and restrict network updates upon learning new tasks. In many cases, such restrictions come at a cost to the model’s plasticity, i.e. the model’s ability to adapt to the requirements of a new task. But is all change detrimental? Here, we approach this question by proposing that activation spaces in neural networks can be decomposed into two subspaces: a readout range in which change affects prior tasks and a null space in which change does not alter prior performance. Based on experiments with this novel technique, we show that, indeed, not all activation change is associated with forgetting. Instead, only change in the subspace visible to the readout of a task can lead to decreased stability, while restricting change outside of this subspace is associated only with a loss of plasticity. Analysing various commonly used algorithms, we show that regularisation-based techniques do not fully disentangle the two spaces and, as a result, restrict plasticity more than need be. We expand our results by investigating a linear model in which we can manipulate learning in the two subspaces directly and thus causally link activation changes to stability and plasticity. For hierarchical, nonlinear cases, we present an approximation that enables us to estimate functionally relevant subspaces at every layer of a deep nonlinear network, corroborating our previous insights. Together, this work provides novel means to derive insights into the mechanisms behind stability and plasticity in continual learning and may serve as a diagnostic tool to guide developments of future continual learning algorithms that stabilise inference while allowing maximal space for learning.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="nullspace">
+          <h3><a href="#nullspace">Which activation changes can an old classifier tolerate?</a></h3>
           <p class="scientific-answer">For a fixed linear readout, changes in its null space leave its outputs unchanged. The analysis decomposes updates into components visible and invisible to old tasks, then finds that common continual-learning methods also suppress some of the invisible changes.</p>
-          <p class="locator"><a href="https://proceedings.mlr.press/v274/anthes25a.html">§§2–3, Figs. 1–2</a></p>
+          <div class="references"><a href="https://proceedings.mlr.press/v274/anthes25a.html">§§2–3, Figs. 1–2</a></div>
         </section>
         <section class="question" id="deep-network">
-          <h3>Can protecting only the directions relevant to previous tasks improve the stability–plasticity trade-off?</h3>
+          <h3><a href="#deep-network">Can protecting only the directions relevant to previous tasks improve the stability–plasticity trade-off?</a></h3>
           <p class="scientific-answer">The linear network gives a case where restricting change to the null space preserves old outputs. For nonlinear networks the authors estimate sensitive directions using gradients and show a better trade-off than the tested EWC baseline on split CIFAR-10.</p>
-          <p class="locator"><a href="https://proceedings.mlr.press/v274/anthes25a.html">§§4–5, Figs. 3–4</a></p>
+          <div class="references"><a href="https://proceedings.mlr.press/v274/anthes25a.html">§§4–5, Figs. 3–4</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The linear decomposition is exact for a fixed readout. The extension to hidden layers of nonlinear models uses a local approximation.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Daniel Anthes, Sushrut Thorat, Peter König, Tim C. Kietzmann (2025). Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks. CoLLAs 2024 · PMLR 274, 274. <a href="https://proceedings.mlr.press/v274/anthes25a.html">Publication record</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="keep-moving.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@inproceedings{Anthes2025-keep-moving,
+  author = {Daniel Anthes and Sushrut Thorat and Peter König and Tim C. Kietzmann},
+  title = {{Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks}},
+  year = {2025},
+  url = {https://proceedings.mlr.press/v274/anthes25a.html},
+  booktitle = {Proceedings of the 3rd Conference on Lifelong Learning Agents},
+  volume = {274},
+  series = {Proceedings of Machine Learning Research}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

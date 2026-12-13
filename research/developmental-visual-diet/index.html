@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Does training on a model of developing human vision change what a classifier relies on?">
+  <meta name="description" content="Training with a curriculum that gradually changes acuity, contrast sensitivity and colour shifted models toward using shape. The models also improved on abstract shape recognition and several robustness tests.">
   <meta name="robots" content="index, follow">
   <title>Adopting a human developmental visual diet yields robust and shape-based AI vision · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/developmental-visual-diet/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/developmental-visual-diet/", "name": "Adopting a human developmental visual diet yields robust and shape-based AI vision", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://doi.org/10.1038/s42256-026-01228-6", "url": "https://doi.org/10.1038/s42256-026-01228-6", "headline": "Adopting a human developmental visual diet yields robust and shape-based AI vision", "datePublished": "2026", "author": [{"@type": "Person", "name": "Zejin Lu"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Radoslaw M. Cichy"}, {"@type": "Person", "name": "Tim C. Kietzmann"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/developmental-visual-diet/", "name": "Adopting a human developmental visual diet yields robust and shape-based AI vision", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://doi.org/10.1038/s42256-026-01228-6", "url": "https://doi.org/10.1038/s42256-026-01228-6", "headline": "Adopting a human developmental visual diet yields robust and shape-based AI vision", "description": "Training with a curriculum that gradually changes acuity, contrast sensitivity and colour shifted models toward using shape. The models also improved on abstract shape recognition and several robustness tests.", "datePublished": "2026", "author": [{"@type": "Person", "name": "Zejin Lu"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Radoslaw M. Cichy"}, {"@type": "Person", "name": "Tim C. Kietzmann"}], "abstract": "Despite years of research and the dramatic scaling of artificial intelligence (AI) systems, a striking misalignment between artificial and human vision persists. Contrary to humans, AI relies heavily on texture features rather than shape information, lacks robustness to image distortions, remains highly vulnerable to adversarial attacks, and struggles to recognize simple abstract shapes within complex backgrounds. Here, to close this gap, we take inspiration from how human vision develops from early infancy into adulthood. We quantified visual maturation by synthesizing decades of research into a novel developmental visual diet for AI vision. Guiding AI systems through this human-inspired curriculum, which considers the development of visual acuity, contrast sensitivity and colour, produces models that better align with human behaviour on every hallmark of robust vision tested, yielding strong reliance on shape information, abstract shape recognition beyond the state of the art, and higher resilience to image corruptions and adversarial attacks. Our results thus demonstrate that robust AI vision can be achieved by guiding how a model learns, not merely how much it learns, offering a resource-efficient route towards safer and more human-like artificial visual systems.", "identifier": "10.1038/s42256-026-01228-6"}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -22,32 +23,56 @@
         <header class="hero paper-hero">
           <p class="eyebrow">Journal article · Nature Machine Intelligence · 2026</p>
           <h1>Adopting a human developmental visual diet yields robust and shape-based AI vision</h1>
-          <p class="byline">Zejin Lu, Sushrut Thorat, Radoslaw M. Cichy, Tim C. Kietzmann</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://doi.org/10.1038/s42256-026-01228-6">Read paper</a></li><li><a href="https://github.com/KietzmannLab/DVD">Training and analysis code</a></li><li><a href="https://doi.org/10.5281/zenodo.17192363">Archived release</a></li></ul>
+          <p class="byline">Zejin Lu, Sushrut Thorat, Radoslaw M. Cichy, Tim C. Kietzmann<span class="equal">Zejin Lu and Sushrut Thorat contributed equally.</span></p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://doi.org/10.1038/s42256-026-01228-6">Read paper</a></li><li><a href="https://github.com/KietzmannLab/DVD">Training and analysis code</a></li><li><a href="https://doi.org/10.5281/zenodo.17192363">Archived release</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#developmental-diet">Does training on a model of developing human vision change what a classifier relies on?</a></li><li><a href="#beyond-blur">Which part of the developmental diet drove the shape bias?</a></li><li><a href="#shape-benchmark">Is a cue-conflict shape score enough to tell whether a model uses shape well?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="developmental-diet">
-          <h3>Does training on a model of developing human vision change what a classifier relies on?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">Can a model learn more robust vision by starting with the visual diet of an infant?</h3><p class="finding">Training with a curriculum that gradually changes acuity, contrast sensitivity and colour shifted models toward using shape. The models also improved on abstract shape recognition and several robustness tests.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">Despite years of research and the dramatic scaling of artificial intelligence (AI) systems, a striking misalignment between artificial and human vision persists. Contrary to humans, AI relies heavily on texture features rather than shape information, lacks robustness to image distortions, remains highly vulnerable to adversarial attacks, and struggles to recognize simple abstract shapes within complex backgrounds. Here, to close this gap, we take inspiration from how human vision develops from early infancy into adulthood. We quantified visual maturation by synthesizing decades of research into a novel developmental visual diet for AI vision. Guiding AI systems through this human-inspired curriculum, which considers the development of visual acuity, contrast sensitivity and colour, produces models that better align with human behaviour on every hallmark of robust vision tested, yielding strong reliance on shape information, abstract shape recognition beyond the state of the art, and higher resilience to image corruptions and adversarial attacks. Our results thus demonstrate that robust AI vision can be achieved by guiding how a model learns, not merely how much it learns, offering a resource-efficient route towards safer and more human-like artificial visual systems.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="developmental-diet">
+          <h3><a href="#developmental-diet">Does training on a model of developing human vision change what a classifier relies on?</a></h3>
           <p class="scientific-answer">The developmental visual diet varies acuity, contrast sensitivity and color processing through training. Compared with high-resolution training, the tested models relied more on shape in cue-conflict tests and were more robust on several distortion benchmarks.</p>
-          <p class="locator"><a href="https://doi.org/10.1038/s42256-026-01228-6">Results, developmental diet and robustness comparisons</a></p>
+          <div class="references"><a href="https://doi.org/10.1038/s42256-026-01228-6">Results, developmental diet and robustness comparisons</a></div>
         </section>
         <section class="question" id="beyond-blur">
-          <h3>Which part of the developmental diet drove the shape bias?</h3>
+          <h3><a href="#beyond-blur">Which part of the developmental diet drove the shape bias?</a></h3>
           <p class="scientific-answer">The factorial analysis implicated the development of contrast sensitivity beyond the effect of blur. Full developmental training produced the most consistent shape bias across the tested object categories.</p>
-          <p class="locator"><a href="https://doi.org/10.1038/s42256-026-01228-6">Results, component ablations and Supplementary Fig. 11</a></p>
+          <div class="references"><a href="https://doi.org/10.1038/s42256-026-01228-6">Results, component ablations and Supplementary Fig. 11</a></div>
         </section>
         <section class="question" id="shape-benchmark">
-          <h3>Is a cue-conflict shape score enough to tell whether a model uses shape well?</h3>
+          <h3><a href="#shape-benchmark">Is a cue-conflict shape score enough to tell whether a model uses shape well?</a></h3>
           <p class="scientific-answer">Style-transfer training yielded a strong cue-conflict shape score but poor recognition of abstract shapes embedded in natural scenes. Comparing multiple tests distinguishes reliance on shape in one paradigm from broader shape-processing competence.</p>
-          <p class="locator"><a href="https://doi.org/10.1038/s42256-026-01228-6">Results and Discussion, abstract shapes in natural scenes</a></p>
+          <div class="references"><a href="https://doi.org/10.1038/s42256-026-01228-6">Results and Discussion, abstract shapes in natural scenes</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The curriculum approximates aspects of early visual development. The benchmarks show which capabilities changed in the tested models.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Zejin Lu, Sushrut Thorat, Radoslaw M. Cichy, Tim C. Kietzmann (2026). Adopting a human developmental visual diet yields robust and shape-based AI vision. Nature Machine Intelligence. <a href="https://doi.org/10.1038/s42256-026-01228-6">doi.org/10.1038/s42256-026-01228-6</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="developmental-visual-diet.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@article{Lu2026-developmental-visual-diet,
+  author = {Zejin Lu and Sushrut Thorat and Radoslaw M. Cichy and Tim C. Kietzmann},
+  title = {{Adopting a human developmental visual diet yields robust and shape-based AI vision}},
+  year = {2026},
+  url = {https://doi.org/10.1038/s42256-026-01228-6},
+  doi = {10.1038/s42256-026-01228-6},
+  journal = {Nature Machine Intelligence}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Can a network infer an unannounced rule change from its mistakes?">
+  <meta name="description" content="WiNN uses errors to update an internal guess about the current rule. That guess redirects attention without immediately rewriting the network’s learned features. On an image-based card sorting task, the model adapted in fewer examples than controls that relied on weight updates.">
   <meta name="robots" content="index, follow">
   <title>Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing · Sushrut Thorat</title>
   <link rel="canonical" href="https://www.sushrutthorat.com/research/sparks-of-cognitive-flexibility/">
   <link rel="icon" href="../../favicon.ico">
   <link rel="stylesheet" href="../research.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/sparks-of-cognitive-flexibility/", "name": "Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2502.15634", "url": "https://arxiv.org/abs/2502.15634", "headline": "Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing", "datePublished": "2025", "author": [{"@type": "Person", "name": "Rowan P. Sommers"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Daniel Anthes"}, {"@type": "Person", "name": "Tim C. Kietzmann"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://www.sushrutthorat.com/research/sparks-of-cognitive-flexibility/", "name": "Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing", "mainEntity": {"@type": "ScholarlyArticle", "@id": "https://arxiv.org/abs/2502.15634", "url": "https://arxiv.org/abs/2502.15634", "headline": "Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing", "description": "WiNN uses errors to update an internal guess about the current rule. That guess redirects attention without immediately rewriting the network’s learned features. On an image-based card sorting task, the model adapted in fewer examples than controls that relied on weight updates.", "datePublished": "2025", "author": [{"@type": "Person", "name": "Rowan P. Sommers"}, {"@type": "Person", "name": "Sushrut Thorat"}, {"@type": "Person", "name": "Daniel Anthes"}, {"@type": "Person", "name": "Tim C. Kietzmann"}], "abstract": "Flexible cognition demands discovering hidden rules to quickly adapt stimulus-response mappings. Standard neural networks struggle in such tasks requiring rapid, context-driven remapping. Recently, Hummos (2023) introduced a fast-and-slow learning algorithm to mitigate this shortcoming, but its scalability to complex, image-computable tasks was unclear. Here, we propose the Wisconsin Neural Network (WiNN), which extends Hummos’ fast-and-slow learning to image-computable tasks demanding flexible rule-based behavior. WiNN employs a pretrained convolutional neural network for vision, coupled with an adjustable “context state” that guides attention to relevant features. If WiNN produces an incorrect response, it first iteratively updates its context state to refocus attention on task-relevant cues, then performs minimal parameter updates to attention and readout layers. This strategy preserves generalizable representations in the sensory and attention networks, reducing catastrophic forgetting. We evaluate WiNN on an image-based extension of the Wisconsin Card Sorting Task, revealing several markers of cognitive flexibility: (i) WiNN autonomously infers underlying rules, (ii) requires fewer examples to do so than control models reliant on large-scale parameter updates, (iii) can perform context-based rule inference solely via context-state adjustments—further enhanced by slow updates of attention and readout parameters, and (iv) generalizes to unseen compositional rules through context-state updates alone. By blending fast context inference with targeted attentional guidance, WiNN achieves “sparks” of flexibility. This approach offers a path toward context-sensitive models that retain knowledge while rapidly adapting to complex, rule-based tasks.", "identifier": "arXiv:2502.15634"}}</script>
+  <script src="../cite.js" defer></script>
 </head>
 <body>
   <div class="page">
@@ -22,27 +23,52 @@
         <header class="hero paper-hero">
           <p class="eyebrow">Preprint · arXiv · 2025</p>
           <h1>Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing</h1>
-          <p class="byline">Rowan P. Sommers, Sushrut Thorat, Daniel Anthes, Tim C. Kietzmann</p>
-          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2502.15634">Read paper</a></li><li><a href="https://2025.ccneuro.org/poster/?id=9ar0on3fvb">Conference poster</a></li></ul>
+          <p class="byline">Rowan P. Sommers, Sushrut Thorat, Daniel Anthes, Tim C. Kietzmann<span class="equal">Rowan P. Sommers and Sushrut Thorat contributed equally.</span></p>
+          <ul class="resources" aria-label="Paper and resources"><li class="primary"><a href="https://arxiv.org/abs/2502.15634">Read paper</a></li><li><a href="https://2025.ccneuro.org/poster/?id=9ar0on3fvb">Conference poster</a></li><li><a href="#citation">Cite</a></li></ul>
         </header>
-        <nav class="jump" aria-labelledby="jump-title">
-          <h2 class="section-label eyebrow" id="jump-title">On this page</h2>
-          <ul><li><a href="#hidden-rule">Can a network infer an unannounced rule change from its mistakes?</a></li><li><a href="#fast-slow">What has to be learned before changing context alone becomes sufficient?</a></li></ul>
-        </nav>
-        <section class="evidence" aria-labelledby="evidence-title">
-          <h2 class="section-label eyebrow" id="evidence-title">Questions and evidence</h2>
-          <div>
-        <section class="question" id="hidden-rule">
-          <h3>Can a network infer an unannounced rule change from its mistakes?</h3>
+        <section class="row" id="overview" aria-labelledby="overview-title">
+          <div class="margin"><h2 class="eyebrow" id="overview-title">Main finding</h2></div>
+          <div class="copy"><h3 class="lead-question">How can a network discover that the rules of a task have changed?</h3><p class="finding">WiNN uses errors to update an internal guess about the current rule. That guess redirects attention without immediately rewriting the network’s learned features. On an image-based card sorting task, the model adapted in fewer examples than controls that relied on weight updates.</p></div>
+        </section>
+        <section class="row" id="abstract" aria-labelledby="abstract-title">
+          <div class="margin"><h2 class="eyebrow" id="abstract-title">Abstract</h2></div>
+          <div class="copy"><p class="abstract">Flexible cognition demands discovering hidden rules to quickly adapt stimulus-response mappings. Standard neural networks struggle in such tasks requiring rapid, context-driven remapping. Recently, Hummos (2023) introduced a fast-and-slow learning algorithm to mitigate this shortcoming, but its scalability to complex, image-computable tasks was unclear. Here, we propose the Wisconsin Neural Network (WiNN), which extends Hummos’ fast-and-slow learning to image-computable tasks demanding flexible rule-based behavior. WiNN employs a pretrained convolutional neural network for vision, coupled with an adjustable “context state” that guides attention to relevant features. If WiNN produces an incorrect response, it first iteratively updates its context state to refocus attention on task-relevant cues, then performs minimal parameter updates to attention and readout layers. This strategy preserves generalizable representations in the sensory and attention networks, reducing catastrophic forgetting. We evaluate WiNN on an image-based extension of the Wisconsin Card Sorting Task, revealing several markers of cognitive flexibility: (i) WiNN autonomously infers underlying rules, (ii) requires fewer examples to do so than control models reliant on large-scale parameter updates, (iii) can perform context-based rule inference solely via context-state adjustments—further enhanced by slow updates of attention and readout parameters, and (iv) generalizes to unseen compositional rules through context-state updates alone. By blending fast context inference with targeted attentional guidance, WiNN achieves “sparks” of flexibility. This approach offers a path toward context-sensitive models that retain knowledge while rapidly adapting to complex, rule-based tasks.</p></div>
+        </section>
+        <section class="row" id="questions" aria-labelledby="questions-title">
+          <div class="margin"><h2 class="eyebrow" id="questions-title">Questions and evidence</h2><a class="enlarge" href="#abstract">↑ Abstract</a></div>
+          <div class="copy">        <section class="question" id="hidden-rule">
+          <h3><a href="#hidden-rule">Can a network infer an unannounced rule change from its mistakes?</a></h3>
           <p class="scientific-answer">WiNN uses fast updates to a context state after errors, alongside slower training of attention and readout weights. On blocks with hidden stimulus–response rules, this setup adapted faster and generalized better to held-out images than the CNN controls.</p>
-          <p class="locator"><a href="https://arxiv.org/abs/2502.15634">Results, Fig. 2</a></p>
+          <div class="references"><a href="https://arxiv.org/abs/2502.15634">Results, Fig. 2</a></div>
         </section>
         <section class="question" id="fast-slow">
-          <h3>What has to be learned before changing context alone becomes sufficient?</h3>
+          <h3><a href="#fast-slow">What has to be learned before changing context alone becomes sufficient?</a></h3>
           <p class="scientific-answer">Ablations found that training the attention pathway mattered for context-only inference. Once the pathway had been trained, context updates alone could recover familiar rules and partially handle novel rules or new compositions.</p>
-          <p class="locator"><a href="https://arxiv.org/abs/2502.15634">Results, Fig. 3</a></p>
+          <div class="references"><a href="https://arxiv.org/abs/2502.15634">Results, Fig. 3</a></div>
+        </section></div>
         </section>
-          </div>
+        <section class="row" id="scope" aria-labelledby="scope-title">
+          <div class="margin"><h2 class="eyebrow" id="scope-title">Scope and limits</h2></div>
+          <div class="copy"><p>The study evaluates rule changes and new rule combinations in a designed visual task. It leaves open how far the approach scales beyond that task.</p></div>
+        </section>
+        <section class="row" id="citation" aria-labelledby="citation-title">
+          <div class="margin"><h2 class="eyebrow" id="citation-title">Citation</h2></div>
+          <div class="copy"><p class="citation-text">Rowan P. Sommers, Sushrut Thorat, Daniel Anthes, Tim C. Kietzmann (2025). Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing. arXiv. <a href="https://arxiv.org/abs/2502.15634">arXiv:2502.15634</a></p>
+      <div class="cite-tools">
+        <button type="button" data-copy hidden>Copy BibTeX</button>
+        <a href="sparks-of-cognitive-flexibility.bib" download>Download .bib</a>
+        <span role="status"></span>
+      </div>
+      <details><summary>View BibTeX</summary><pre>@misc{Sommers2025-sparks-of-cognitive-flexibility,
+  author = {Rowan P. Sommers and Sushrut Thorat and Daniel Anthes and Tim C. Kietzmann},
+  title = {{Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing}},
+  year = {2025},
+  url = {https://arxiv.org/abs/2502.15634},
+  howpublished = {Preprint, arXiv},
+  eprint = {2502.15634},
+  archivePrefix = {arXiv}
+}
+</pre></details></div>
         </section>
       </article>
     </main>

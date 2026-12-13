@@ -1,11 +1,12 @@
 # novelmartis.github.io
 
-Minimal landing page plus an automated research-focus updater.
+Personal homepage, research archive and a separate research-focus updater.
 
 ## What lives here
 
-- `index.html`: the public landing page
-- `research-focus.json`: generated summary data consumed by the page
+- `index.html` contains the homepage introduction. Edit it directly to change the research question or description.
+- `research/` contains the publications index and individual work pages.
+- `research-focus.json` contains an automatically generated summary. Refreshing it leaves the homepage unchanged.
 - `update_research_focus.py`: multi-source updater
 - `.github/workflows/research-focus.yml`: scheduled daily refresh
 - `.github/workflows/validate-site.yml`: compile, test, and dry-run validation

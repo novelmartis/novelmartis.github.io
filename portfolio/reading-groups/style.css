@@ -2,7 +2,6 @@
   --paper:#f7f0e7;
   --ink:#181412;
   --muted:#60564f;
-  --soft:#8e7f73;
   --hair:rgba(24,20,18,.14);
 }
 
@@ -12,23 +11,11 @@ body{
   margin:0;
   min-height:100vh;
   color:var(--ink);
-  font:16px/1.65 "Avenir Next","Segoe UI",system-ui,sans-serif;
+  font:18px/1.55 "Gill Sans","Gill Sans MT","Avenir Next","Segoe UI",system-ui,sans-serif;
   background:
     radial-gradient(circle at 10% 12%, rgba(15,103,96,.12), transparent 26%),
     radial-gradient(circle at 82% 18%, rgba(180,82,61,.1), transparent 24%),
     linear-gradient(180deg, #fcf8f3 0%, var(--paper) 52%, #f3ebdf 100%);
-}
-
-body::before{
-  content:"";
-  position:fixed;
-  inset:0;
-  pointer-events:none;
-  background:
-    linear-gradient(90deg, transparent 0, transparent calc(100% - 1px), rgba(24,20,18,.03) calc(100% - 1px)),
-    linear-gradient(180deg, transparent 0, transparent calc(100% - 1px), rgba(24,20,18,.03) calc(100% - 1px));
-  background-size:32px 32px;
-  mask-image:linear-gradient(180deg, rgba(0,0,0,.28), transparent 78%);
 }
 
 a{color:inherit}
@@ -56,10 +43,10 @@ a{color:inherit}
 
 .eyebrow{
   margin:0 0 20px;
-  font-size:12px;
+  font-size:13px;
   letter-spacing:.16em;
   text-transform:uppercase;
-  color:var(--soft);
+  color:var(--muted);
 }
 
 .eyebrow a{
@@ -115,7 +102,7 @@ h1{
   border-radius:999px;
   background:rgba(255,255,255,.28);
   text-decoration:none;
-  font-size:12px;
+  font-size:13px;
   letter-spacing:.12em;
   text-transform:uppercase;
 }
@@ -127,7 +114,9 @@ h1{
   }
 
   h1{
-    font-size:46px;
+    font-size:min(12.5vw, 46px);
+    max-width:100%;
+    overflow-wrap:anywhere;
   }
 
   .intro{

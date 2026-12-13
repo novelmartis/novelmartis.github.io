@@ -42,7 +42,15 @@
         "locator": "Results and Discussion, abstract shapes in natural scenes"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/developmental-visual-diet/"
+    "main_question": "Can a model learn more robust vision by starting with the visual diet of an infant?",
+    "summary": "Training with a curriculum that gradually changes acuity, contrast sensitivity and colour shifted models toward using shape. The models also improved on abstract shape recognition and several robustness tests.",
+    "scope": "The curriculum approximates aspects of early visual development. The benchmarks show which capabilities changed in the tested models.",
+    "equal_credit": "Zejin Lu and Sushrut Thorat contributed equally.",
+    "abstract": "Despite years of research and the dramatic scaling of artificial intelligence (AI) systems, a striking misalignment between artificial and human vision persists. Contrary to humans, AI relies heavily on texture features rather than shape information, lacks robustness to image distortions, remains highly vulnerable to adversarial attacks, and struggles to recognize simple abstract shapes within complex backgrounds. Here, to close this gap, we take inspiration from how human vision develops from early infancy into adulthood. We quantified visual maturation by synthesizing decades of research into a novel developmental visual diet for AI vision. Guiding AI systems through this human-inspired curriculum, which considers the development of visual acuity, contrast sensitivity and colour, produces models that better align with human behaviour on every hallmark of robust vision tested, yielding strong reliance on shape information, abstract shape recognition beyond the state of the art, and higher resilience to image corruptions and adversarial attacks. Our results thus demonstrate that robust AI vision can be achieved by guiding how a model learns, not merely how much it learns, offering a resource-efficient route towards safer and more human-like artificial visual systems.",
+    "page": "https://www.sushrutthorat.com/research/developmental-visual-diet/",
+    "description": "Training with a curriculum that gradually changes acuity, contrast sensitivity and colour shifted models toward using shape. The models also improved on abstract shape recognition and several robustness tests.",
+    "citation": "Zejin Lu, Sushrut Thorat, Radoslaw M. Cichy, Tim C. Kietzmann (2026). Adopting a human developmental visual diet yields robust and shape-based AI vision. Nature Machine Intelligence.",
+    "bibtex": "@article{Lu2026-developmental-visual-diet,\n  author = {Zejin Lu and Sushrut Thorat and Radoslaw M. Cichy and Tim C. Kietzmann},\n  title = {{Adopting a human developmental visual diet yields robust and shape-based AI vision}},\n  year = {2026},\n  url = {https://doi.org/10.1038/s42256-026-01228-6},\n  doi = {10.1038/s42256-026-01228-6},\n  journal = {Nature Machine Intelligence}\n}\n"
   },
   {
     "slug": "partial-report-expectation-bias",
@@ -81,7 +89,17 @@
         "locator": "§3.2, Fig. 2 and Discussion"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/partial-report-expectation-bias/"
+    "main_question": "When people report an inverted letter as upright, did it look upright?",
+    "summary": "People could identify an uncued inverted letter above an absent-letter baseline, but chose “upright” about as readily for letters that were never shown. The result gives a way to distinguish the information that survives a brief display from a bias in what people report.",
+    "scope": "The controls challenge a perceptual interpretation of this error. The task leaves broader questions about the richness of visual experience open.",
+    "bib_fields": {
+      "pages": "103964"
+    },
+    "abstract": "There is debate about how many items can be represented in visual consciousness at once. Evidence against the view that visual consciousness consists of many detailed items has come from a study using the partial-report paradigm. De Gardelle et al. (2009) showed that rotated letters shown in non-cued (i.e., unattended) parts of a briefly presented letter array are sometimes illusorily perceived as upright. Presumably, the expectation that letters are generally seen upright modulated a rotated letter’s visual representation towards an upright one. The present study elaborates on this finding by comparing reports of rotated letters to two kinds of controls: letters shown upright, and letters that were not shown in the preceding stimulus. Results showed that participants were able to discriminate non-cued letters from not-shown letters, providing evidence that such letters remained available for some time after stimulus offset. This was found for letters that were shown upright but also for letters shown inverted. Upright letters were reported as upright more often than not-shown letters were, showing that information about letter orientation was preserved. Inverted letters were also reported as upright but, importantly, not more so than not-shown letters were. This replicates the earlier finding that inverted letters can be reported as upright but shows that such errors might be attributable to non-perceptual stages of processing. Post-perceptual biases influencing reports of visual representations might present a new ground to distinguish between phenomenally conscious contents and reports thereof.",
+    "page": "https://www.sushrutthorat.com/research/partial-report-expectation-bias/",
+    "description": "People could identify an uncued inverted letter above an absent-letter baseline, but chose “upright” about as readily for letters that were never shown. The result gives a way to distinguish the information that survives a brief display from a bias in what people report.",
+    "citation": "Jochem G. Koopmans, Sushrut Thorat, Genevieve L. Quek, Marius V. Peelen (2026). Disentangling perceptual from non-perceptual expectation biases in short-term memory. Consciousness and Cognition, 103964.",
+    "bibtex": "@article{Koopmans2026-partial-report-expectation-bias,\n  author = {Jochem G. Koopmans and Sushrut Thorat and Genevieve L. Quek and Marius V. Peelen},\n  title = {{Disentangling perceptual from non-perceptual expectation biases in short-term memory}},\n  year = {2026},\n  url = {https://doi.org/10.1016/j.concog.2025.103964},\n  doi = {10.1016/j.concog.2025.103964},\n  journal = {Consciousness and Cognition},\n  pages = {103964}\n}\n"
   },
   {
     "slug": "coding-agents-unfamiliar-languages",
@@ -128,7 +146,14 @@
         "url": "https://arxiv.org/html/2606.10933v1#S3.SS5"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/coding-agents-unfamiliar-languages/"
+    "main_question": "How do coding agents adapt to a language with a sparse software ecosystem?",
+    "summary": "The strongest tested agents often wrote Python generators for Brainfuck and Befunge-98. Forbidding generators lowered performance, and executable examples transferred more effectively to some smaller agents than written strategy guidance.",
+    "scope": "The results concern six agents tested in four esoteric languages. Prior exposure to those languages was unknown.",
+    "abstract": "LLM-based coding agents are usually evaluated in familiar software settings: mainstream languages, common libraries, and public repositories. These benchmarks remain important, but they can hide how agents behave when the language itself is unfamiliar. We evaluate six contemporary coding agents on four esoteric programming languages using a sequential setup with file editing, local execution, and hidden-test grading. Our protocol exposes capability differences between these agents that mainstream coding and agentic benchmarks such as SWE-Bench Verified and Terminal-Bench 2.0 compress into much narrower bands. We observe that the strongest agents, Claude Opus 4.6 and GPT-5.4 xhigh, often avoid writing the target language directly. On Brainfuck and Befunge-98, they write Python programs that generate target-language code and debug those generators locally. Forbidding this metaprogramming strategy causes large performance drops. Text guidance distilled from this strategy does not materially improve weaker agents. In contrast, Opus-derived Python reference code for building generators, including task-specific examples, sharply improves Sonnet 4.6 and GPT-5.4 mini on the same problems, while Haiku 4.5 remains low. More interpreter calls improve stronger agents but leave weaker agents near their original performance; observed token-use efficiency also differs, suggesting that resources amplify useful strategies rather than create them. Together, these results show that strong coding agents adapt to unfamiliar languages by using tools, feedback, and workspace state to build a working model of the target language. Metaprogramming is the clearest case, but the broader gap is constructing and debugging a strategy that works under the target language’s rules.",
+    "page": "https://www.sushrutthorat.com/research/coding-agents-unfamiliar-languages/",
+    "description": "The strongest tested agents often wrote Python generators for Brainfuck and Befunge-98. Forbidding generators lowered performance, and executable examples transferred more effectively to some smaller agents than written strategy guidance.",
+    "citation": "Aman Sharma, Sushrut Thorat, Paras Chopra (2026). Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages. arXiv.",
+    "bibtex": "@misc{Sharma2026-coding-agents-unfamiliar-languages,\n  author = {Aman Sharma and Sushrut Thorat and Paras Chopra},\n  title = {{Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages}},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.10933},\n  howpublished = {Preprint, arXiv},\n  eprint = {2606.10933},\n  archivePrefix = {arXiv}\n}\n"
   },
   {
     "slug": "attractor-dynamics",
@@ -169,7 +194,20 @@
         "locator": "§5, Fig. 7"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/attractor-dynamics/"
+    "main_question": "What can attractor networks explain about the way a brain settles on an interpretation?",
+    "summary": "These notes work through four uses of self-sustaining patterns of activity, from hippocampal maps and visual categorisation to perceptual priming and working-memory biases. The examples show how recent experience and previous learning shape which patterns persist.",
+    "scope": "Each example links a model to a specific experiment or phenomenon. The notes present a shared mathematical way to formulate hypotheses across these cases.",
+    "overview_label": "What the notes cover",
+    "equal_credit": "Tala Fakhoury, Elia Turner and Sushrut Thorat contributed equally.",
+    "bib_fields": {
+      "volume": "320",
+      "series": "Proceedings of Machine Learning Research"
+    },
+    "abstract": "Attractor dynamics are a fundamental computational motif in neural circuits, supporting diverse cognitive functions through stable, self-sustaining patterns of neural activity. In these lecture notes, we review four key examples that demonstrate how autoassociative neural network models can elucidate the computational mechanisms underlying attractor-based information processing in biological neural systems performing cognitive functions. Drawing on empirical evidence, we explore hippocampal spatial representations, visual classification in the inferotemporal cortex, perceptual adaptation and priming, and working-memory biases shaped by sensory history. Across these domains, attractor network models reveal common computational principles and provide analytical insights into how experience shapes neural activity and behavior. Our synthesis underscores the value of attractor models as powerful tools for probing the neural basis of cognition and behavior.",
+    "page": "https://www.sushrutthorat.com/research/attractor-dynamics/",
+    "description": "These notes work through four uses of self-sustaining patterns of activity, from hippocampal maps and visual categorisation to perceptual priming and working-memory biases. The examples show how recent experience and previous learning shape which patterns persist.",
+    "citation": "Tala Fakhoury, Elia Turner, Sushrut Thorat, Athena Akrami (2026). Models of attractor dynamics in the brain. PMLR · Analytical Connectionism Schools, 320.",
+    "bibtex": "@inproceedings{Fakhoury2026-attractor-dynamics,\n  author = {Tala Fakhoury and Elia Turner and Sushrut Thorat and Athena Akrami},\n  title = {{Models of attractor dynamics in the brain}},\n  year = {2026},\n  url = {https://proceedings.mlr.press/v320/fakhoury26a.html},\n  booktitle = {PMLR · Analytical Connectionism Schools},\n  volume = {320},\n  series = {Proceedings of Machine Learning Research}\n}\n"
   },
   {
     "slug": "centaur-cognitive-model",
@@ -205,7 +243,15 @@
         "locator": "Simulations, Fig. 1B"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/centaur-cognitive-model/"
+    "main_question": "Can a model predict human answers while missing how people arrive at them?",
+    "summary": "The paper argues that predictive success is insufficient to explain cognition. In targeted tests, Centaur could repeat digit strings far beyond human memory limits, and its generated reaction times shifted when prompted to act superhuman.",
+    "scope": "The simulations test Centaur-70B under particular prompts. The argument concerns what predictive scores establish about a cognitive mechanism.",
+    "overview_label": "Central argument",
+    "abstract": "In the field of NeuroAI, many strong claims are made about the similarity between artificial neural networks (ANNs) and the human mind. A recent study by Binz et al., 2025 is a case in point. The authors transcribed a large database of psychological experiments and fine-tuned a large language model to predict human responses on a trial-by-trial basis. This model, Centaur, outperformed domain-specific state-of-the-art cognitive models. We highlight several major problems with Centaur. Through simulation, we demonstrate that the model is not subject to basic cognitive constraints and that its behaviour is best characterised as a form of role-playing. More generally, we discuss the inferential fallacy of mistaking predictive power for explanatory power and the importance of subjecting models to experimental manipulations to test specific hypotheses. These critical points are often overlooked in NeuroAI, but need to be addressed if the field is to advance our understanding of the human mind.",
+    "page": "https://www.sushrutthorat.com/research/centaur-cognitive-model/",
+    "description": "The paper argues that predictive success is insufficient to explain cognition. In targeted tests, Centaur could repeat digit strings far beyond human memory limits, and its generated reaction times shifted when prompted to act superhuman.",
+    "citation": "Jeffrey S. Bowers, Guillermo Puebla, Sushrut Thorat, Konstantinos Tsetsos, Casimir J. H. Ludwig (2026). On the misuse of prediction in NeuroAI: A case study of Centaur. PsyArXiv · version 5.",
+    "bibtex": "@misc{Bowers2026-centaur-cognitive-model,\n  author = {Jeffrey S. Bowers and Guillermo Puebla and Sushrut Thorat and Konstantinos Tsetsos and Casimir J. H. Ludwig},\n  title = {{On the misuse of prediction in NeuroAI: A case study of Centaur}},\n  year = {2026},\n  url = {https://doi.org/10.31234/osf.io/v9w37_v5},\n  doi = {10.31234/osf.io/v9w37_v5},\n  howpublished = {Preprint, PsyArXiv · version 5}\n}\n"
   },
   {
     "slug": "path-integration-and-binding",
@@ -253,7 +299,19 @@
         "url": "https://escholarship.org/content/qt1mj18812/qt1mj18812.pdf#page=7"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/path-integration-and-binding/"
+    "main_question": "Can predicting the next glimpse teach a model where it saw something?",
+    "summary": "A recurrent network learned to predict tokens from a glimpse and the next displacement. Its internal state tracked position and bound particular tokens to where it encountered them, including new bindings late in a sequence.",
+    "scope": "The test uses discrete tokens in continuous two-dimensional scenes. Adding a new association and replacing an old one proceeded at different speeds.",
+    "equal_credit": "Linda Ariel Ventura and Victoria Bosch contributed equally.",
+    "bib_fields": {
+      "booktitle": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+      "volume": "48"
+    },
+    "abstract": "Adaptive cognition requires structured internal models of objects and their relations. Predictive neural networks are often proposed to learn such world models, but how these are instantiated and how they support prediction remain unclear. We investigate this in a minimal in-silico setting. A recurrent neural network samples tokens sequentially from 2D continuous token scenes and is trained to predict the upcoming token from the current input and a saccade-like displacement. On novel scenes, prediction accuracy improves across the sequence, indicating in-context learning. Decoding analyses reveal path integration and dynamic binding of token identity to position. Interventional analyses show that new bindings can be learned late in sequence and that out-of-distribution bindings can be learned as well. Together, these findings show how structured representations relying on flexible binding emerge to support prediction, offering a mechanistic account of sequential world modeling relevant to cognitive science.",
+    "page": "https://www.sushrutthorat.com/research/path-integration-and-binding/",
+    "description": "A recurrent network learned to predict tokens from a glimpse and the next displacement. Its internal state tracked position and bound particular tokens to where it encountered them, including new bindings late in a sequence.",
+    "citation": "Linda Ariel Ventura, Victoria Bosch, Tim C. Kietzmann, Sushrut Thorat (2026). Path Integration and Object-Location Binding Emerge in an Action-Conditioned Predictive Sequence Network. Cognitive Science Society, 48.",
+    "bibtex": "@inproceedings{Ventura2026-path-integration-and-binding,\n  author = {Linda Ariel Ventura and Victoria Bosch and Tim C. Kietzmann and Sushrut Thorat},\n  title = {{Path Integration and Object-Location Binding Emerge in an Action-Conditioned Predictive Sequence Network}},\n  year = {2026},\n  url = {https://escholarship.org/uc/item/1mj18812},\n  booktitle = {Proceedings of the Annual Meeting of the Cognitive Science Society},\n  volume = {48}\n}\n"
   },
   {
     "slug": "glimpse-prediction-networks",
@@ -289,33 +347,137 @@
     ],
     "questions": [
       {
-        "id": "fixation-order",
-        "question": "Does fixation order matter when training a model to predict visual cortex representations?",
-        "answer": "For GPN-R with RN50-SimCLR features, preserving the order of simulated fixations improved ventral visual cortex alignment by 0.013 in mean R² over permuting the same locations within each scene. The first glimpse stayed fixed. This isolates order within the simulated training sequences.",
-        "locator": "Supplementary Materials, Fig. S1 (linked from the article)"
-      },
-      {
-        "id": "where-to-look",
-        "question": "How much of the brain alignment can be explained by centre bias alone?",
-        "answer": "Supplementary Figure S1 separates two sampling effects. A pooled centre-biased distribution improved mean R² by 0.031 over uniform sampling. Scene-specific sampling improved it by a further 0.043 over pooled locations. These adjacent contrasts use the same model variant and backbone.",
-        "locator": "Supplementary Materials, Fig. S1 (linked from the article)"
-      },
-      {
-        "id": "spatial-retrieval",
-        "question": "Can a model retrieve what it saw at a previously visited location?",
-        "answer": "GPNs supplied with saccade displacements predicted the content at a queried location. In controlled sequences GPN-RS could retrieve the previously encountered embedding even when embedding dimensions were shuffled. The test concerns retrieval in the trained model.",
-        "locator": "Results, Fig. 2 and supplementary spatial tests",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F2"
+        "id": "training-objective",
+        "question": "Does the training objective matter when the architecture and training images are matched?",
+        "answer": "Yes. Across 515 held-out scenes, the recurrent glimpse prediction network better matched the pattern of fMRI dissimilarities in human ventral visual cortex than either control. One control learned to classify the objects in each scene. The other learned to predict an embedding of the scene caption.",
+        "locator": "Fig. 3B",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F3",
+        "sources": [
+          {
+            "label": "Fig. 3B",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F3"
+          },
+          {
+            "label": "Analysis notebook",
+            "url": "https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/paper_plots.ipynb"
+          },
+          {
+            "label": "Reproduction notes",
+            "url": "https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/PAPER_AUDIT.md#differences-and-qualifications"
+          }
+        ]
       },
       {
         "id": "recurrence",
         "question": "Does a recurrent state help align the model with human scene representations?",
-        "answer": "The best ventral visual cortex alignment was observed for a recurrent variant without explicit saccades in the tested comparison. The layer analysis compared its state with both the input embeddings and a sequential averaging baseline.",
-        "locator": "Figs. 3–4",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F4"
+        "answer": "Yes. Memory improved next-glimpse predictions as the sequence unfolded. In the best-aligned model, the recurrent state also matched ventral visual cortex more closely as the model saw more of the scene. Simply averaging the features of successive glimpses produced a smaller gain.",
+        "locator": "Prediction, Fig. 2",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F2",
+        "sources": [
+          {
+            "label": "Prediction, Fig. 2",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F2"
+          },
+          {
+            "label": "Brain alignment, Fig. 4",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F4"
+          },
+          {
+            "label": "Analysis notebook",
+            "url": "https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/paper_plots.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "spatial-retrieval",
+        "question": "Can a model retrieve what it saw at a previously visited location?",
+        "answer": "Yes. Given the direction and distance of each eye movement, the recurrent model retrieved the features it had seen at a location, even when the glimpses came from unrelated scenes. In a further control, the released code draws individual values with replacement from a shared pool. The paper describes this step as shuffling values within each glimpse.",
+        "locator": "Results and Supplementary Fig. S4B",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=content-location%20memory",
+        "sources": [
+          {
+            "label": "Results and Supplementary Fig. S4B",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=content-location%20memory"
+          },
+          {
+            "label": "Model notebook",
+            "url": "https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/gpn_analysis.ipynb"
+          },
+          {
+            "label": "Reproduction notes",
+            "url": "https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/PAPER_AUDIT.md#differences-and-qualifications"
+          }
+        ]
+      },
+      {
+        "id": "fixation-order",
+        "question": "Does fixation order matter when training a model to predict visual cortex representations?",
+        "answer": "For GPN-R with a ResNet-50 SimCLR backbone, the original order of simulated fixations improved mean alignment with ventral visual cortex by 0.013 in R². The comparison kept the first glimpse fixed and permuted the remaining locations within each scene.",
+        "locator": "Supplementary Fig. S1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=Supplementary%20Materials",
+        "sources": [
+          {
+            "label": "Supplementary Fig. S1",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=Supplementary%20Materials"
+          },
+          {
+            "label": "Analysis notebook",
+            "url": "https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/paper_plots.ipynb"
+          }
+        ]
+      },
+      {
+        "id": "where-to-look",
+        "question": "How much of the brain alignment can be explained by centre bias alone?",
+        "answer": "Sampling from the pooled, centre-biased distribution of fixations improved mean R² by 0.031 over uniform sampling. Using the locations selected for each particular scene, with their order scrambled, added 0.043. These are successive comparisons for the same model and visual backbone.",
+        "locator": "Supplementary Fig. S1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=Supplementary%20Materials",
+        "sources": [
+          {
+            "label": "Supplementary Fig. S1",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=Supplementary%20Materials"
+          },
+          {
+            "label": "Analysis notebook",
+            "url": "https://github.com/KietzmannLab/GPN/blob/abfd20d79adfd8a7de7ec4eeb70459a21b74623a/paper_plots.ipynb"
+          }
+        ]
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/glimpse-prediction-networks/"
+    "abstract": "Natural scenes are complex arrangements of objects, surfaces, and backgrounds. For the brain’s visual system to effectively operate, it needs to extract not only what objects are present but also their spatial and semantic relations. We hypothesize that such structures may be learned, in a self-supervised fashion, by exploiting temporal regularities of natural active vision: Each fixation reveals a glimpse that is related to the previous one via co-occurrence and saccade-conditioned spatial regularities. We instantiate this idea with glimpse prediction networks (GPNs), recurrent models trained to predict the embedding of the next glimpse along human-like scanpaths. GPNs are shown to successfully extract complex scene information, including object co-occurrences and spatial object arrangements, and integrate information across glimpses. GPN representations align strongly with human fMRI responses in mid- and higher-level visual cortex and match, often outperform, alternative state-of-the-art ANN models, establishing next-glimpse-prediction as a biologically plausible route toward brain-aligned scene representations.",
+    "main_question": "How do the glimpses we get with each eye movement add up to a scene?",
+    "summary": "Networks trained to predict the next glimpse learned which objects go together. Eye movement signals helped them predict where to expect each object. Even without those signals, a recurrent network matched activity in human ventral visual cortex more closely than comparable networks trained on labels or captions.",
+    "description": "Predicting the next glimpse produced scene representations closer to those in human ventral visual cortex than predicting object labels or captions did.",
+    "scope": "The networks learned from simulated scanpaths and features supplied by pretrained visual models. The fMRI comparison shows that next-glimpse prediction can give rise to scene representations like those measured in people. It leaves open whether people learn them through the same objective.",
+    "scope_source": {
+      "label": "Methods and discussion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#:~:text=Discussion"
+    },
+    "overview_label": "Main finding",
+    "figure": {
+      "number": 1,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/#F1",
+      "size": [
+        2064,
+        868
+      ],
+      "credit": "Thorat et al. (2026), CC BY 4.0. Photograph by Alan Levine, “4 Students 4 Phones” (CC0).",
+      "license": "CC BY 4.0",
+      "alt": "A simulated scanpath across a photograph provides successive image patches. A frozen visual network encodes each patch. The model predicts the features of the next patch, with optional memory and eye displacement inputs.",
+      "caption": "Follow the red path across the phones in panel B. At each stop, the network receives the visual features of a small patch. Its task is to predict the features it will encounter at the next stop. The four versions differ in whether they can remember past glimpses and whether they know how far and in which direction the eyes move.",
+      "file": "gpn.png"
+    },
+    "status": "Journal article · Science Advances · 2026",
+    "bib_fields": {
+      "journal": "Science Advances",
+      "volume": "12",
+      "number": "43",
+      "pages": "eaee1955",
+      "doi": "10.1126/sciadv.aee1955"
+    },
+    "page": "https://www.sushrutthorat.com/research/glimpse-prediction-networks/",
+    "citation": "Sushrut Thorat, Adrien Doerig, Alexander Kroner, Carmen Amme, Tim C. Kietzmann (2026). Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex. Science Advances, 12(43), eaee1955.",
+    "bibtex": "@article{Thorat2026-glimpse-prediction-networks,\n  author = {Sushrut Thorat and Adrien Doerig and Alexander Kroner and Carmen Amme and Tim C. Kietzmann},\n  title = {{Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex}},\n  year = {2026},\n  url = {https://pmc.ncbi.nlm.nih.gov/articles/PMC13685946/},\n  doi = {10.1126/sciadv.aee1955},\n  journal = {Science Advances},\n  volume = {12},\n  number = {43},\n  pages = {eaee1955}\n}\n"
   },
   {
     "slug": "represented-is-not-computed",
@@ -342,19 +504,89 @@
       {
         "id": "probes-versus-use",
         "question": "Do decodable intermediate quantities establish that a transformer uses them to compute an answer?",
-        "answer": "A transformer trained on base-digit extraction reached 99.83% exact accuracy across three seeds on held-out number–base combinations. Its hidden states encoded quantities from the closed-form solution. On the localized causal route from D to the output, patching instead implicated early D-selective communication.",
-        "locator": "§§2.1–2.5, Figs. 1–3",
-        "url": "https://arxiv.org/pdf/2605.22488v2#page=5"
+        "answer": "No. The models averaged 99.83% exact-answer accuracy on held-out number–base combinations. Linear probes recovered the quotient and its integer part from the digit-position token with a mean R² of 0.96. To see which information reached the output through that connection, the researchers changed what the output could read from it.",
+        "locator": "§§2.1–2.2 and Fig. 2",
+        "url": "https://arxiv.org/pdf/2605.22488v2#page=4",
+        "sources": [
+          {
+            "label": "§§2.1–2.2 and Fig. 2",
+            "url": "https://arxiv.org/pdf/2605.22488v2#page=4"
+          },
+          {
+            "label": "Linear probes",
+            "url": "https://github.com/ishita-darade10/represented-is-not-computed/blob/a3fa43e7f2cfa2f9ca47d3b315cd3b6a4d632d2e/analysis/paper_pipeline/analyses/02_linear_probing_closed_form.py"
+          }
+        ]
+      },
+      {
+        "id": "donor-patching",
+        "question": "What evidence distinguishes a digit-position signal from an intermediate calculation?",
+        "answer": "The researchers patched the keys and values sent from the digit-position token to the output at every layer. When the donor differed only in the requested position, 99.84% of answers matched the donor. Changing only the number or only the base left the original answer intact in every tested case.",
+        "locator": "Fig. 3B and §2.5",
+        "url": "https://arxiv.org/pdf/2605.22488v2#page=7",
+        "sources": [
+          {
+            "label": "Fig. 3B and §2.5",
+            "url": "https://arxiv.org/pdf/2605.22488v2#page=7"
+          },
+          {
+            "label": "Patching analysis",
+            "url": "https://github.com/ishita-darade10/represented-is-not-computed/blob/a3fa43e7f2cfa2f9ca47d3b315cd3b6a4d632d2e/analysis/paper_pipeline/analyses/05_dones_information_content_patching.py"
+          }
+        ]
       },
       {
         "id": "late-combination",
-        "question": "Where do information about the number, base and digit position come together?",
-        "answer": "The sparse circuit search found mostly separate routes for the three inputs that converged late. This describes a sufficient circuit found by the search and constrains the particular staged-route hypothesis.",
-        "locator": "§2.6, Fig. 4",
-        "url": "https://arxiv.org/pdf/2605.22488v2#page=9"
+        "question": "Where does information about the number, base and digit position come together?",
+        "answer": "A search for a small circuit sufficient for the task found largely separate paths that converged at the output. Keeping only the selected circuits preserved 93.40% exact-answer accuracy on average. Other circuits could also support the computation.",
+        "locator": "§2.6 and Fig. 4",
+        "url": "https://arxiv.org/pdf/2605.22488v2#page=9",
+        "sources": [
+          {
+            "label": "§2.6 and Fig. 4",
+            "url": "https://arxiv.org/pdf/2605.22488v2#page=9"
+          },
+          {
+            "label": "Circuit search",
+            "url": "https://github.com/ishita-darade10/represented-is-not-computed/blob/a3fa43e7f2cfa2f9ca47d3b315cd3b6a4d632d2e/analysis/paper_pipeline/analyses/06_sparse_circuit_discovery.py"
+          }
+        ]
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/represented-is-not-computed/"
+    "abstract": "Structured prompts require integrating components according to task-relevant relations. How a network implements this integration is often hard to judge in language or vision, where those relations are rarely specified precisely enough to define a candidate internal algorithm. Arithmetic offers a cleaner setting. We study a Transformer trained on base-digit extraction: given N, B, and D, it must report the coefficient of Bᴰ in the base-B expansion of N. The closed-form solution, ⌊N/Bᴰ⌋ mod B, provides explicit candidate algorithmic intermediates. Across three seeds, the model reaches 99.83% exact-answer accuracy on held-out number–base intersections, establishing reliable task competence. Linear probes decode the intermediates, making staged arithmetic computation plausible. Causal tests then separate representation from use: within the localized route from the stream with D as input to the output positions, behavior depends on early D-selective communication, independent of N and B. Relatedly, a sparse circuit search finds mostly separate N, B, and D routes that combine late rather than the staged route suggested by the probes. Thus, the model represents the intermediates that make the closed-form solution plausible, but the identified localized causal route does not transmit them to the output stream. This case shows that probe-based conclusions can diverge sharply from causal observations, even when explicit algorithmic hypotheses are available.",
+    "main_question": "If a probe can read out a calculation, did the transformer use it?",
+    "summary": "To find the tens digit of 347, you could count 34 whole tens and take the 4. We could read intermediate quantities like 34 from the transformer. The connection we tested told the output which digit to report, with no evidence that it passed along the intermediate result.",
+    "description": "Probes recovered intermediate arithmetic results. A causal test found that the connection to the output carried the requested digit position, with no detectable transfer of those results.",
+    "scope": "The intervention tests a specific route from the digit-position token to the output. The model could still combine the inputs and perform the familiar arithmetic elsewhere, including within the output positions themselves.",
+    "scope_source": {
+      "label": "Discussion, pp. 10–11",
+      "url": "https://arxiv.org/pdf/2605.22488v2#page=10"
+    },
+    "overview_label": "Main finding",
+    "figure": {
+      "number": 3,
+      "source": "https://arxiv.org/pdf/2605.22488v2#page=7",
+      "size": [
+        1408,
+        1028
+      ],
+      "credit": "Darade & Thorat (2026), v2",
+      "alt": "Removing early attention from the digit-position token to the output impairs accuracy. Replacing information on that route transfers the donor answer only for a change of digit position.",
+      "caption": "In panel B, the researchers replaced the information sent to the output with information from another problem. The answer followed the donor almost every time when the digit position (D) changed. It stayed with the original problem when only the number (N) or base (B) changed."
+    },
+    "status": "Preprint · arXiv v2 · 2026",
+    "bib_fields": {
+      "eprint": "2605.22488v2",
+      "archivePrefix": "arXiv",
+      "url": "https://arxiv.org/abs/2605.22488v2"
+    },
+    "equal_credit": "Ishita Darade and Sushrut Thorat contributed equally.",
+    "abstract_superscripts": {
+      "ᴰ": "D"
+    },
+    "page": "https://www.sushrutthorat.com/research/represented-is-not-computed/",
+    "citation": "Ishita Darade, Sushrut Thorat (2026). Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer. arXiv, version 2.",
+    "bibtex": "@misc{Darade2026-represented-is-not-computed,\n  author = {Ishita Darade and Sushrut Thorat},\n  title = {{Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer}},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.22488v2},\n  howpublished = {Preprint, arXiv},\n  eprint = {2605.22488v2},\n  archivePrefix = {arXiv}\n}\n"
   },
   {
     "slug": "illusory-feedforward-pass",
@@ -388,7 +620,14 @@
         "url": "https://arxiv.org/pdf/2604.12825v1#page=5"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/illusory-feedforward-pass/"
+    "main_question": "How much of an object’s identity is encoded in how neural activity changes over time?",
+    "summary": "Simultaneous macaque recordings revealed distinct periods of information transfer between V4 and IT within the first 100 milliseconds. A decoder that followed the trajectory extracted more category information than one that read an isolated moment.",
+    "scope": "The comparisons show what is available to a decoder and what one recorded area predicts about another. They leave open how downstream circuits use those signals.",
+    "abstract": "In studying primate vision, a large body of work focuses on the first feedforward sweep. During this initial time window, information is thought to pass through ventral stream regions in a stage-like fashion in an effort to extract high-level information from the retinal input. Consequently, electrophysiological analyses commonly focus on spatial response patterns, either by averaging data in time, or by applying decoders in a temporally local fashion. By analysing data recorded simultaneously across multiple arrays placed along the macaque ventral stream, we here show that this prior approach may be missing key aspects of information encoding. First, time-resolved, multivariate analyses of information transfer between V4 and IT reveal temporally and semantically varied information content as being exchanged within the first 100ms of processing. Second, by employing recurrent neural network (RNN) decoding techniques that extend across the temporal domain, we demonstrate that the neural pattern dynamics themselves carry categorical information far beyond the spatially encoded information available at any given time point. These findings challenge the prevailing view of a single, stage-like feedforward process and suggest that even the earliest parts of visual processing are better characterized as a spatiotemporally evolving process that encodes information in its dynamics rather than purely spatial response patterns.",
+    "page": "https://www.sushrutthorat.com/research/illusory-feedforward-pass/",
+    "description": "Simultaneous macaque recordings revealed distinct periods of information transfer between V4 and IT within the first 100 milliseconds. A decoder that followed the trajectory extracted more category information than one that read an isolated moment.",
+    "citation": "Daniel Anthes, Sushrut Thorat, Anna Mitola, Paolo Papale, Peter König, Tim C. Kietzmann (2026). The illusory simplicity of the feedforward pass: evidence for the dynamical nature of stimulus encoding along the primate ventral stream. arXiv, version 1.",
+    "bibtex": "@misc{Anthes2026-illusory-feedforward-pass,\n  author = {Daniel Anthes and Sushrut Thorat and Anna Mitola and Paolo Papale and Peter König and Tim C. Kietzmann},\n  title = {{The illusory simplicity of the feedforward pass: evidence for the dynamical nature of stimulus encoding along the primate ventral stream}},\n  year = {2026},\n  url = {https://arxiv.org/abs/2604.12825v1},\n  howpublished = {Preprint, arXiv},\n  eprint = {2604.12825v1},\n  archivePrefix = {arXiv}\n}\n"
   },
   {
     "slug": "functionalist-consciousness",
@@ -411,26 +650,85 @@
       {
         "id": "information-control",
         "question": "How can an experiment distinguish what awareness does from what stronger sensory evidence does?",
-        "answer": "Pick a content X and a process Y. Compare how Y uses X under aware and unaware conditions while constraining differences in information about X. The review explains why a difference in use matters only if information strength cannot adequately explain it.",
-        "locator": "Constructing the functional profile",
-        "url": "https://arxiv.org/pdf/2609.33366v3#page=5"
+        "answer": "Choose a piece of information and specify how someone might use it. Then compare that use with and without awareness, while testing whether differences in the available evidence could account for the result. One useful case is a reversal. A stronger, visible distractor interferes less than a weaker one.",
+        "locator": "The comparison, pp. 5–7",
+        "url": "https://arxiv.org/pdf/2609.33366v3#page=5",
+        "sources": [
+          {
+            "label": "The comparison, pp. 5–7",
+            "url": "https://arxiv.org/pdf/2609.33366v3#page=5"
+          },
+          {
+            "label": "Motion distractors, p. 8",
+            "url": "https://arxiv.org/pdf/2609.33366v3#page=8"
+          }
+        ]
       },
       {
         "id": "selective-role",
         "question": "Which uses of information appear sensitive to awareness?",
-        "answer": "The reviewed comparisons give the clearest support for goal-sensitive control and some support for metacognitive evaluation. One short-lived orientation–location binding task showed no detectable dependence. The evidence differs in strength across processes.",
-        "locator": "Functional profile and the feature-binding case",
-        "url": "https://arxiv.org/pdf/2609.33366v3#page=11"
+        "answer": "The clearest evidence concerns control over attention. A more limited finding concerns how well confidence tracks accuracy. In a separate experiment, people still bound a briefly presented orientation to its location under masking. The study detected no reduction in that binding effect.",
+        "locator": "Three contrasts, Fig. 3",
+        "url": "https://arxiv.org/pdf/2609.33366v3#page=9",
+        "sources": [
+          {
+            "label": "Three contrasts, Fig. 3",
+            "url": "https://arxiv.org/pdf/2609.33366v3#page=9"
+          },
+          {
+            "label": "Binding and retrieval, p. 11",
+            "url": "https://arxiv.org/pdf/2609.33366v3#page=11"
+          }
+        ]
       },
       {
         "id": "from-function-to-process",
         "question": "How could a functional finding constrain a process theory of consciousness?",
-        "answer": "The paper proposes combining an explanatory profile of what needs explaining with a functional profile of how awareness affects information use. Candidate process architectures can then be implemented, intervened on and evaluated against both profiles.",
-        "locator": "A worked example: Attention Schema Theory",
-        "url": "https://arxiv.org/pdf/2609.33366v3#page=13"
+        "answer": "Attention Schema Theory illustrates the proposal. An internal model of attention might help a system direct its attention. A further hypothesis is that the system draws on that same model when judging that it is aware of something. Each step needs its own evidence.",
+        "locator": "Attention Schema Theory, pp. 13–14",
+        "url": "https://arxiv.org/pdf/2609.33366v3#page=13",
+        "sources": [
+          {
+            "label": "Attention Schema Theory, pp. 13–14",
+            "url": "https://arxiv.org/pdf/2609.33366v3#page=13"
+          },
+          {
+            "label": "Testing a theory, pp. 19–20",
+            "url": "https://arxiv.org/pdf/2609.33366v3#page=19"
+          }
+        ]
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/functionalist-consciousness/"
+    "abstract": "Theories of consciousness often explain different pieces of the phenomenon, leaving open how to construct an account of the whole. If consciousness is functional, a basic question is what awareness of a content changes in how a system can use it. We review experiments comparing how information X is used in a process Y with and without awareness of X, while constraining differences in the information available about X. The resulting preliminary functional profile links awareness most clearly to attentional control, with narrower evidence for metacognitive evaluation, while simple feature–location binding and retrieval can persist without awareness. But these associations constrain rather than explain consciousness. A full-stack theory must also account for the structure and manner of presentation of perceptual and affective experience, subject–world organisation, awareness judgments, and problem reports. Attention Schema Theory illustrates a possible bridge: using a functional association to motivate an internal process model, then proposing that its information also underlies awareness and associated reports. Generalising this approach, we propose using both functional and explanatory profiles to guide the abductive construction of candidate process architectures, implementing and intervening on them, and progressively testing and refining them against further evidence.",
+    "main_question": "What changes when we become aware of something?",
+    "summary": "In a study we review, people found it easier to ignore moving dots when they could see the direction of motion more clearly. We argue that a theory of consciousness should explain both how awareness changes our control over attention and what it is like to see motion.",
+    "description": "A theory of consciousness has to connect what awareness changes about the use of information with the experience it seeks to explain.",
+    "scope": "The review identifies a preliminary set of constraints. An association with attentional control leaves open whether awareness causes the change or whether both arise from a common process. A model that explains the change would still have to explain why experience has the character it does.",
+    "scope_source": {
+      "label": "Limits of the evidence, p. 7",
+      "url": "https://arxiv.org/pdf/2609.33366v3#page=7"
+    },
+    "overview_label": "Central argument",
+    "figure": {
+      "number": 1,
+      "source": "https://arxiv.org/pdf/2609.33366v3#page=3",
+      "size": [
+        1912,
+        820
+      ],
+      "credit": "Thorat & Chopra (2026), v3",
+      "alt": "The explanatory and functional profiles jointly constrain a candidate process architecture. Implementations and interventions feed back into both profiles.",
+      "caption": "Start with the two questions on the left. What must the theory explain, and what does awareness change? A candidate model has to connect the two. Testing what happens when part of the model is altered can, in turn, change our account of either."
+    },
+    "status": "Preprint · arXiv v3 · 2026",
+    "bib_fields": {
+      "eprint": "2609.33366v3",
+      "archivePrefix": "arXiv",
+      "url": "https://arxiv.org/abs/2609.33366v3"
+    },
+    "page": "https://www.sushrutthorat.com/research/functionalist-consciousness/",
+    "citation": "Sushrut Thorat, Paras Chopra (2026). Towards full-stack functionalist theories of consciousness: Identifying the functional profile. arXiv, version 3.",
+    "bibtex": "@misc{Thorat2026-functionalist-consciousness,\n  author = {Sushrut Thorat and Paras Chopra},\n  title = {{Towards full-stack functionalist theories of consciousness: Identifying the functional profile}},\n  year = {2026},\n  url = {https://arxiv.org/abs/2609.33366v3},\n  howpublished = {Preprint, arXiv},\n  eprint = {2609.33366v3},\n  archivePrefix = {arXiv}\n}\n"
   },
   {
     "slug": "nexus-score",
@@ -470,7 +768,14 @@
         "url": "https://arxiv.org/pdf/2607.22684v1#page=8"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/nexus-score/"
+    "main_question": "Which gaps in a scholarly record stop AI from giving credit?",
+    "summary": "The experiments held the work and question fixed while hiding or restoring specific OpenAlex links. Restoring the relevant connection made attribution possible in the tested tasks. Restoring a different connection failed to fill the gap.",
+    "scope": "The masking experiments isolate the role of record links in a particular tool and task setup. They leave open how often systems can recover those links elsewhere in practice.",
+    "abstract": "Artificial intelligence systems increasingly mediate how science is found and credited. We asked whether missing metadata prevents AI systems from crediting work. As a boundary test, an AI system citing without access to task-relevant paper lists often produced out-of-list identifiers, some fabricated. We then tested the mechanism in real scholarly infrastructure by using OpenAlex records to hide or restore author, institution, funder, reference, and text-access links while holding works and tasks fixed. Restoring the relevant link made the corresponding attribution possible; restoring the wrong kind did not, with 0 correct answers across 469 completed mismatched tests. Thus, in these tasks, one metadata facet did not substitute for another. Missing links led to invented answers, refusals, or tool-budget exhaustion, and web search did not recover hidden author links. In sum, AI systems credited work only when record connections were visible or recoverable. This motivates Nexus-Score, a record-level check for metadata gaps, to guide repair and help prepare the scholarly record for AI-mediated use.",
+    "page": "https://www.sushrutthorat.com/research/nexus-score/",
+    "description": "The experiments held the work and question fixed while hiding or restoring specific OpenAlex links. Restoring the relevant connection made attribution possible in the tested tasks. Restoring a different connection failed to fill the gap.",
+    "citation": "Aadi Narayana Varma Dantuluri, Sushrut Thorat, Paras Chopra (2026). Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution. arXiv, version 1.",
+    "bibtex": "@misc{Dantuluri2026-nexus-score,\n  author = {Aadi Narayana Varma Dantuluri and Sushrut Thorat and Paras Chopra},\n  title = {{Towards Nexus-Score: Metadata Gaps Limit Scholarly AI Attribution}},\n  year = {2026},\n  url = {https://arxiv.org/abs/2607.22684v1},\n  howpublished = {Preprint, arXiv},\n  eprint = {2607.22684v1},\n  archivePrefix = {arXiv}\n}\n"
   },
   {
     "slug": "cortext",
@@ -517,7 +822,14 @@
         "locator": "Fig. 3 and Supplementary Tables S17–S18"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/cortext/"
+    "main_question": "Can you ask several different questions of the same brain recording?",
+    "summary": "CorText feeds a language model with fMRI activity recorded while people viewed natural scenes. The same decoder can produce captions and answer questions about the viewed image.",
+    "scope": "The demonstrations concern stimulus-evoked fMRI within a particular dataset. The simulated intervention changes decoder inputs and tests the decoder’s dependence on them.",
+    "abstract": "Large language models (LLMs) have revolutionized human-machine interaction, and have been extended by embedding diverse modalities such as images into a shared language space. Yet, neural decoding has remained constrained by static, non-interactive methods. We introduce CorText, a framework that integrates neural activity directly into the latent space of an LLM, enabling open-ended, natural language interaction with brain data. Trained on fMRi data recorded during viewing of natural scenes, CorText generates accurate image captions and can answer more detailed questions better than controls, while having access to neural data only. We showcase that CorText achieves zero-shot generalization beyond semantic categories seen during training. Furthermore, we present a counterfactual analysis that emulates in-silico cortical microstimulation. These advances mark a shift from passive decoding toward generative, flexible interfaces between brain activity and language.",
+    "page": "https://www.sushrutthorat.com/research/cortext/",
+    "description": "CorText feeds a language model with fMRI activity recorded while people viewed natural scenes. The same decoder can produce captions and answer questions about the viewed image.",
+    "citation": "Victoria Bosch, Daniel Anthes, Adrien Doerig, Sushrut Thorat, Peter König, Tim C. Kietzmann (2025). Brain-language fusion enables interactive neural readout and in-silico experimentation. arXiv.",
+    "bibtex": "@misc{Bosch2025-cortext,\n  author = {Victoria Bosch and Daniel Anthes and Adrien Doerig and Sushrut Thorat and Peter König and Tim C. Kietzmann},\n  title = {{Brain-language fusion enables interactive neural readout and in-silico experimentation}},\n  year = {2025},\n  url = {https://arxiv.org/abs/2509.23941},\n  howpublished = {Preprint, arXiv},\n  eprint = {2509.23941},\n  archivePrefix = {arXiv}\n}\n"
   },
   {
     "slug": "keep-moving",
@@ -556,7 +868,20 @@
         "locator": "§§4–5, Figs. 3–4"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/keep-moving/"
+    "main_question": "Which changes can a network make while leaving an old task intact?",
+    "summary": "For a fixed linear readout, representations can change along directions that leave the old outputs untouched. The paper shows how to identify those directions and tests how much useful learning some stability methods suppress.",
+    "scope": "The linear decomposition is exact for a fixed readout. The extension to hidden layers of nonlinear models uses a local approximation.",
+    "equal_credit": "Daniel Anthes and Sushrut Thorat contributed equally.",
+    "bib_fields": {
+      "booktitle": "Proceedings of the 3rd Conference on Lifelong Learning Agents",
+      "volume": "274",
+      "series": "Proceedings of Machine Learning Research"
+    },
+    "abstract": "Continual learning algorithms strive to acquire new knowledge while preserving prior information. Often, these algorithms emphasise stability and restrict network updates upon learning new tasks. In many cases, such restrictions come at a cost to the model’s plasticity, i.e. the model’s ability to adapt to the requirements of a new task. But is all change detrimental? Here, we approach this question by proposing that activation spaces in neural networks can be decomposed into two subspaces: a readout range in which change affects prior tasks and a null space in which change does not alter prior performance. Based on experiments with this novel technique, we show that, indeed, not all activation change is associated with forgetting. Instead, only change in the subspace visible to the readout of a task can lead to decreased stability, while restricting change outside of this subspace is associated only with a loss of plasticity. Analysing various commonly used algorithms, we show that regularisation-based techniques do not fully disentangle the two spaces and, as a result, restrict plasticity more than need be. We expand our results by investigating a linear model in which we can manipulate learning in the two subspaces directly and thus causally link activation changes to stability and plasticity. For hierarchical, nonlinear cases, we present an approximation that enables us to estimate functionally relevant subspaces at every layer of a deep nonlinear network, corroborating our previous insights. Together, this work provides novel means to derive insights into the mechanisms behind stability and plasticity in continual learning and may serve as a diagnostic tool to guide developments of future continual learning algorithms that stabilise inference while allowing maximal space for learning.",
+    "page": "https://www.sushrutthorat.com/research/keep-moving/",
+    "description": "For a fixed linear readout, representations can change along directions that leave the old outputs untouched. The paper shows how to identify those directions and tests how much useful learning some stability methods suppress.",
+    "citation": "Daniel Anthes, Sushrut Thorat, Peter König, Tim C. Kietzmann (2025). Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks. CoLLAs 2024 · PMLR 274, 274.",
+    "bibtex": "@inproceedings{Anthes2025-keep-moving,\n  author = {Daniel Anthes and Sushrut Thorat and Peter König and Tim C. Kietzmann},\n  title = {{Keep Moving: Identifying Task-Relevant Subspaces to Maximise Plasticity for Newly Learned Tasks}},\n  year = {2025},\n  url = {https://proceedings.mlr.press/v274/anthes25a.html},\n  booktitle = {Proceedings of the 3rd Conference on Lifelong Learning Agents},\n  volume = {274},\n  series = {Proceedings of Machine Learning Research}\n}\n"
   },
   {
     "slug": "sparks-of-cognitive-flexibility",
@@ -591,7 +916,15 @@
         "locator": "Results, Fig. 3"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/sparks-of-cognitive-flexibility/"
+    "main_question": "How can a network discover that the rules of a task have changed?",
+    "summary": "WiNN uses errors to update an internal guess about the current rule. That guess redirects attention without immediately rewriting the network’s learned features. On an image-based card sorting task, the model adapted in fewer examples than controls that relied on weight updates.",
+    "scope": "The study evaluates rule changes and new rule combinations in a designed visual task. It leaves open how far the approach scales beyond that task.",
+    "equal_credit": "Rowan P. Sommers and Sushrut Thorat contributed equally.",
+    "abstract": "Flexible cognition demands discovering hidden rules to quickly adapt stimulus-response mappings. Standard neural networks struggle in such tasks requiring rapid, context-driven remapping. Recently, Hummos (2023) introduced a fast-and-slow learning algorithm to mitigate this shortcoming, but its scalability to complex, image-computable tasks was unclear. Here, we propose the Wisconsin Neural Network (WiNN), which extends Hummos’ fast-and-slow learning to image-computable tasks demanding flexible rule-based behavior. WiNN employs a pretrained convolutional neural network for vision, coupled with an adjustable “context state” that guides attention to relevant features. If WiNN produces an incorrect response, it first iteratively updates its context state to refocus attention on task-relevant cues, then performs minimal parameter updates to attention and readout layers. This strategy preserves generalizable representations in the sensory and attention networks, reducing catastrophic forgetting. We evaluate WiNN on an image-based extension of the Wisconsin Card Sorting Task, revealing several markers of cognitive flexibility: (i) WiNN autonomously infers underlying rules, (ii) requires fewer examples to do so than control models reliant on large-scale parameter updates, (iii) can perform context-based rule inference solely via context-state adjustments—further enhanced by slow updates of attention and readout parameters, and (iv) generalizes to unseen compositional rules through context-state updates alone. By blending fast context inference with targeted attentional guidance, WiNN achieves “sparks” of flexibility. This approach offers a path toward context-sensitive models that retain knowledge while rapidly adapting to complex, rule-based tasks.",
+    "page": "https://www.sushrutthorat.com/research/sparks-of-cognitive-flexibility/",
+    "description": "WiNN uses errors to update an internal guess about the current rule. That guess redirects attention without immediately rewriting the network’s learned features. On an image-based card sorting task, the model adapted in fewer examples than controls that relied on weight updates.",
+    "citation": "Rowan P. Sommers, Sushrut Thorat, Daniel Anthes, Tim C. Kietzmann (2025). Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing. arXiv.",
+    "bibtex": "@misc{Sommers2025-sparks-of-cognitive-flexibility,\n  author = {Rowan P. Sommers and Sushrut Thorat and Daniel Anthes and Tim C. Kietzmann},\n  title = {{Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing}},\n  year = {2025},\n  url = {https://arxiv.org/abs/2502.15634},\n  howpublished = {Preprint, arXiv},\n  eprint = {2502.15634},\n  archivePrefix = {arXiv}\n}\n"
   },
   {
     "slug": "attention-schema",
@@ -626,7 +959,18 @@
         "locator": "Results, Fig. 3"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/attention-schema/"
+    "main_question": "When is it useful for an agent to keep track of its own attention?",
+    "summary": "A ball-catching agent learned to use a movable marker to track its limited attention window. Disrupting the marker mattered most when the visual input was an unreliable guide to the window’s location.",
+    "scope": "The marker and its controls were built into the task. The result shows how an agent can learn to use the resource to track attention.",
+    "bib_fields": {
+      "booktitle": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+      "volume": "46"
+    },
+    "abstract": "How does the brain control attention? The Attention Schema Theory suggests that the brain explicitly models its state of attention, termed an attention schema, for its control. However, it remains unclear under which circumstances an attention schema is computationally useful, and whether it can emerge in a learning system without hard-wiring. To address these questions, we trained a reinforcement learning agent with attention to track and catch a ball in a noisy environment. Crucially, the agent had additional resources that it could freely use. We asked under which conditions these additional resources develop an attention schema to track attention. We found that the more uncertain the agent was about the location of its attentional window, the more it benefited from these additional resources, which developed an attention schema. Together, these results indicate that an attention schema emerges in simple learning systems where attention is important and difficult to track.",
+    "page": "https://www.sushrutthorat.com/research/attention-schema/",
+    "description": "A ball-catching agent learned to use a movable marker to track its limited attention window. Disrupting the marker mattered most when the visual input was an unreliable guide to the window’s location.",
+    "citation": "Lotta Piefke, Adrien Doerig, Tim C. Kietzmann, Sushrut Thorat (2024). Computational characterization of the role of an attention schema in controlling visuospatial attention. Cognitive Science Society, 46.",
+    "bibtex": "@inproceedings{Piefke2024-attention-schema,\n  author = {Lotta Piefke and Adrien Doerig and Tim C. Kietzmann and Sushrut Thorat},\n  title = {{Computational characterization of the role of an attention schema in controlling visuospatial attention}},\n  year = {2024},\n  url = {https://escholarship.org/uc/item/1516x0js},\n  booktitle = {Proceedings of the Annual Meeting of the Cognitive Science Society},\n  volume = {46}\n}\n"
   },
   {
     "slug": "models-of-representational-drift",
@@ -658,7 +1002,14 @@
         "url": "https://2024.ccneuro.org/pdf/567_Paper_authored_CCN2024-authored.pdf#page=3"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/models-of-representational-drift/"
+    "main_question": "Can stable behaviour tell us how a neural representation is changing?",
+    "summary": "Two models continued to solve old tasks as their internal representations shifted. One updated its readout and the other kept change in directions invisible to a fixed readout. Standard measures of drift looked similar in both.",
+    "scope": "The simulations demonstrate ambiguity in the tested analyses. They do not establish which mechanism underlies drift in a particular brain area.",
+    "abstract": "Studies monitoring neural responses over time have shown that neural representations “drift”, while behaviour stays constant - a phenomenon suggested to be linked to learning. Here we demonstrate that continual learning in deep neural networks may serve as a modelling framework for making progress in this domain, (a) for understanding the underlying computations and (b) for testing the analysis tools used. We train networks that implement two different neuroscientific theories on how stable behaviour can be maintained in light of learning new tasks. The first strategy allows for the models’ readouts to ’track’ the changing representations. The second confines learning to the nullspaces of previously learned readouts. Both simulations replicate hallmarks of drift observed in neuroscience - changing single-unit tuning, reduced cross-decoding performance over time, and changes in the overall population response. At the same time, existing analysis techniques cannot reliably differentiate the two implemented mechanisms. Continual learning may therefore offer a language for expressing computational hypotheses on drift, as well as a testbed for developing new analysis techniques.",
+    "page": "https://www.sushrutthorat.com/research/models-of-representational-drift/",
+    "description": "Two models continued to solve old tasks as their internal representations shifted. One updated its readout and the other kept change in directions invisible to a fixed readout. Standard measures of drift looked similar in both.",
+    "citation": "Daniel Anthes, Sushrut Thorat, Peter König, Tim C. Kietzmann (2024). Continual learning in artificial neural networks as a computational framework for understanding representational drift in neuroscience. CCN.",
+    "bibtex": "@inproceedings{Anthes2024-models-of-representational-drift,\n  author = {Daniel Anthes and Sushrut Thorat and Peter König and Tim C. Kietzmann},\n  title = {{Continual learning in artificial neural networks as a computational framework for understanding representational drift in neuroscience}},\n  year = {2024},\n  url = {https://2024.ccneuro.org/pdf/567_Paper_authored_CCN2024-authored.pdf},\n  booktitle = {CCN}\n}\n"
   },
   {
     "slug": "task-dependent-visual-readout",
@@ -695,7 +1046,14 @@
         "url": "https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf#page=3"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/task-dependent-visual-readout/"
+    "main_question": "How can the same visual system judge colour on one trial and scene content on another?",
+    "summary": "Models that could use early visual features did better at colour categorisation than a model that read out only the last layer. The model that changed early processing with the task best tracked human reaction times.",
+    "scope": "The comparison spans three model designs and two tasks. More tasks and neural measurements could help distinguish routing from other accounts.",
+    "abstract": "Humans categorize visual information based on features of different complexity. While some tasks require high-level information, others rely on low-level cues. This raises the question of how these features, originating from different parts of the visual system, are integrated for perceptual decisions. Here, we test three potential mechanisms: single readout, direct access, and attentional routing. The mechanisms were implemented and contrasted based on ANN models, equipped with different readout strategies. These networks were trained to perform two tasks that require access to low or high-level visual features, respectively, and subsequently evaluated in terms of performance and their ability to predict human reaction times of participants performing the same tasks. We found that the direct access and attentional routing models performed as well as humans in both tasks, while the single readout model did not perform well. Importantly, the attentional routing model best predicted human reaction times overall. These results indicate that neither a readout only from high-level visual cortex nor direct access to upstream regions might be sufficient to explain human categorization behavior across tasks, and suggest attentional modulations along the ventral visual stream as a critical mechanism that enables flexible readout through high-level visual cortex.",
+    "page": "https://www.sushrutthorat.com/research/task-dependent-visual-readout/",
+    "description": "Models that could use early visual features did better at colour categorisation than a model that read out only the last layer. The model that changed early processing with the task best tracked human reaction times.",
+    "citation": "Johannes J. D. Singer, Radoslaw M. Cichy, Tim C. Kietzmann, Sushrut Thorat (2024). Contrasting computational models of task-dependent readout from the ventral visual stream. CCN.",
+    "bibtex": "@inproceedings{Singer2024-task-dependent-visual-readout,\n  author = {Johannes J. D. Singer and Radoslaw M. Cichy and Tim C. Kietzmann and Sushrut Thorat},\n  title = {{Contrasting computational models of task-dependent readout from the ventral visual stream}},\n  year = {2024},\n  url = {https://2024.ccneuro.org/pdf/98_Paper_authored_submission_non_anonymous.pdf},\n  booktitle = {CCN}\n}\n"
   },
   {
     "slug": "search-neural-similarity",
@@ -729,7 +1087,14 @@
         "locator": "Results, Figs. 3–5"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/search-neural-similarity/"
+    "main_question": "Why do some objects make a search harder than others?",
+    "summary": "People had more difficulty finding a target among distractors with similar neural representations. Different stages of visual processing explained unique variation in cued search and in spotting an oddball, even with the same object set.",
+    "scope": "The analyses relate search behaviour to independently measured similarities. They do not manipulate neural competition directly.",
+    "abstract": "Capacity limitations in visual tasks can be observed when the number of task-related objects increases. An influential idea is that such capacity limitations are determined by competition at the neural level: two objects that are encoded by shared neural populations interfere more in behavior (e.g., visual search) than two objects encoded by separate neural populations. However, the neural representational similarity of objects varies across brain regions and across time, raising the questions of where and when competition determines task performance. Furthermore, it is unclear whether the association between neural representational similarity and task performance is common or unique across tasks. Here, we used neural representational similarity derived from fMRI, MEG, and a deep neural network (DNN) to predict performance on two visual search tasks involving the same objects and requiring the same responses but differing in instructions: cued visual search and oddball visual search. Separate groups of human participants (both sexes) viewed the individual objects in neuroimaging experiments to establish the neural representational similarity between those objects. Results showed that performance on both search tasks could be predicted by neural representational similarity throughout the visual system (fMRI), from 80 ms after onset (MEG), and in all DNN layers. Stepwise regression analysis, however, revealed task-specific associations, with unique variability in oddball search performance predicted by early/posterior neural similarity and unique variability in cued search task performance predicted by late/anterior neural similarity. These results reveal that capacity limitations in superficially similar visual search tasks may reflect competition at different stages of visual processing.",
+    "page": "https://www.sushrutthorat.com/research/search-neural-similarity/",
+    "description": "People had more difficulty finding a target among distractors with similar neural representations. Different stages of visual processing explained unique variation in cued search and in spotting an oddball, even with the same object set.",
+    "citation": "Lu-Chun Yeh, Sushrut Thorat, Marius V. Peelen (2024). Predicting Cued and Oddball Visual Search Performance from fMRI, MEG, and DNN Neural Representational Similarity. Journal of Neuroscience.",
+    "bibtex": "@article{Yeh2024-search-neural-similarity,\n  author = {Lu-Chun Yeh and Sushrut Thorat and Marius V. Peelen},\n  title = {{Predicting Cued and Oddball Visual Search Performance from fMRI, MEG, and DNN Neural Representational Similarity}},\n  year = {2024},\n  url = {https://pmc.ncbi.nlm.nih.gov/articles/PMC10957208/},\n  doi = {10.1523/JNEUROSCI.1107-23.2024},\n  journal = {Journal of Neuroscience}\n}\n"
   },
   {
     "slug": "searching-near-and-far",
@@ -768,7 +1133,19 @@
         "locator": "Experiments 2A and 2B"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/searching-near-and-far/"
+    "main_question": "Do we look for a smaller image of a person when we expect them to be far away?",
+    "summary": "When participants prepared to search the far part of a scene, attention favoured smaller silhouettes of the right shape. The results link the predicted appearance of the target to its expected distance.",
+    "scope": "Probe performance measures where attention was allocated as participants prepared to search. The effect was tested with several versions of the task and familiar target categories.",
+    "bib_fields": {
+      "volume": "50",
+      "number": "2",
+      "pages": "216--231"
+    },
+    "abstract": "According to theories of visual search, observers generate a visual representation of the search target (the “attentional template”) that guides spatial attention toward target-like visual input. In real-world vision, however, objects produce vastly different visual input depending on their location: your car produces a retinal image that is 10 times smaller when it is parked 50 compared to 5 m away. Across four experiments, we investigated whether the attentional template incorporates viewing distance when observers search for familiar object categories. On each trial, participants were precued to search for a car or person in the near or far plane of an outdoor scene. In “search trials,” the scene reappeared and participants had to indicate whether the search target was present or absent. In intermixed “catch-trials,” two silhouettes were briefly presented on either side of fixation (matching the shape and/or predicted size of the search target), one of which was followed by a probe-stimulus. We found that participants were more accurate at reporting the location (Experiments 1 and 2) and orientation (Experiment 3) of probe stimuli when they were presented at the location of size-matching silhouettes. Thus, attentional templates incorporate the predicted size of an object based on the current viewing distance. This was only the case, however, when silhouettes also matched the shape of the search target (Experiment 2). We conclude that attentional templates for finding objects in scenes are shaped by a combination of category-specific attributes (shape) and context-dependent expectations about the likely appearance (size) of these objects at the current viewing location.",
+    "page": "https://www.sushrutthorat.com/research/searching-near-and-far/",
+    "description": "When participants prepared to search the far part of a scene, attention favoured smaller silhouettes of the right shape. The results link the predicted appearance of the target to its expected distance.",
+    "citation": "Surya Gayet, Elisa Battistoni, Sushrut Thorat, Marius V. Peelen (2024). Searching Near and Far: The Attentional Template Incorporates Viewing Distance. Journal of Experimental Psychology: Human Perception and Performance, 50(2), 216–231.",
+    "bibtex": "@article{Gayet2024-searching-near-and-far,\n  author = {Surya Gayet and Elisa Battistoni and Sushrut Thorat and Marius V. Peelen},\n  title = {{Searching Near and Far: The Attentional Template Incorporates Viewing Distance}},\n  year = {2024},\n  url = {https://doi.org/10.1037/xhp0001172},\n  doi = {10.1037/xhp0001172},\n  journal = {Journal of Experimental Psychology: Human Perception and Performance},\n  volume = {50},\n  number = {2},\n  pages = {216--231}\n}\n"
   },
   {
     "slug": "training-neuroai-researchers",
@@ -817,7 +1194,16 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11499826/#Sec3"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/training-neuroai-researchers/"
+    "main_question": "What would help early-career researchers work across neuroscience and AI?",
+    "summary": "Trainees describe where they struggle to find mentorship, training resources and viable career paths across the two fields. The authors offer recommendations for trainees and for the institutions that shape their options.",
+    "scope": "The article is a perspective informed by trainee experience and a survey. It offers priorities to act on and evaluate.",
+    "overview_label": "Central argument",
+    "abstract_label": "Article summary",
+    "abstract": "At this critical juncture in the development of NeuroAI, we outline challenges and training needs of junior researchers working across AI and neuroscience. We also provide advice and resources to help trainees plan their NeuroAI careers.",
+    "page": "https://www.sushrutthorat.com/research/training-neuroai-researchers/",
+    "description": "Trainees describe where they struggle to find mentorship, training resources and viable career paths across the two fields. The authors offer recommendations for trainees and for the institutions that shape their options.",
+    "citation": "Andrea I. Luppi, Jascha Achterberg, Samuel Schmidgall, Isil Poyraz Bilgin, Peer Herholz, Maximilian Sprang, Benjamin Fockter, Andrew Siyoon Ham, Sushrut Thorat, Rojin Ziaei, Filip Milisav, Alexandra M. Proca, Hanna M. Tolle, Laura E. Suárez, Paul Scotti, Helena M. Gellersen (2024). Trainees’ perspectives and recommendations for catalyzing the next generation of NeuroAI researchers. Nature Communications.",
+    "bibtex": "@article{Luppi2024-training-neuroai-researchers,\n  author = {Andrea I. Luppi and Jascha Achterberg and Samuel Schmidgall and Isil Poyraz Bilgin and Peer Herholz and Maximilian Sprang and Benjamin Fockter and Andrew Siyoon Ham and Sushrut Thorat and Rojin Ziaei and Filip Milisav and Alexandra M. Proca and Hanna M. Tolle and Laura E. Suárez and Paul Scotti and Helena M. Gellersen},\n  title = {{Trainees’ perspectives and recommendations for catalyzing the next generation of NeuroAI researchers}},\n  year = {2024},\n  url = {https://pmc.ncbi.nlm.nih.gov/articles/PMC11499826/},\n  doi = {10.1038/s41467-024-53375-2},\n  journal = {Nature Communications}\n}\n"
   },
   {
     "slug": "recurrent-representation-dynamics",
@@ -857,7 +1243,14 @@
         "url": "https://arxiv.org/pdf/2308.12435v2#page=5"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/recurrent-representation-dynamics/"
+    "main_question": "What happens inside a recurrent vision model after it recognises an object?",
+    "summary": "Representations kept changing after the model reached the correct answer. Incorrectly classified examples tended to sit nearer a decision boundary, so a comparable change could move them into the correct class.",
+    "scope": "The analysis describes trajectories relative to the trained readout. It does not by itself establish a mechanism for primate recognition.",
+    "abstract": "Recurrent neural networks (RNNs) have yielded promising results for both recognizing objects in challenging conditions and modeling aspects of primate vision. However, the representational dynamics of recurrent computations remain poorly understood, especially in large-scale visual models. Here, we studied such dynamics in RNNs trained for object classification on MiniEcoset, a novel subset of ecoset. We report two main insights. First, upon inference, representations continued to evolve after correct classification, suggesting a lack of the notion of being “done with classification”. Second, focusing on “readout zones” as a way to characterize the activation trajectories, we observe that misclassified representations exhibit activation patterns with lower L2 norm, and are positioned more peripherally in the readout zones. Such arrangements help the misclassified representations move into the correct zones as time progresses. Our findings generalize to networks with lateral and top-down connections, and include both additive and multiplicative interactions with the bottom-up sweep. The results therefore contribute to a general understanding of RNN dynamics in naturalistic tasks. We hope that the analysis framework will aid future investigations of other types of RNNs, including understanding of representational dynamics in primate vision.",
+    "page": "https://www.sushrutthorat.com/research/recurrent-representation-dynamics/",
+    "description": "Representations kept changing after the model reached the correct answer. Incorrectly classified examples tended to sit nearer a decision boundary, so a comparable change could move them into the correct class.",
+    "citation": "Sushrut Thorat, Adrien Doerig, Tim C. Kietzmann (2023). Characterising representation dynamics in recurrent neural networks for object recognition. arXiv · CCN presentation, version 2.",
+    "bibtex": "@misc{Thorat2023-recurrent-representation-dynamics,\n  author = {Sushrut Thorat and Adrien Doerig and Tim C. Kietzmann},\n  title = {{Characterising representation dynamics in recurrent neural networks for object recognition}},\n  year = {2023},\n  url = {https://arxiv.org/abs/2308.12435v2},\n  howpublished = {Preprint, arXiv · CCN presentation},\n  eprint = {2308.12435v2},\n  archivePrefix = {arXiv}\n}\n"
   },
   {
     "slug": "diagnosing-catastrophe",
@@ -898,7 +1291,14 @@
         "url": "https://2023.ccneuro.org/proceedings/0000748.pdf#page=3"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/diagnosing-catastrophe/"
+    "main_question": "When a network forgets a task, is the information gone?",
+    "summary": "After sequential training, a fresh readout recovered much of the old-task performance. Part of the apparent forgetting occurred because the old classifier no longer lined up with the network’s representation.",
+    "scope": "Readout recovery diagnoses what remains accessible. The exact division into alignment, geometry changes and lost information depends on the analysis and training setup.",
+    "abstract": "Unlike primates, training artificial neural networks (ANNs) on changing data distributions leads to a rapid decrease in performance on old tasks. This phenomenon is commonly referred to as catastrophic forgetting. In this paper, we investigate the representational changes that underlie this performance decrease and identify three distinct processes that together account for the phenomenon. The largest component is a misalignment between hidden representations and readout layers. Misalignment occurs due to learning on additional tasks and causes internal representations to shift. Representational geometry is partially conserved under this misalignment and only a small part of the information is irrecoverably lost. All types of representational changes scale with the dimensionality of hidden representations. These insights have implications for deep learning applications that need to be continuously updated, but may also aid aligning ANN models to the rather robust biological vision.",
+    "page": "https://www.sushrutthorat.com/research/diagnosing-catastrophe/",
+    "description": "After sequential training, a fresh readout recovered much of the old-task performance. Part of the apparent forgetting occurred because the old classifier no longer lined up with the network’s representation.",
+    "citation": "Daniel Anthes, Sushrut Thorat, Peter König, Tim C. Kietzmann (2023). Diagnosing Catastrophe: Large Parts of Accuracy Loss in Continual Learning Can Be Accounted for by Readout Misalignment. CCN.",
+    "bibtex": "@inproceedings{Anthes2023-diagnosing-catastrophe,\n  author = {Daniel Anthes and Sushrut Thorat and Peter König and Tim C. Kietzmann},\n  title = {{Diagnosing Catastrophe: Large Parts of Accuracy Loss in Continual Learning Can Be Accounted for by Readout Misalignment}},\n  year = {2023},\n  url = {https://2023.ccneuro.org/proceedings/0000748.pdf},\n  booktitle = {CCN}\n}\n"
   },
   {
     "slug": "body-shape-attention",
@@ -931,7 +1331,18 @@
         "locator": "§3, Figs. 3 and 7"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/body-shape-attention/"
+    "main_question": "Does looking for a person change how we process bodies outside the search locations?",
+    "summary": "People searched in two locations while ignoring two others. When bodies were the target category, bodies in the ignored locations elicited stronger body-selective responses in visual cortex.",
+    "scope": "The fMRI result measures the effect at the tested locations and with body silhouettes. It leaves open how far across the visual field the effect extends.",
+    "bib_fields": {
+      "volume": "255",
+      "pages": "119207"
+    },
+    "abstract": "Feature-based attention modulates visual processing beyond the focus of spatial attention. Previous work has reported such spatially-global effects for low-level features such as color and orientation, as well as for faces. Here, using fMRI, we provide evidence for spatially-global attentional modulation for human bodies. Participants were cued to search for one of six object categories in two vertically-aligned images. Two additional, horizontally-aligned, images were simultaneously presented but were never task-relevant across three experimental sessions. Analyses time-locked to the objects presented in these task-irrelevant images revealed that responses evoked by body silhouettes were modulated by the participants’ top-down attentional set, becoming more body-selective when participants searched for bodies in the task-relevant images. These effects were observed both in univariate analyses of the body-selective cortex and in multivariate analyses of the object-selective visual cortex. Additional analyses showed that this modulation reflected response gain rather than a bias induced by the cues, and that it reflected enhancement of body responses rather than suppression of non-body responses. These findings provide evidence for a spatially-global attention mechanism for body shapes, supporting the rapid and parallel detection of conspecifics in our environment.",
+    "page": "https://www.sushrutthorat.com/research/body-shape-attention/",
+    "description": "People searched in two locations while ignoring two others. When bodies were the target category, bodies in the ignored locations elicited stronger body-selective responses in visual cortex.",
+    "citation": "Sushrut Thorat, Marius V. Peelen (2022). Body shape as a visual feature: Evidence from spatially-global attentional modulation in human visual cortex. NeuroImage, 255, 119207.",
+    "bibtex": "@article{Thorat2022-body-shape-attention,\n  author = {Sushrut Thorat and Marius V. Peelen},\n  title = {{Body shape as a visual feature: Evidence from spatially-global attentional modulation in human visual cortex}},\n  year = {2022},\n  url = {https://doi.org/10.1016/j.neuroimage.2022.119207},\n  doi = {10.1016/j.neuroimage.2022.119207},\n  journal = {NeuroImage},\n  volume = {255},\n  pages = {119207}\n}\n"
   },
   {
     "slug": "smart-search",
@@ -963,7 +1374,16 @@
         "locator": "Ch. 7, General Discussion"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/smart-search/"
+    "main_question": "How does knowledge of what we are looking for and where we are looking help us find it?",
+    "summary": "The thesis brings together studies of target templates, effects of cues on visual processing and learned relations among items in a scene. The introduction explains why a template alone is insufficient when target appearance varies with the setting.",
+    "scope": "The chapters use different kinds of evidence, including computational modelling and controlled visual search. The general discussion connects them to search beyond stationary, brief displays.",
+    "overview_label": "What the thesis covers",
+    "abstract_label": "Overview",
+    "abstract": "The thesis investigates how people and models search for objects in clutter. Its studies ask how cues shape visual representations, how expectations adapt to the scene, and how regularities among distractors can make search more efficient. The general discussion brings together target-dependent and scene-dependent ways of guiding attention.",
+    "page": "https://www.sushrutthorat.com/research/smart-search/",
+    "description": "The thesis brings together studies of target templates, effects of cues on visual processing and learned relations among items in a scene. The introduction explains why a template alone is insufficient when target appearance varies with the setting.",
+    "citation": "Sushrut Ramesh Thorat (2022). Smart Search: Investigations into human visual search in structured environments. Radboud University.",
+    "bibtex": "@phdthesis{Thorat2022-smart-search,\n  author = {Sushrut Ramesh Thorat},\n  title = {{Smart Search: Investigations into human visual search in structured environments}},\n  year = {2022},\n  url = {https://doi.org/10.6084/m9.figshare.21214391.v1},\n  doi = {10.6084/m9.figshare.21214391.v1},\n  school = {Radboud University}\n}\n"
   },
   {
     "slug": "distractor-co-occurrence",
@@ -1003,7 +1423,19 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9440606/#fig3"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/distractor-co-occurrence/"
+    "main_question": "Is a target easier to find when the irrelevant objects tend to occur together?",
+    "summary": "In five visual-search experiments, people became more efficient at finding targets among shapes that repeatedly appeared in pairs. The advantage emerged even when participants could not explicitly identify the pairings.",
+    "scope": "The experiments used learned pairs of unfamiliar shapes. They motivate a role for such regularities in natural scenes.",
+    "bib_fields": {
+      "volume": "22",
+      "number": "10",
+      "pages": "2"
+    },
+    "abstract": "Visual search is facilitated by knowledge of the relationship between the target and the distractors, including both where the target is likely to be among the distractors and how it differs from the distractors. Whether the statistical structure among distractors themselves, unrelated to target properties, facilitates search is less well understood. Here, we assessed the benefit of distractor structure using novel shapes whose relationship to each other was learned implicitly during visual search. Participants searched for target items in arrays of shapes that comprised either four pairs of co-occurring distractor shapes (structured scenes) or eight distractor shapes randomly partitioned into four pairs on each trial (unstructured scenes). Across five online experiments (N = 1,140), we found that after a period of search training, participants were more efficient when searching for targets in structured than unstructured scenes. This structure benefit emerged independently of whether the position of the shapes within each pair was fixed or variable and despite participants having no explicit knowledge of the structured pairs they had seen. These results show that implicitly learned co-occurrence statistics between distractor shapes increases search efficiency. Increased efficiency in the rejection of regularly co-occurring distractors may contribute to the efficiency of visual search in natural scenes, where such regularities are abundant.",
+    "page": "https://www.sushrutthorat.com/research/distractor-co-occurrence/",
+    "description": "In five visual-search experiments, people became more efficient at finding targets among shapes that repeatedly appeared in pairs. The advantage emerged even when participants could not explicitly identify the pairings.",
+    "citation": "Sushrut Thorat, Genevieve L. Quek, Marius V. Peelen (2022). Statistical learning of distractor co-occurrences facilitates visual search. Journal of Vision, 22(10), 2.",
+    "bibtex": "@article{Thorat2022-distractor-co-occurrence,\n  author = {Sushrut Thorat and Genevieve L. Quek and Marius V. Peelen},\n  title = {{Statistical learning of distractor co-occurrences facilitates visual search}},\n  year = {2022},\n  url = {https://pmc.ncbi.nlm.nih.gov/articles/PMC9440606/},\n  doi = {10.1167/jov.22.10.2},\n  journal = {Journal of Vision},\n  volume = {22},\n  number = {10},\n  pages = {2}\n}\n"
   },
   {
     "slug": "category-orthogonal-features",
@@ -1039,7 +1471,15 @@
         "url": "https://arxiv.org/pdf/2111.07898v2#page=5"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/category-orthogonal-features/"
+    "main_question": "Why would a model need to know an object’s pose to recognise it?",
+    "summary": "Location, orientation and scale can help a model decide which features belong to the object in clutter. Changing the recurrent signals carrying such information altered classification in the tested networks.",
+    "scope": "The interventions identify a role for these variables in trained recurrent models on a controlled image task.",
+    "equal_credit": "Sushrut Thorat and Giacomo Aldegheri contributed equally.",
+    "abstract": "Recurrent neural networks (RNNs) have been shown to perform better than feedforward architectures in visual object categorization tasks, especially in challenging conditions such as cluttered images. However, little is known about the exact computational role of recurrent information flow in these conditions. Here we test RNNs trained for object categorization on the hypothesis that recurrence iteratively aids object categorization via the communication of category-orthogonal auxiliary variables (the location, orientation, and scale of the object). Using diagnostic linear readouts, we find that: (a) information about auxiliary variables increases across time in all network layers, (b) this information is indeed present in the recurrent information flow, and (c) its manipulation significantly affects task performance. These observations confirm the hypothesis that category-orthogonal auxiliary variable information is conveyed through recurrent connectivity and is used to optimize category inference in cluttered environments.",
+    "page": "https://www.sushrutthorat.com/research/category-orthogonal-features/",
+    "description": "Location, orientation and scale can help a model decide which features belong to the object in clutter. Changing the recurrent signals carrying such information altered classification in the tested networks.",
+    "citation": "Sushrut Thorat, Giacomo Aldegheri, Tim C. Kietzmann (2021). Category-orthogonal object features guide information processing in recurrent neural networks trained for object categorization. SVRHM at NeurIPS, version 2.",
+    "bibtex": "@inproceedings{Thorat2021-category-orthogonal-features,\n  author = {Sushrut Thorat and Giacomo Aldegheri and Tim C. Kietzmann},\n  title = {{Category-orthogonal object features guide information processing in recurrent neural networks trained for object categorization}},\n  year = {2021},\n  url = {https://arxiv.org/abs/2111.07898v2},\n  booktitle = {SVRHM at NeurIPS},\n  eprint = {2111.07898v2},\n  archivePrefix = {arXiv}\n}\n"
   },
   {
     "slug": "early-modulation-multitask",
@@ -1084,7 +1524,15 @@
         "url": "https://arxiv.org/pdf/1907.12309v3#page=5"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/early-modulation-multitask/"
+    "main_question": "When should the task change what a visual system processes early?",
+    "summary": "A network that has to support several object detection tasks can lose useful information at a narrow bottleneck. Conditioning early processing on the current task helped most as the bottleneck tightened.",
+    "scope": "The bottleneck and feedback are controlled in a model. The experiments do not locate an equivalent bottleneck in the brain.",
+    "equal_credit": "Sushrut Thorat and Giacomo Aldegheri contributed equally.",
+    "abstract": "In daily life situations, we have to perform multiple tasks given a visual stimulus, which requires task-relevant information to be transmitted through our visual system. When it is not possible to transmit all the possibly relevant information to higher layers, due to a bottleneck, task-based modulation of early visual processing might be necessary. In this work, we report how the effectiveness of modulating the early processing stage of an artificial neural network depends on the information bottleneck faced by the network. The bottleneck is quantified by the number of tasks the network has to perform and the neural capacity of the later stage of the network. The effectiveness is gauged by the performance on multiple object detection tasks, where the network is trained with a recent multi-task optimisation scheme. By associating neural modulations with task-based switching of the state of the network and characterising when such switching is helpful in early processing, our results provide a functional perspective towards understanding why task-based modulation of early neural processes might be observed in the primate visual cortex.",
+    "page": "https://www.sushrutthorat.com/research/early-modulation-multitask/",
+    "description": "A network that has to support several object detection tasks can lose useful information at a narrow bottleneck. Conditioning early processing on the current task helped most as the bottleneck tightened.",
+    "citation": "Sushrut Thorat, Giacomo Aldegheri, Marcel A. J. van Gerven, Marius V. Peelen (2019). Modulation of early visual processing alleviates capacity limits in solving multiple tasks. CCN, version 3.",
+    "bibtex": "@inproceedings{Thorat2019-early-modulation-multitask,\n  author = {Sushrut Thorat and Giacomo Aldegheri and Marcel A. J. van Gerven and Marius V. Peelen},\n  title = {{Modulation of early visual processing alleviates capacity limits in solving multiple tasks}},\n  year = {2019},\n  url = {https://arxiv.org/abs/1907.12309v3},\n  booktitle = {CCN},\n  eprint = {1907.12309v3},\n  archivePrefix = {arXiv}\n}\n"
   },
   {
     "slug": "ventral-temporal-animacy",
@@ -1124,7 +1572,19 @@
         "url": "https://elifesciences.org/articles/47142#fig5"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/ventral-temporal-animacy/"
+    "main_question": "What makes one animal look more animate than another to visual cortex?",
+    "summary": "The study separated how easily images could be recognised as animals from how much agency people attributed to them. Each explained a distinct part of the animacy continuum in human ventral temporal cortex.",
+    "scope": "The dissociation depends on the chosen set of animal images and measures of appearance and agency. It leaves open how those signals are computed.",
+    "bib_fields": {
+      "volume": "8",
+      "pages": "e47142",
+      "doi": "10.7554/eLife.47142"
+    },
+    "abstract": "The principles underlying the animacy organization of the ventral temporal cortex (VTC) remain hotly debated, with recent evidence pointing to an animacy continuum rather than a dichotomy. What drives this continuum? According to the visual categorization hypothesis, the continuum reflects the degree to which animals contain animal-diagnostic features. By contrast, the agency hypothesis posits that the continuum reflects the degree to which animals are perceived as (social) agents. Here, we tested both hypotheses with a stimulus set in which visual categorizability and agency were dissociated based on representations in convolutional neural networks and behavioral experiments. Using fMRI, we found that visual categorizability and agency explained independent components of the animacy continuum in VTC. Modeled together, they fully explained the animacy continuum. Finally, clusters explained by visual categorizability were localized posterior to clusters explained by agency. These results show that multiple organizing principles, including agency, underlie the animacy continuum in VTC.",
+    "page": "https://www.sushrutthorat.com/research/ventral-temporal-animacy/",
+    "description": "The study separated how easily images could be recognised as animals from how much agency people attributed to them. Each explained a distinct part of the animacy continuum in human ventral temporal cortex.",
+    "citation": "Sushrut Thorat, Daria Proklova, Marius V. Peelen (2019). The nature of the animacy organization in human ventral temporal cortex. eLife, 8, e47142.",
+    "bibtex": "@article{Thorat2019-ventral-temporal-animacy,\n  author = {Sushrut Thorat and Daria Proklova and Marius V. Peelen},\n  title = {{The nature of the animacy organization in human ventral temporal cortex}},\n  year = {2019},\n  url = {https://elifesciences.org/articles/47142},\n  journal = {eLife},\n  volume = {8},\n  pages = {e47142},\n  doi = {10.7554/eLife.47142}\n}\n"
   },
   {
     "slug": "cue-driven-feedback",
@@ -1160,7 +1620,14 @@
         "url": "https://2018.ccneuro.org/proceedings/1044.pdf#page=3"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/cue-driven-feedback/"
+    "main_question": "When does a cue help a visual model recognise an object in clutter?",
+    "summary": "A cue helps when the model’s shared representation would otherwise lose features needed to identify the object. What the model had been trained to represent mattered more than the number of hidden units.",
+    "scope": "The study manipulates training and width in a model. The result motivates a role for cue-driven feedback in vision that would need to be tested in people.",
+    "abstract": "Visual object recognition is not a trivial task, especially when the objects are degraded or surrounded by clutter or presented briefly. External cues (such as verbal cues or visual context) can boost recognition performance in such conditions. In this work, we build an artificial neural network to model the interaction between the object processing stream (OPS) and the cue. We study the effects of varying neural and representational capacities of the OPS on the performance boost provided by cue-driven feature-based feedback in the OPS. We observe that the feedback provides performance boosts only if the category-specific features about the objects cannot be fully represented in the OPS. This representational limit is more dependent on task demands than neural capacity. We also observe that the feedback scheme trained to maximise recognition performance boost is not the same as tuning-based feedback, and actually performs better than tuning-based feedback.",
+    "page": "https://www.sushrutthorat.com/research/cue-driven-feedback/",
+    "description": "A cue helps when the model’s shared representation would otherwise lose features needed to identify the object. What the model had been trained to represent mattered more than the number of hidden units.",
+    "citation": "Sushrut Thorat, Marcel van Gerven, Marius Peelen (2018). The functional role of cue-driven feature-based feedback in object recognition. CCN.",
+    "bibtex": "@inproceedings{Thorat2018-cue-driven-feedback,\n  author = {Sushrut Thorat and Marcel van Gerven and Marius Peelen},\n  title = {{The functional role of cue-driven feature-based feedback in object recognition}},\n  year = {2018},\n  url = {https://2018.ccneuro.org/proceedings/1044.pdf},\n  booktitle = {CCN}\n}\n"
   },
   {
     "slug": "visual-features-animacy-thesis",
@@ -1192,7 +1659,15 @@
         "locator": "Ch. 4 and related eLife study"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/visual-features-animacy-thesis/"
+    "main_question": "How much of the brain’s animacy organisation can visual features explain?",
+    "summary": "The thesis tests whether convolutional network features can separate animals from artefacts whose shapes had been matched. It then uses those models to select images that separate visual appearance from agency and familiarity for a preliminary fMRI study.",
+    "scope": "Chapter 4 reports preliminary imaging results. The ability of CNN features to predict the animacy organisation does not settle which features the brain uses.",
+    "overview_label": "What the thesis covers",
+    "abstract": "A mediolateral gradation in neural responses for images spanning animals to artificial objects is observed in the ventral temporal cortex (VTC). Which information streams drive this organisation is an ongoing debate. Recently, in Proklova et al. (2016), the visual shape and category (“animacy”) dimensions in a set of stimuli were dissociated using a behavioural measure of visual feature information. fMRI responses revealed a neural cluster (extra-visual animacy cluster - xVAC) which encoded category information unexplained by visual feature information, suggesting extra-visual contributions to the organisation in the ventral visual stream. We reassess these findings using Convolutional Neural Networks (CNNs) as models for the ventral visual stream. The visual features developed in the CNN layers can categorise the shape-matched stimuli from Proklova et al. (2016) in contrast to the behavioural measures used in the study. The category organisations in xVAC and VTC are explained to a large degree by the CNN visual feature differences, casting doubt over the suggestion that visual feature differences cannot account for the animacy organisation. To inform the debate further, we designed a set of stimuli with animal images to dissociate the animacy organisation driven by the CNN visual features from the degree of familiarity and agency (thoughtfulness and feelings). Preliminary results from a new fMRI experiment designed to understand the contribution of these non-visual features are presented.",
+    "page": "https://www.sushrutthorat.com/research/visual-features-animacy-thesis/",
+    "description": "The thesis tests whether convolutional network features can separate animals from artefacts whose shapes had been matched. It then uses those models to select images that separate visual appearance from agency and familiarity for a preliminary fMRI study.",
+    "citation": "Sushrut Thorat (2017). Using Convolutional Neural Networks to measure the contribution of visual features to the representation of object animacy in the brain. University of Trento.",
+    "bibtex": "@mastersthesis{Thorat2017-visual-features-animacy-thesis,\n  author = {Sushrut Thorat},\n  title = {{Using Convolutional Neural Networks to measure the contribution of visual features to the representation of object animacy in the brain}},\n  year = {2017},\n  url = {https://doi.org/10.31237/osf.io/fxz4q_v1},\n  doi = {10.31237/osf.io/fxz4q_v1},\n  school = {University of Trento}\n}\n"
   },
   {
     "slug": "reverse-dictionary",
@@ -1231,7 +1706,18 @@
         "url": "https://aclanthology.org/C16-1263.pdf#page=6"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/reverse-dictionary/"
+    "main_question": "Can you find a word from a rough description of what it means?",
+    "summary": "A graph built from dictionary definitions lets the cues in a phrase converge on a word. On the tested 3,000-word lexicon, this approach beat a Word2Vec baseline and performed comparably to OneLook.",
+    "scope": "The benchmark uses a small English lexicon and two kinds of query. It does not establish the same ranking on a much larger vocabulary.",
+    "bib_fields": {
+      "booktitle": "Proceedings of COLING 2016, the 26th International Conference on Computational Linguistics: Technical Papers",
+      "pages": "2797--2806"
+    },
+    "abstract": "In this paper, we outline an approach to build graph-based reverse dictionaries using word definitions. A reverse dictionary takes a phrase as an input and outputs a list of words semantically similar to that phrase. It is a solution to the Tip-of-the-Tongue problem. We use a distance-based similarity measure, computed on a graph, to assess the similarity between a word and the input phrase. We compare the performance of our approach with the Onelook Reverse Dictionary and a distributional semantics method based on word2vec, and show that our approach is much better than the distributional semantics method, and as good as Onelook, on a 3k lexicon. This simple approach sets a new performance baseline for reverse dictionaries.",
+    "page": "https://www.sushrutthorat.com/research/reverse-dictionary/",
+    "description": "A graph built from dictionary definitions lets the cues in a phrase converge on a word. On the tested 3,000-word lexicon, this approach beat a Word2Vec baseline and performed comparably to OneLook.",
+    "citation": "Sushrut Thorat, Varad Choudhari (2016). Implementing a Reverse Dictionary, based on word definitions, using a Node-Graph Architecture. COLING, 2797–2806.",
+    "bibtex": "@inproceedings{Thorat2016-reverse-dictionary,\n  author = {Sushrut Thorat and Varad Choudhari},\n  title = {{Implementing a Reverse Dictionary, based on word definitions, using a Node-Graph Architecture}},\n  year = {2016},\n  url = {https://aclanthology.org/C16-1263/},\n  booktitle = {Proceedings of COLING 2016, the 26th International Conference on Computational Linguistics: Technical Papers},\n  pages = {2797--2806}\n}\n"
   },
   {
     "slug": "spiking-arithmetic",
@@ -1264,7 +1750,14 @@
         "locator": "§VI, Figs. 23–24"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/spiking-arithmetic/"
+    "main_question": "Can circuits compute with spike rates instead of ordinary numbers?",
+    "summary": "The paper builds circuits for addition, subtraction and nonlinear transforms, and composes them for further operations. Simulations show how the outputs track time-varying inputs and respond to noise.",
+    "scope": "The computations and noise tests were simulated with particular synaptic rules and firing-rate ranges.",
+    "abstract": "We present spiking neural circuits with spike-time dependent adaptive synapses capable of performing a variety of basic mathematical computations. These circuits encode and process information in the spike rates that lie between 40−140 Hz. The synapses in our circuit obey simple, local and spike-time dependent adaptation rules. We demonstrate that our circuits can perform the fundamental operations – addition, subtraction, multiplication and division, as well as other non-linear transformations such as exponentiation and logarithm for time dependent signals in real-time. We show that our spiking neural circuits are tolerant to a high degree of noise in the input variables, and illustrate its computational capability in an exemplary signal estimation problem. Our circuits can thus be used in a wide variety of hardware and software implementations for navigation, control and computation.",
+    "page": "https://www.sushrutthorat.com/research/spiking-arithmetic/",
+    "description": "The paper builds circuits for addition, subtraction and nonlinear transforms, and composes them for further operations. Simulations show how the outputs track time-varying inputs and respond to noise.",
+    "citation": "Sushrut Thorat, Bipin Rajendran (2015). Arithmetic computing via rate coding in neural circuits with spike-triggered adaptive synapses. IJCNN.",
+    "bibtex": "@inproceedings{Thorat2015-spiking-arithmetic,\n  author = {Sushrut Thorat and Bipin Rajendran},\n  title = {{Arithmetic computing via rate coding in neural circuits with spike-triggered adaptive synapses}},\n  year = {2015},\n  url = {https://doi.org/10.1109/ijcnn.2015.7280822},\n  doi = {10.1109/ijcnn.2015.7280822},\n  booktitle = {IJCNN}\n}\n"
   },
   {
     "slug": "quadcopter-spiking-control",
@@ -1291,6 +1784,15 @@
         "locator": "§3.3"
       }
     ],
-    "page": "https://www.sushrutthorat.com/research/quadcopter-spiking-control/"
+    "main_question": "Can a simulated quadcopter be controlled by modules that communicate in spikes?",
+    "summary": "The thesis translates a flight controller into a modular spiking network. It evaluates the controller in simulated hovering, waypoint navigation and recovery from disturbances.",
+    "scope": "The evaluation uses a simulated quadcopter, with assumptions about wind, sensor noise and delays.",
+    "overview_label": "What the thesis covers",
+    "abstract_label": "Overview",
+    "abstract": "The dissertation develops a flight controller for the unstable dynamics of a quadcopter, then implements its mathematical operations using rate-coded spiking modules. It compares control strategies under simulated disturbances and describes the neural circuits used to implement them.",
+    "page": "https://www.sushrutthorat.com/research/quadcopter-spiking-control/",
+    "description": "The thesis translates a flight controller into a modular spiking network. It evaluates the controller in simulated hovering, waypoint navigation and recovery from disturbances.",
+    "citation": "Sushrut R. Thorat (2015). Quadcopter Flight Control using Modular Spiking Neural Networks. IIT Bombay.",
+    "bibtex": "@misc{Thorat2015-quadcopter-spiking-control,\n  author = {Sushrut R. Thorat},\n  title = {{Quadcopter Flight Control using Modular Spiking Neural Networks}},\n  year = {2015},\n  url = {https://doi.org/10.31237/osf.io/pzwx2_v1},\n  doi = {10.31237/osf.io/pzwx2_v1},\n  howpublished = {BTech thesis, IIT Bombay}\n}\n"
   }
 ]
