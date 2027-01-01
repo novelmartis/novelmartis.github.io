@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "summary": "Current work clusters around visual perception, neural networks, visual search, and visual cortex.",
   "source": "https://api.openalex.org/authors/A5034511642",
   "source_available": true,
@@ -14,8 +14,8 @@
       "provider": "openalex",
       "status": "selected",
       "detail": "Matched configured OpenAlex author id and ORCID.",
-      "usable_works_count": 26,
-      "reported_works_count": 36,
+      "usable_works_count": 27,
+      "reported_works_count": 37,
       "confidence_score": 0.99,
       "confidence_label": "high",
       "source": "https://api.openalex.org/authors/A5034511642"
@@ -25,8 +25,8 @@
     "id": "https://openalex.org/A5034511642",
     "display_name": "Sushrut Thorat",
     "orcid": "https://orcid.org/0000-0003-2276-5621",
-    "works_count": 36,
-    "usable_works_count": 26
+    "works_count": 37,
+    "usable_works_count": 27
   },
   "topics": [
     "Visual perception and processing mechanisms",
@@ -63,6 +63,7 @@
   ],
   "sample_titles": [
     "Predicting upcoming visual features during eye movements yields scene representations aligned with human visual cortex",
+    "On the misuse of LLMs as models of mind: A case study of Centaur",
     "Glimpse Prediction Networks \u2014 Data And Code",
     "Represented Is Not Computed: A Causal Test of Candidate Algorithmic Intermediates in a Transformer",
     "Adopting a human developmental visual diet yields robust and shape-based AI vision",
@@ -72,8 +73,7 @@
     "Disentangling perceptual from non-perceptual expectation biases in short-term memory",
     "Centaur: A model without a theory",
     "Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing",
-    "Keep Moving: identifying task-relevant subspaces to maximise plasticity for newly learned tasks",
-    "Trainees\u2019 perspectives and recommendations for catalyzing the next generation of NeuroAI researchers"
+    "Keep Moving: identifying task-relevant subspaces to maximise plasticity for newly learned tasks"
   ],
   "pipeline": {
     "version": 2,
